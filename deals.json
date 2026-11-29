@@ -2,10 +2,110 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
+    {
+      "id": "df-afsemos-wabi-sabi-pendant-light-adjustable-height-farmhouse-silk-chandelier-mode",
+      "title": "AFSEMOS Wabi Sabi Pendant Light, Adjustable Height Farmhouse Silk Chandelier, Modern Minimalist Sailboat Hanging Light Fixture for Living Room, Sofa, Dining Room, Bedroom, Kitchen Island (19.7 in)",
+      "title_en": "AFSEMOS Wabi Sabi Pendant Light, Adjustable Height Farmhouse Silk Chandelier, Modern Minimalist Sailboat Hanging Light Fixture for Living Room, Sofa, Dining Room, Bedroom, Kitchen Island (19.7 in)",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 64.76,
+      "new_price": null,
+      "discount_percent": 74,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0G1BGJGF1?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/41fL1ZzgihL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-11-29",
+      "updated": "2026-11-29",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0G1BGJGF1",
+      "last_seen": "2026-11-29"
+    },
+    {
+      "id": "df-rumose-freestanding-tub-faucet-standing-bathtub-filler-with-handheld-spray-bronz",
+      "title": "RUMOSE Freestanding Tub Faucet Standing Bathtub Filler with Handheld Spray | Bronze Tub Filler Waterfall Bathtub Faucet with CUPC Certified High Flow Brass Bath Shower Faucets Floor Mount",
+      "title_en": "RUMOSE Freestanding Tub Faucet Standing Bathtub Filler with Handheld Spray | Bronze Tub Filler Waterfall Bathtub Faucet with CUPC Certified High Flow Brass Bath Shower Faucets Floor Mount",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 49.34,
+      "new_price": null,
+      "discount_percent": 76,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0D1XXFWPM?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/31WxFOu34uL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-11-29",
+      "updated": "2026-11-29",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0D1XXFWPM",
+      "last_seen": "2026-11-29"
+    },
+    {
+      "id": "df-modern-green-glass-pendant-light-fixtures-mid-century-pendant-lights-for-kitchen",
+      "title": "Modern Green Glass Pendant Light Fixtures, Mid Century Pendant Lights for Kitchen Island, 9.8\" Gold Adjustable Height Ceiling Hanging Light Fixtures for Dining Room Entryway Bedroom Foyer Hallway",
+      "title_en": "Modern Green Glass Pendant Light Fixtures, Mid Century Pendant Lights for Kitchen Island, 9.8\" Gold Adjustable Height Ceiling Hanging Light Fixtures for Dining Room Entryway Bedroom Foyer Hallway",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 15.17,
+      "new_price": null,
+      "discount_percent": 83,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0F8MQ62TY?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/41YDo4C9uVL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-11-29",
+      "updated": "2026-11-29",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0F8MQ62TY",
+      "last_seen": "2026-11-29"
+    },
+    {
+      "id": "df-compatible-with-no-205-320-31-30-2053203130-rear-suspension-1pack",
+      "title": "Compatible with NO# 205 320 31 30 2053203130 Rear Suspension 1pack",
+      "title_en": "Compatible with NO# 205 320 31 30 2053203130 Rear Suspension 1pack",
+      "category": "Electronics",
+      "condition": "",
+      "currency": "USD",
+      "price": 14.21,
+      "new_price": null,
+      "discount_percent": 98,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0GXBVW8ZV?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/11Bb2iL5iHL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-11-29",
+      "updated": "2026-11-29",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0GXBVW8ZV",
+      "last_seen": "2026-11-29"
+    },
+    {
+      "id": "df-hochstern-12v-18v-charger-replacement-for-milwaukee-12v-18v-charger",
+      "title": "HOCHSTERN 12V & 18V Charger Replacement for Milwaukee 12V 18V Charger",
+      "title_en": "HOCHSTERN 12V & 18V Charger Replacement for Milwaukee 12V 18V Charger",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 15.34,
+      "new_price": null,
+      "discount_percent": 79,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0G638KGP1?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/412jDRup2hL._AC_UL200_SR220,200_.jpg",
+      "posted_at": "2026-11-29",
+      "updated": "2026-11-29",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0G638KGP1",
+      "last_seen": "2026-11-29"
+    },
     {
       "id": "df-30-inch-black-undermount-kitchen-sink-stainless-steel-workstation-sink-16-gauge-",
       "title": "30 Inch Black Undermount Kitchen Sink Stainless Steel Workstation Sink | 16 Gauge Black Stainless Steel Kitchen Sink Undermount Sink 30x19 Single Bowl Deep Kitchen Sink with Cutting Board",
@@ -13,18 +113,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 77.93,
+      "price": 78.1,
       "new_price": null,
-      "discount_percent": 70,
+      "discount_percent": 69,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0C5X2RWPK?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/51COWNZCEnL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-28",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0C5X2RWPK",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "df-yale-assure-lock-sl-wi-fi-touchscreen-smart-lock-oil-rubbed-bronze",
@@ -44,7 +144,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B07GQ8MW7Y",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "df-elite-1000-metal-access-panel-for-drywall-walls-ceilings-18-gauge-steel-door-and",
@@ -404,7 +504,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GX5HSBD8",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "df-aphyni-14-2-inch-flush-mount-led-ceiling-light-with-night-light-unique-planetary",
@@ -504,7 +604,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FM3VLNQY",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "df-intermaka-15-7-white-rattan-ceiling-light-3-light-hand-woven-no-assembly-semi-fl",
@@ -524,7 +624,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FYDK1KXC",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "df-karjearl-white-gold-pendant-lights-kitchen-island-11-8-modern-dome-pendant-light",
@@ -564,7 +664,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DT9QGTFT",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "df-dimmable-track-lighting-kit-with-led-gu10-replaceable-bulbs-white-24-lights-alli",
@@ -644,7 +744,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B087942PVB",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "df-myq-smart-garage-door-video-keypad-rechargeable-battery-with-wide-angle-camera-c",
@@ -724,7 +824,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B098TYZ89L",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "df-lannlker-2-pcs-modern-outdoor-wall-lights-39-4in-exterior-long-wall-sconce-dimma",
@@ -944,7 +1044,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B08R6R4M7C",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "df-labyrinth-replacement-steel-balls-replacement-rust-proof-metal-balls-for-marble-",
@@ -1024,7 +1124,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GQGL9YQ2",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "df-dewalt-20v-max-xr-screw-gun-with-threaded-clutch-housing-tool-only-dcf624b",
@@ -1084,7 +1184,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DSFD2R1F",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "df-sqkmysu-6-in-1-steam-mop-with-detachable-steam-cleaner-purple",
@@ -1144,7 +1244,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CCDMWGJL",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "df-ge-wb27x32209-range-oven-overlay-control",
@@ -2433,18 +2533,18 @@
       "category": "Industrial & Scientific",
       "condition": "",
       "currency": "USD",
-      "price": 31.85,
+      "price": 32.24,
       "new_price": null,
       "discount_percent": 85,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B09VNP56NF?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41XPjpkRzXL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-27",
-      "updated": "2026-11-27",
+      "updated": "2026-11-29",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09VNP56NF",
-      "last_seen": "2026-11-27"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "df-reboot-5-in-1-aluminum-welding-mig-welder-with-spool-gun-120v-240v-2026-upgraded",
@@ -2493,18 +2593,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 69.71,
+      "price": 69.92,
       "new_price": null,
       "discount_percent": 70,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0F7KPWTZN?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41qQOYRSOWL._AC_UL200_SR220,200_.jpg",
       "posted_at": "2026-11-26",
-      "updated": "2026-11-26",
+      "updated": "2026-11-29",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F7KPWTZN",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "df-gdy-10x10-pop-up-canopy-tent-with-4-sidewalls-easy-set-up-outdoor-silver-coated-",
@@ -2704,7 +2804,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CMG9HDN6",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "df-grill-replacement-parts-for-broil-king-baron-420-440-490-320-340-9221-64-9221-67",
@@ -2724,7 +2824,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CSPFZNP7",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "df-yotoolgds-pair-of-2-garage-door-torsion-springs-set-with-non-slip-winding-bars-g",
@@ -3144,7 +3244,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D5GXX5KV",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "df-delta-bike-rack-for-garage-home-cycle-no-drilling-required-fully-adjustable-grav",
@@ -3733,18 +3833,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 80.05,
+      "price": 80.02,
       "new_price": null,
       "discount_percent": 63,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B07G2SKKHJ?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41anTjotekL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-26",
-      "updated": "2026-11-26",
+      "updated": "2026-11-29",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B07G2SKKHJ",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "df-casserole-serving-casserole-inner-stainless-steel-glasslid-hot-box-roti-box-easy",
@@ -4744,7 +4844,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B082YWC3MV",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "df-patio-kingdom-15ft-patio-umbrella-with-solar-lights-double-sided-extra-large-out",
@@ -4753,18 +4853,18 @@
       "category": "Garden & Outdoor",
       "condition": "",
       "currency": "USD",
-      "price": 72.04,
+      "price": 72.02,
       "new_price": null,
       "discount_percent": 75,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0G2HHC4CQ?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/51pg6PsSPvL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-25",
-      "updated": "2026-11-27",
+      "updated": "2026-11-29",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G2HHC4CQ",
-      "last_seen": "2026-11-27"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "df-wellmet-pool-table-light-hanging-tiffany-billiards-lamp-for-game-room-7-8-9-pool",
@@ -8364,7 +8464,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0C62ZHWG7",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "df-taloya-72-inch-ceiling-fans-with-lights-led-remote-control-flush-mount-low-profi",
@@ -9573,18 +9673,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 175.9,
+      "price": 175.83,
       "new_price": null,
       "discount_percent": 70,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0H9QHCHZV?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41qhauNEJ+L._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-13",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H9QHCHZV",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "df-anautin-150ft-starlink-cable-for-starlink-standard-4-4x-gen3-v4-v5-high-speed-wa",
@@ -9824,7 +9924,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     }
   ]
 }
