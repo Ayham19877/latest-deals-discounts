@@ -7,6 +7,26 @@
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
     {
+      "id": "df-2026-upgrade-igarden-pool-cleaner-k-pro-12h-runtime-cordless-robotic-pool-vacuum",
+      "title": "(2026 Upgrade) iGarden Pool Cleaner K Pro, 12H Runtime, Cordless Robotic Pool Vacuum for Inground Pools, Touchscreen, Smart Navigation, 200% Turbo Suction, Ultra-Fine Filtration, Auto-Parking",
+      "title_en": "(2026 Upgrade) iGarden Pool Cleaner K Pro, 12H Runtime, Cordless Robotic Pool Vacuum for Inground Pools, Touchscreen, Smart Navigation, 200% Turbo Suction, Ultra-Fine Filtration, Auto-Parking",
+      "category": "Garden & Outdoor",
+      "condition": "",
+      "currency": "USD",
+      "price": 217.12,
+      "new_price": null,
+      "discount_percent": 84,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0FFN11C8S?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/41QnNalb0oL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-11-30",
+      "updated": "2026-11-30",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0FFN11C8S",
+      "last_seen": "2026-11-30"
+    },
+    {
       "id": "df-hualuosi-18-9in-boho-ceiling-fan-with-lights-flush-mount-fandelier-ceiling-light",
       "title": "hualuosi 18.9in Boho Ceiling Fan with Lights Flush Mount Fandelier Ceiling Light with Fan Rattan Farmhouse Ceiling Fan Caged Fan Lighting with Remote Reversible 6 Speeds Motor E26 Base",
       "title_en": "hualuosi 18.9in Boho Ceiling Fan with Lights Flush Mount Fandelier Ceiling Light with Fan Rattan Farmhouse Ceiling Fan Caged Fan Lighting with Remote Reversible 6 Speeds Motor E26 Base",
@@ -7753,18 +7773,18 @@
       "category": "Garden & Outdoor",
       "condition": "",
       "currency": "USD",
-      "price": 182.62,
+      "price": 182.86,
       "new_price": null,
       "discount_percent": 77,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0DVC3H43K?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/4158IB6u7QL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-23",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DVC3H43K",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-pacific-seismic-products-302-series-horizontal-earthquake-gas-shut-off-valve-1-1",
@@ -7833,18 +7853,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 24.06,
+      "price": 24.05,
       "new_price": null,
       "discount_percent": 81,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0F6JCRMD8?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41-3kmYHrOL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-23",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F6JCRMD8",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-rfawkng-4pcs-camera-ss4",
@@ -9784,7 +9804,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     }
   ]
 }
