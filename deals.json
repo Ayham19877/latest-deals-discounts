@@ -2,10 +2,30 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
+    {
+      "id": "df-abttol-modern-crystal-chandelier-led-pendant-light-fixture-5-ring-high-ceiling-c",
+      "title": "ABTTOL Modern Crystal Chandelier, LED Pendant Light Fixture 5-Ring High Ceiling Chandelier, Silver Crystal Ring Chandeliers for Staircase,Dining Room,Foyer,Living Room 2700K-6000K",
+      "title_en": "ABTTOL Modern Crystal Chandelier, LED Pendant Light Fixture 5-Ring High Ceiling Chandelier, Silver Crystal Ring Chandeliers for Staircase,Dining Room,Foyer,Living Room 2700K-6000K",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 123.4,
+      "new_price": null,
+      "discount_percent": 75,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0FD32FGSG?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/41TIG05EMQL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-11-30",
+      "updated": "2026-11-30",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0FD32FGSG",
+      "last_seen": "2026-11-30"
+    },
     {
       "id": "df-leading-lighting-4-light-semi-flush-mount-light-close-to-ceiling-light-fixture-f",
       "title": "Leading Lighting 4 Light Semi Flush Mount Light,Close to Ceiling Light Fixture,Fabric Shade Black Finish 18 inch Semi Flush Drum Light for Bedroom,Living Room,Dining Room Hallway",
@@ -24,7 +44,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GP9K7N3T",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-wavio-800-gph-cartridge-filter-pump-for-above-ground-pool-energy-efficient-pool-",
@@ -84,7 +104,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H4F6H18Z",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-gerber-plumbing-parma-widespread-roman-tub-faucet",
@@ -164,7 +184,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0BCDZDX7Q",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-dwlgigh-modern-crystal-chandeliers-17-7-luxury-water-ripple-glass-drum-chandelie",
@@ -264,7 +284,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GPWL3FY3",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-12-19-32-pool-filter-tension-control-clamp-assembly-heavy-duty-spring-clamp-kit-",
@@ -344,7 +364,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D7Q6MMFF",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-aiwosana-boho-wooden-low-picnic-table-60-x-30-portable-foldable-beach-picnic-tab",
@@ -1064,7 +1084,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D1XXFWPM",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-modern-green-glass-pendant-light-fixtures-mid-century-pendant-lights-for-kitchen",
@@ -1084,7 +1104,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F8MQ62TY",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-compatible-with-no-205-320-31-30-2053203130-rear-suspension-1pack",
@@ -1144,7 +1164,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0C5X2RWPK",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-yale-assure-lock-sl-wi-fi-touchscreen-smart-lock-oil-rubbed-bronze",
@@ -1184,7 +1204,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B083S8V1FH",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-sundale-outdoor-olefin-15-ft-patio-umbrella-with-base-and-cover-beige-olefin-5-y",
@@ -1644,7 +1664,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FYDK1KXC",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-karjearl-white-gold-pendant-lights-kitchen-island-11-8-modern-dome-pendant-light",
@@ -2624,7 +2644,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FHQ33D84",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-transolid-rtde3322-17-ca-radius-33-in-w-x-22-in-l-silq-granite-drop-in-double-bo",
@@ -2653,18 +2673,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 15.59,
+      "price": 18.6,
       "new_price": null,
-      "discount_percent": 84,
+      "discount_percent": 81,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0G2V3KZN9?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31M2x7DnOwL._AC_UL200_SR220,200_.jpg",
       "posted_at": "2026-11-28",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G2V3KZN9",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-akro-mils-30270-akrobins-plastic-hanging-stackable-storage-organizer-bin-18-inch",
@@ -3784,7 +3804,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CZ15ZB4F",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-moen-s62101nl-weymouth-single-handle-traditional-bar-faucet-polished-nickel",
@@ -3804,7 +3824,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B00CMLX0NO",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-logmey-16-rose-gold-shallow-bathroom-vessel-sink-16x12-handmade-16-gauge-stainle",
@@ -4264,7 +4284,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D5GXX5KV",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-delta-bike-rack-for-garage-home-cycle-no-drilling-required-fully-adjustable-grav",
@@ -4964,7 +4984,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GH7CZ7K3",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-kingston-cck225ab-clawfoot-tub-faucet-package-antique-brass-vintage-collection-w",
@@ -5164,7 +5184,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09KW4WDKS",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-lynn-hardware-privacy-bathroom-commercial-door-lock-ada-fire-compliant-push-butt",
@@ -6084,7 +6104,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0829RH321",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-alstu-extra-large-inflatable-pool-with-pump-121-x-90-x-22-full-sized-blow-up-poo",
@@ -6444,7 +6464,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B016EX0ZN8",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-lanube-lock-standard-dial-combination-padlock-60-pack-wide-2-in-blue-dial-combo-",
@@ -8644,7 +8664,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CFL929P6",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-20000rpm-electric-weed-wacker-cordless-14-wheeled-string-trimmer-weed-eater-batt",
@@ -8873,18 +8893,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 41.2,
+      "price": 41.25,
       "new_price": null,
       "discount_percent": 74,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0FD9BC3BH?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/51g5SHZKPhL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-21",
-      "updated": "2026-11-25",
+      "updated": "2026-11-30",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FD9BC3BH",
-      "last_seen": "2026-11-25"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-xanso-picture-lights-for-wall-24in-brass-artwork-display-lamp-rotatable-180gold-",
@@ -9104,7 +9124,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CKNDYBF3",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-2pcs-4-4-actual-3-2-3-2-arc-45-degree-angle-support-brackets-heavy-duty-steel-po",
@@ -9764,7 +9784,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H24Z2WH1",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-erin-ben-co-psw1456m-morning-light-scenic-pastures-premium-peel-and-stick-wall-m",
@@ -9813,18 +9833,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 129.38,
+      "price": 129.94,
       "new_price": null,
       "discount_percent": 76,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0FGFVRGTC?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41fcTHFqiFL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-15",
-      "updated": "2026-11-25",
+      "updated": "2026-11-30",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FGFVRGTC",
-      "last_seen": "2026-11-25"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-toobaas-tool-battery-2-packs-20v-60v-9-0ah-battery",
@@ -9964,7 +9984,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GVDKMKJN",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-dernord-brewery-beer-hose-beverage-transfer-hose-food-grade-with-2-inch-tri-clam",
@@ -10144,7 +10164,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H9QHCHZV",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     {
       "id": "df-anautin-150ft-starlink-cable-for-starlink-standard-4-4x-gen3-v4-v5-high-speed-wa",
