@@ -2,10 +2,90 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
+    {
+      "id": "df-rubber-cal-air-ventilator-white-flexible-ducting-20-diameter-x-25ft",
+      "title": "Rubber-Cal \"Air Ventilator White\" Flexible Ducting - 20\" Diameter x 25ft",
+      "title_en": "Rubber-Cal \"Air Ventilator White\" Flexible Ducting - 20\" Diameter x 25ft",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 58.22,
+      "new_price": null,
+      "discount_percent": 83,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B00T56WWQU?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/51NbJBI3v1L._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-01",
+      "updated": "2026-12-01",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B00T56WWQU",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "id": "df-toobaas-tool-battery-2-packs-20v-60v-9-0ah-battery",
+      "title": "TooBAAS Tool Battery 2 Packs 20V/60V 9.0Ah Battery",
+      "title_en": "TooBAAS Tool Battery 2 Packs 20V/60V 9.0Ah Battery",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 54.94,
+      "new_price": null,
+      "discount_percent": 81,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0FXB2W1TC?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/413wxGwEIJL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-01",
+      "updated": "2026-12-01",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0FXB2W1TC",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "id": "df-amerock-12-cowrie-polished-nickel-appliance-pull-12-inch-305mm-center-to-center-",
+      "title": "Amerock 12\" Cowrie Polished Nickel Appliance Pull | 12 inch (305mm) Center-to-Center Mounting Distance and 13 inches Overall Length, Durable Zinc Cabinet Hardware",
+      "title_en": "Amerock 12\" Cowrie Polished Nickel Appliance Pull | 12 inch (305mm) Center-to-Center Mounting Distance and 13 inches Overall Length, Durable Zinc Cabinet Hardware",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 14.98,
+      "new_price": null,
+      "discount_percent": 88,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0F5QB6HFM?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/31FgXV4HFsL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-01",
+      "updated": "2026-12-01",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0F5QB6HFM",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "id": "df-acohook-2pack-600w-led-stadium-lights-outdoor-led-high-mast-light-90000lm-ac100-",
+      "title": "ACOHOOK 2Pack 600W LED Stadium Lights Outdoor LED High Mast Light 90000LM | AC100-277V, 9500FT² Coverage Sport Count Lights, 5000K IP65 Commercial Area Stadium Lighting for Sports Fields and Court",
+      "title_en": "ACOHOOK 2Pack 600W LED Stadium Lights Outdoor LED High Mast Light 90000LM | AC100-277V, 9500FT² Coverage Sport Count Lights, 5000K IP65 Commercial Area Stadium Lighting for Sports Fields and Court",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 132.61,
+      "new_price": null,
+      "discount_percent": 73,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0FMYJDJ47?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/418zMc4PdwL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-01",
+      "updated": "2026-12-01",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0FMYJDJ47",
+      "last_seen": "2026-12-01"
+    },
     {
       "id": "df-alzassbg-10-champagne-bronze-cabinet-pulls-and-handles-10-pack-al3071tgp-10-inch",
       "title": "Alzassbg 10\" Champagne Bronze Cabinet Pulls and Handles 10 Pack, AL3071TGP | 10 Inch(256mm) Hole Center, Solid Metal Build, Rectangle Decorative Hardware Handles, for Cabinets and Drawers",
@@ -184,7 +264,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0BRBNYWWJ",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-18-awg-2-c-solid-100-copper-ewcs-fplr-riser-rated-shielded-fire-alarm-cable-ul-c",
@@ -284,7 +364,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CZ8WLQH2",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-american-standard-selectronic-urinal-flush-valve-piston-type-battery-touchless-u",
@@ -484,7 +564,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FWRVLVB8",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-moen-87042brb-mediterranean-bronze-high-arc-kitchen-faucet-with-soap-dispenser",
@@ -493,18 +573,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 69.59,
+      "price": 70.68,
       "new_price": null,
-      "discount_percent": 63,
+      "discount_percent": 61,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B01FGRHX06?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31ra6EpnlAL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B01FGRHX06",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-bbq-grill-box-replacement-parts-for-camp-chef-deluxe-bbq-grill-box-accessories-f",
@@ -824,7 +904,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H4F6H18Z",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-gerber-plumbing-parma-widespread-roman-tub-faucet",
@@ -904,7 +984,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0BCDZDX7Q",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-dwlgigh-modern-crystal-chandeliers-17-7-luxury-water-ripple-glass-drum-chandelie",
@@ -1004,7 +1084,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GPWL3FY3",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-12-19-32-pool-filter-tension-control-clamp-assembly-heavy-duty-spring-clamp-kit-",
@@ -1084,7 +1164,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D7Q6MMFF",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-aiwosana-boho-wooden-low-picnic-table-60-x-30-portable-foldable-beach-picnic-tab",
@@ -1573,18 +1653,18 @@
       "category": "Garden & Outdoor",
       "condition": "",
       "currency": "USD",
-      "price": 111.33,
+      "price": 108.67,
       "new_price": null,
-      "discount_percent": 74,
+      "discount_percent": 75,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B09C5BHDMP?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/511ozqky4KL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-29",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09C5BHDMP",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-evkcevla-2-pack-24-large-black-outdoor-barn-lights-gooseneck-wall-light-oversize",
@@ -1824,7 +1904,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F8MQ62TY",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-compatible-with-no-205-320-31-30-2053203130-rear-suspension-1pack",
@@ -1873,18 +1953,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 78.1,
+      "price": 78.67,
       "new_price": null,
       "discount_percent": 69,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0C5X2RWPK?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/51COWNZCEnL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-28",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0C5X2RWPK",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-yale-assure-lock-sl-wi-fi-touchscreen-smart-lock-oil-rubbed-bronze",
@@ -1924,7 +2004,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B083S8V1FH",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-sundale-outdoor-olefin-15-ft-patio-umbrella-with-base-and-cover-beige-olefin-5-y",
@@ -6104,7 +6184,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DN97JF8P",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-bamworld-plant-shelf-with-grow-light-tiered-tall-plant-stand-indoor-wood-metal-p",
@@ -7133,18 +7213,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 89.17,
+      "price": 89.5,
       "new_price": null,
       "discount_percent": 70,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0DRC1N61F?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/51FlRbqGpjL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-24",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DRC1N61F",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-robotic-pool-cleaner-cordless-pool-vacuum",
@@ -7164,7 +7244,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GFLR5K25",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-12-w-x-80-h-lifetime-vinyl-standard-cathedral-top-center-mullion-open-louver-shu",
@@ -8664,7 +8744,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D49K4JK2",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-electric-kettle-with-temperature-control-1-7l-1500w-stainless-steel-tea-kettle-1",
@@ -8873,18 +8953,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 182.47,
+      "price": 181.93,
       "new_price": null,
       "discount_percent": 59,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0CLRK65S7?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/21gwHhM-JEL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-21",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CLRK65S7",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-tanqcheny-672688-drive-primary-clutch-fits-for-e-z-go-express-for-cushman-fits-f",
@@ -8944,7 +9024,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CFL929P6",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-20000rpm-electric-weed-wacker-cordless-14-wheeled-string-trimmer-weed-eater-batt",
@@ -9344,7 +9424,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CKNDYBF3",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-2pcs-4-4-actual-3-2-3-2-arc-45-degree-angle-support-brackets-heavy-duty-steel-po",
@@ -9364,7 +9444,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GDXGRQVF",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-kichler-nani-56-inch-weather-outdoor-5-blade-ceiling-fan-in-matte-white-with-war",
@@ -9713,18 +9793,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 93.19,
+      "price": 93.89,
       "new_price": null,
-      "discount_percent": 76,
+      "discount_percent": 75,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0F12CGKXR?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31MYDzLcGgL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-16",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F12CGKXR",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-beta-1293inox-d8-set-of-8-stainless-steel-slotted-and-phillips-head-screwdrivers",
@@ -10064,7 +10144,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FGFVRGTC",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-bedoxin-farmhouse-chandeliers-for-dining-room-18-9-black-kitchen-pendant-lightin",
@@ -10133,18 +10213,18 @@
       "category": "Garden & Outdoor",
       "condition": "",
       "currency": "USD",
-      "price": 41.91,
+      "price": 41.93,
       "new_price": null,
       "discount_percent": 88,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0GVDKMKJN?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41m3EuuxdLL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-15",
-      "updated": "2026-11-29",
+      "updated": "2026-12-01",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GVDKMKJN",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     },
     {
       "id": "df-huanyu-power-feed-x-axis-for-milling-machine-auto-power-table-feed-driller-workt",
@@ -10484,7 +10564,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-01"
     }
   ]
 }
