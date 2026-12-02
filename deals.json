@@ -2,7 +2,7 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
@@ -44,7 +44,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FBR9ZZF1",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-adidas-kaiser-5-liga-men-s-football-shoes-black-size-6-5-uk",
@@ -184,7 +184,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F4YS4TC3",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-cordless-weed-wacker-electric-string-trimmer-21v-battery-powered-3-in-1-brush-cu",
@@ -264,7 +264,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B00XKBB7LM",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-pureby-pool-pump-2-0hp-115v-two-speed-above-ground-pool-centrifugal-pumps-self-p",
@@ -344,7 +344,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F5QB6HFM",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-acohook-2pack-600w-led-stadium-lights-outdoor-led-high-mast-light-90000lm-ac100-",
@@ -544,7 +544,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0BRBNYWWJ",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-18-awg-2-c-solid-100-copper-ewcs-fplr-riser-rated-shielded-fire-alarm-cable-ul-c",
@@ -824,7 +824,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B007ZJPJ9Q",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-bbllwj-vintage-green-flower-glass-pendant-lights-3-pack-brass-e26-green-floral-g",
@@ -1584,7 +1584,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CGZQCCRY",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-winny-pool-cleaner-b1-cordless-robot-vacuum-for-inground-pools-starry-black-six-",
@@ -2144,7 +2144,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G1BGJGF1",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-rumose-freestanding-tub-faucet-standing-bathtub-filler-with-handheld-spray-bronz",
@@ -2784,7 +2784,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DT9QGTFT",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-dimmable-track-lighting-kit-with-led-gu10-replaceable-bulbs-white-24-lights-alli",
@@ -3764,7 +3764,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G2V3KZN9",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-akro-mils-30270-akrobins-plastic-hanging-stackable-storage-organizer-bin-18-inch",
@@ -6064,7 +6064,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GH7CZ7K3",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-kingston-cck225ab-clawfoot-tub-faucet-package-antique-brass-vintage-collection-w",
@@ -6464,7 +6464,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DN97JF8P",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-bamworld-plant-shelf-with-grow-light-tiered-tall-plant-stand-indoor-wood-metal-p",
@@ -6984,7 +6984,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G2HHC4CQ",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-wellmet-pool-table-light-hanging-tiffany-billiards-lamp-for-game-room-7-8-9-pool",
@@ -7693,18 +7693,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 34.81,
+      "price": 35.35,
       "new_price": null,
-      "discount_percent": 78,
+      "discount_percent": 77,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0GJZBWW9K?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31Ingq1TNrL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-24",
-      "updated": "2026-11-24",
+      "updated": "2026-12-02",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GJZBWW9K",
-      "last_seen": "2026-11-25"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-ge-cync-reveal-hd-smart-undercabinet-puck-light-fixtures-3-in-3-pack",
@@ -8544,7 +8544,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D49K4JK2",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-electric-kettle-with-temperature-control-1-7l-1500w-stainless-steel-tea-kettle-1",
@@ -8733,18 +8733,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 181.93,
+      "price": 182.88,
       "new_price": null,
       "discount_percent": 59,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0CLRK65S7?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/21gwHhM-JEL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-21",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CLRK65S7",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-tanqcheny-672688-drive-primary-clutch-fits-for-e-z-go-express-for-cushman-fits-f",
@@ -8804,7 +8804,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CFL929P6",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-20000rpm-electric-weed-wacker-cordless-14-wheeled-string-trimmer-weed-eater-batt",
@@ -8844,7 +8844,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G7B887SS",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-400ft-permanent-outdoor-lights-rgb-ic-eaves-lights-for-house",
@@ -8924,7 +8924,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B00LEVP1Q2",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-beverly-rug-outdoor-rug-10x14-modern-bordered-large-area-rugs-for-indoor-and-out",
@@ -8953,18 +8953,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 25.16,
+      "price": 25.21,
       "new_price": null,
       "discount_percent": 81,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0D8J7JF1P?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41Twex4s6uL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-21",
-      "updated": "2026-11-28",
+      "updated": "2026-12-02",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D8J7JF1P",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-25-inch-stainless-steel-topmount-4-hole-drop-in-single-bowl-8-inch-deep-kitchen-",
@@ -9064,7 +9064,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FBWLZ2NP",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-boahaus-amelia-vanity-desk-with-led-mirror-complete-makeup-station-with-11-drawe",
@@ -9184,7 +9184,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CKNDYBF3",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-2pcs-4-4-actual-3-2-3-2-arc-45-degree-angle-support-brackets-heavy-duty-steel-po",
@@ -9284,7 +9284,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D2X1KLDZ",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-sofucor-52-inch-solid-wood-ceiling-fan-with-light-3-blades-brown-remote-control-",
@@ -9384,7 +9384,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0BF8NLHBV",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-goo-ki-12-5-8-inch-320mm-hole-centers-luxurious-sturdy-gilded-ray-cabinet-handls",
@@ -9824,7 +9824,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FGFVRGTC",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-bedoxin-farmhouse-chandeliers-for-dining-room-18-9-black-kitchen-pendant-lightin",
@@ -9984,7 +9984,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FQ4XNX61",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-goodyear-600h300-trapezoidal-timing-belt-h-profile-60-0-in-pitch-length-3-in-wid",
@@ -10244,7 +10244,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     }
   ]
 }
