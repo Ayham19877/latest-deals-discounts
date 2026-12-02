@@ -7,6 +7,26 @@
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
     {
+      "id": "df-moen-magnetix-82137srn-graeden-spot-resist-brushed-nickel-1-handle-bathtub-and-s",
+      "title": "Moen Magnetix 82137SRN Graeden Spot Resist Brushed Nickel 1-Handle Bathtub and Shower Faucet with Valve",
+      "title_en": "Moen Magnetix 82137SRN Graeden Spot Resist Brushed Nickel 1-Handle Bathtub and Shower Faucet with Valve",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 75.51,
+      "new_price": null,
+      "discount_percent": 65,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B08YRYGZ7M?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-02",
+      "updated": "2026-12-02",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B08YRYGZ7M",
+      "last_seen": "2026-12-02"
+    },
+    {
       "id": "df-ledmo-36000lm-led-parking-lot-lights-1000w-hid-hps-replacement-adjustable-with-d",
       "title": "ledmo 36000LM LED Parking Lot Lights 1000W HID/HPS Replacement Adjustable with Dusk to Dawn Photocell Slip Fitter 5000K Flood Outdoor Commercial Shoebox Pole Lighting for Street Yard Stadium 300W",
       "title_en": "ledmo 36000LM LED Parking Lot Lights 1000W HID/HPS Replacement Adjustable with Dusk to Dawn Photocell Slip Fitter 5000K Flood Outdoor Commercial Shoebox Pole Lighting for Street Yard Stadium 300W",
@@ -10093,18 +10113,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 166.06,
+      "price": 162.44,
       "new_price": null,
       "discount_percent": 72,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0G4D28B9G?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41pgj3uEMcL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-15",
-      "updated": "2026-11-28",
+      "updated": "2026-12-02",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G4D28B9G",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df-robotic-pool-cleaner-cordless-pool-vacuum-with-170-mins-runtime",
