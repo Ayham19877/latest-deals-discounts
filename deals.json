@@ -2,10 +2,50 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
+    {
+      "id": "df-antarctic-star-nugget-ice-maker-countertop-44lb-day-led-display-machine-10-15min",
+      "title": "Antarctic Star Nugget Ice Maker Countertop 44Lb/Day LED Display Machine | 10-15min fast ice, 2 sizes, energy-save, portable, self-clean, 1.8L tank, 2.65Lbs storage, basket/scoop. Home/Bar/RV/Office.",
+      "title_en": "Antarctic Star Nugget Ice Maker Countertop 44Lb/Day LED Display Machine | 10-15min fast ice, 2 sizes, energy-save, portable, self-clean, 1.8L tank, 2.65Lbs storage, basket/scoop. Home/Bar/RV/Office.",
+      "category": "Industrial & Scientific",
+      "condition": "",
+      "currency": "USD",
+      "price": 76.29,
+      "new_price": null,
+      "discount_percent": 66,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0FJL1MYZB?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/41AktuZ7YkL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-03",
+      "updated": "2026-12-03",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0FJL1MYZB",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "df-kingston-ks8023nx-two-handle-wall-mount-tub-faucet-antique-brass",
+      "title": "Kingston KS8023NX Two-Handle Wall Mount Tub Faucet, Antique Brass",
+      "title_en": "Kingston KS8023NX Two-Handle Wall Mount Tub Faucet, Antique Brass",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 128.22,
+      "new_price": null,
+      "discount_percent": 81,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B08FQ118NP?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/31HslaqcRWL._AC_UL200_SR220,200_.jpg",
+      "posted_at": "2026-12-03",
+      "updated": "2026-12-03",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B08FQ118NP",
+      "last_seen": "2026-12-03"
+    },
     {
       "id": "df-armacost-lighting-10-white-cct-tunable-under-cabinet-lighting-led-strip-lights",
       "title": "Armacost Lighting 10\" White CCT Tunable Under Cabinet Lighting LED Strip Lights",
@@ -44,7 +84,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FNPSS41Y",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-nuerpo-string-light-poles-metal-poles-for-hanging-outdoor-light-strings-light-po",
@@ -64,7 +104,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F5WPJK7W",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-roomtec-60-assembled-bathroom-vanity-double-drawer-base-cabinet-with-soft-close-",
@@ -184,7 +224,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FKGT9G8Y",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-y10-robotic-pool-cleaner-cordless-pool-vacuum-with-150-mins-runtime-high-efficie",
@@ -1164,7 +1204,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F4YS4TC3",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-cordless-weed-wacker-electric-string-trimmer-21v-battery-powered-3-in-1-brush-cu",
@@ -1324,7 +1364,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F5QB6HFM",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-acohook-2pack-600w-led-stadium-lights-outdoor-led-high-mast-light-90000lm-ac100-",
@@ -1724,7 +1764,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GQFRCQCW",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-cosmoliving-metal-table-lamp-lamp-15-x-15-x-28-black-room-orb-accent-lamp-with-g",
@@ -3724,7 +3764,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FYDK1KXC",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-karjearl-white-gold-pendant-lights-kitchen-island-11-8-modern-dome-pendant-light",
@@ -4744,7 +4784,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G2V3KZN9",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-akro-mils-30270-akrobins-plastic-hanging-stackable-storage-organizer-bin-18-inch",
@@ -5984,7 +6024,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B08VJ6RGWQ",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-muclud-4pack-led-flood-light-outdoor-250w-led-work-light-25500lm-with-6ft-us-plu",
@@ -7024,7 +7064,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GMT9Y3FD",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-solar-yard-lights-wind-spinners-metal-lotus-flower-garden-decor-led-crackle-glas",
@@ -7044,7 +7084,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GH7CZ7K3",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-kingston-cck225ab-clawfoot-tub-faucet-package-antique-brass-vintage-collection-w",
@@ -7964,7 +8004,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G2HHC4CQ",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-wellmet-pool-table-light-hanging-tiffany-billiards-lamp-for-game-room-7-8-9-pool",
@@ -8453,18 +8493,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 89.5,
+      "price": 91.3,
       "new_price": null,
-      "discount_percent": 70,
+      "discount_percent": 69,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0DRC1N61F?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/51FlRbqGpjL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-24",
-      "updated": "2026-12-01",
+      "updated": "2026-12-03",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DRC1N61F",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-robotic-pool-cleaner-cordless-pool-vacuum",
@@ -8484,7 +8524,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GFLR5K25",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-12-w-x-80-h-lifetime-vinyl-standard-cathedral-top-center-mullion-open-louver-shu",
@@ -9004,7 +9044,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B07PHK57MN",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-2026-upgrade-oucaxia-robotic-pool-vacuum-4l-large-capacity-pool-vacuum-for-ingro",
@@ -9333,18 +9373,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 182.88,
+      "price": 183.91,
       "new_price": null,
       "discount_percent": 59,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0CLRK65S7?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/21gwHhM-JEL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-21",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CLRK65S7",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-tanqcheny-672688-drive-primary-clutch-fits-for-e-z-go-express-for-cushman-fits-f",
@@ -9504,7 +9544,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B00LEVP1Q2",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-bonpoly-6-pack-gold-door-knob-passage-interior-door-handles-heavy-duty-round-ros",
@@ -9724,7 +9764,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CKNDYBF3",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-2pcs-4-4-actual-3-2-3-2-arc-45-degree-angle-support-brackets-heavy-duty-steel-po",
@@ -9764,7 +9804,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CFYTYTH7",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-delta-trinsic-touchless-kitchen-faucet-with-touch-technology-polished-nickel-kit",
@@ -9804,7 +9844,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B005WZXDIO",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-s8m150-pool-filter-cartridge-sta-rite-system-3-inner-and-outer-replacement-zotee",
@@ -9904,7 +9944,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0BF8NLHBV",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-goo-ki-12-5-8-inch-320mm-hole-centers-luxurious-sturdy-gilded-ray-cabinet-handls",
@@ -10224,7 +10264,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H24Z2WH1",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-frstem-automatic-wire-stripper-machine-with-9-channels-7-blades-0-06-0-79-electr",
@@ -10264,7 +10304,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FGFVRGTC",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-bedoxin-farmhouse-chandeliers-for-dining-room-18-9-black-kitchen-pendant-lightin",
@@ -10424,7 +10464,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FQ4XNX61",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-goodyear-600h300-trapezoidal-timing-belt-h-profile-60-0-in-pitch-length-3-in-wid",
@@ -10484,7 +10524,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H9QHCHZV",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df-dewalt-20v-max-flexvolt-lithium-ion-fan-cooled-rapid-battery-charger-dcb118",
@@ -10624,7 +10664,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     }
   ]
 }
