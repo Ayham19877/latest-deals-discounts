@@ -2,7 +2,7 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
@@ -44,7 +44,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B001PMP340",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-delta-lineax-chrome-bathroom-faucet-1-hole-single-hole-bathroom-sink-faucet-for-",
@@ -104,7 +104,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0B49PZVPC",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-lumary-smart-permanent-outdoor-lights-2-with-remote-slide-base-100ft-with-60-rgb",
@@ -124,7 +124,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FK4F3W2V",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-kohler-k-14406-3-sn-purist-widespread-bathroom-sink-faucet-bathroom-faucets-3-ho",
@@ -204,7 +204,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0BHVW371Q",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-staircase-balusters-12-pack-hollow-stair-spindles-40-rectangular-frame-with-stra",
@@ -304,7 +304,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FMQSC3T5",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-ekena-millwork-cm30dypws-30-od-x-2-1-4-p-dylar-ceiling-medallion-fits-canopies-u",
@@ -324,7 +324,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B07BF2F1Z3",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-4-w-x-16-d-x-16-h-thin-hughes-rough-cedar-woodgrain-timberthane-corbel-primed-ta",
@@ -584,7 +584,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FFCPWYX4",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-enginstar-100w-foldable-solar-panel-w-18v-dc-outlet-for-portable-power-stations-",
@@ -824,7 +824,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FKGT9G8Y",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-y10-robotic-pool-cleaner-cordless-pool-vacuum-with-150-mins-runtime-high-efficie",
@@ -1564,7 +1564,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09X569YNK",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-looselay-vinyl-plank-flooring-8-planks-9-x-48-in-natural-no-adhesive-installatio",
@@ -1644,7 +1644,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D73M5SB7",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-ufaucet-30x16-5-inch-undermount-kitchen-sink-16-gauge-304-stainless-steel",
@@ -2384,7 +2384,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0BFRZXJFF",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-gregyoung-fardriver-controller-72v-nd72450-controller-72-volt-5000w-bldc-program",
@@ -2444,7 +2444,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B007ZJPJ9Q",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-bbllwj-vintage-green-flower-glass-pendant-lights-3-pack-brass-e26-green-floral-g",
@@ -2804,7 +2804,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H4F6H18Z",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-gerber-plumbing-parma-widespread-roman-tub-faucet",
@@ -5264,7 +5264,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D1NZ1251",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-sunex-0492-3-4-inch-drive-2-7-8-inch-impact-socket",
@@ -5704,7 +5704,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F1FH14VF",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-kohler-k-35048-4n-bl-elate-single-handle-bathroom-sink-faucet-single-handle-bath",
@@ -6784,7 +6784,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DG9C9D2B",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-moen-cia-widespread-bathroom-faucet-with-valve-brushed-gold-tv6222bg-brushed-gol",
@@ -7664,7 +7664,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GMT9Y3FD",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-solar-yard-lights-wind-spinners-metal-lotus-flower-garden-decor-led-crackle-glas",
@@ -8224,7 +8224,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B01H53WZ20",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-goo-ki-6-pack-7-1-2-inch-192mm-hole-center-cabinet-pulls-antique-copper-zinc-all",
@@ -9533,18 +9533,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 183.91,
+      "price": 183.86,
       "new_price": null,
       "discount_percent": 59,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0CLRK65S7?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/21gwHhM-JEL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-21",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CLRK65S7",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-amerock-25-pack-6-5-16-monument-champagne-bronze-drawer-pull-6-5-16-inch-160mm-c",
@@ -9624,7 +9624,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G7B887SS",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-400ft-permanent-outdoor-lights-rgb-ic-eaves-lights-for-house",
@@ -9713,18 +9713,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 41.47,
+      "price": 22.61,
       "new_price": null,
-      "discount_percent": 74,
+      "discount_percent": 85,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0FD9BC3BH?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/51g5SHZKPhL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-21",
-      "updated": "2026-12-02",
+      "updated": "2026-12-04",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FD9BC3BH",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-xanso-picture-lights-for-wall-24in-brass-artwork-display-lamp-rotatable-180gold-",
@@ -9904,7 +9904,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CKNDYBF3",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-2pcs-4-4-actual-3-2-3-2-arc-45-degree-angle-support-brackets-heavy-duty-steel-po",
@@ -9944,7 +9944,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CFYTYTH7",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-delta-trinsic-touchless-kitchen-faucet-with-touch-technology-polished-nickel-kit",
@@ -10024,7 +10024,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DC6CDDLG",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-insinkerator-f-1000-under-sink-water-filter-replacement-cartridge-chlorine-filte",
@@ -10224,7 +10224,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FPM6LCDK",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-doraimy-lighting-2-pack-2-light-square-14-7-alabaster-marble-bathroom-wall-sconc",
@@ -10324,7 +10324,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FGFVRGTC",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-bedoxin-farmhouse-chandeliers-for-dining-room-18-9-black-kitchen-pendant-lightin",
@@ -10524,7 +10524,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H9QHCHZV",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-dewalt-20v-max-flexvolt-lithium-ion-fan-cooled-rapid-battery-charger-dcb118",
@@ -10664,7 +10664,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     }
   ]
 }
