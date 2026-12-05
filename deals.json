@@ -7,6 +7,46 @@
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
     {
+      "id": "df-kekebee-led-driver-24v-1200w-waterproof-power-supply-ip67-dc-power-supply-24v-50",
+      "title": "KEKEBEE LED Driver 24V 1200W Waterproof Power Supply IP67 DC Power Supply | 24V 50A Switching Power Supply Landscape Transformer Suitable for Indoor and Outdoor LED Lighting and Any 24V DC Equipment",
+      "title_en": "KEKEBEE LED Driver 24V 1200W Waterproof Power Supply IP67 DC Power Supply | 24V 50A Switching Power Supply Landscape Transformer Suitable for Indoor and Outdoor LED Lighting and Any 24V DC Equipment",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 114.55,
+      "new_price": null,
+      "discount_percent": 61,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0F79F24BG?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-04",
+      "updated": "2026-12-04",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0F79F24BG",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "id": "df-15-inch-undermount-kitchen-sink-304-stainless-steel-deep-single-bowl-prep-workst",
+      "title": "15-Inch Undermount Kitchen Sink,304 Stainless Steel Deep Single Bowl Prep Workstation Bar with Accessories",
+      "title_en": "15-Inch Undermount Kitchen Sink,304 Stainless Steel Deep Single Bowl Prep Workstation Bar with Accessories",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 86.33,
+      "new_price": null,
+      "discount_percent": 66,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B08C9LZDGH?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-04",
+      "updated": "2026-12-04",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B08C9LZDGH",
+      "last_seen": "2026-12-04"
+    },
+    {
       "id": "df-delta-trinsic-touchless-kitchen-faucet-with-touch-technology-brushed-nickel-kitc",
       "title": "Delta Trinsic Touchless Kitchen Faucet with Touch Technology, Brushed Nickel Kitchen Sink Faucet with Pull Down Sprayer, Single Hole, Arctic Stainless 9159TL-AR-DST",
       "title_en": "Delta Trinsic Touchless Kitchen Faucet with Touch Technology, Brushed Nickel Kitchen Sink Faucet with Pull Down Sprayer, Single Hole, Arctic Stainless 9159TL-AR-DST",
@@ -4584,7 +4624,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B083S8V1FH",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "df-sundale-outdoor-olefin-15-ft-patio-umbrella-with-base-and-cover-beige-olefin-5-y",
