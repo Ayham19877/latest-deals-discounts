@@ -7,6 +7,26 @@
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
     {
+      "id": "df-zeayoun-30-x-16-gunmetal-black-undermount-kitchen-sink-30-inch-kitchen-sink-304-",
+      "title": "Zeayoun 30 x 16 Gunmetal Black Undermount Kitchen Sink | 30 Inch Kitchen Sink 304 Stainless Steel Single Bowl Under Counter Sink with Nano Coating, 30x16x9",
+      "title_en": "Zeayoun 30 x 16 Gunmetal Black Undermount Kitchen Sink | 30 Inch Kitchen Sink 304 Stainless Steel Single Bowl Under Counter Sink with Nano Coating, 30x16x9",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 58.41,
+      "new_price": null,
+      "discount_percent": 69,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0GSN4V4X1?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/31oa14G6OgL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-05",
+      "updated": "2026-12-05",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0GSN4V4X1",
+      "last_seen": "2026-12-05"
+    },
+    {
       "id": "df-naubea-4-pack-glass-dummy-door-knobs-square-inactive-one-sided-crystal-dummy-doo",
       "title": "naubea 4 Pack Glass Dummy Door Knobs, Square Inactive One-Sided Crystal Dummy Door Knobs Interior for Hallway and Closet, Matte Black",
       "title_en": "naubea 4 Pack Glass Dummy Door Knobs, Square Inactive One-Sided Crystal Dummy Door Knobs Interior for Hallway and Closet, Matte Black",
@@ -3444,7 +3464,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DG4LN2SV",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-2026-upgrade-igarden-pool-cleaner-k-pro-12h-runtime-cordless-robotic-pool-vacuum",
