@@ -7,6 +7,46 @@
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
     {
+      "id": "df-american-standard-selectronic-toilet-flush-valve-piston-type-battery-touchless-t",
+      "title": "American Standard Selectronic Toilet Flush Valve, Piston-Type, Battery | Touchless Toilet Flush Valve: Exposed Sensor Operated, Self-Cleaning Piston, 1.6 GPF, For 1-1/2\" Top Spud Bowl | 6063051.002",
+      "title_en": "American Standard Selectronic Toilet Flush Valve, Piston-Type, Battery | Touchless Toilet Flush Valve: Exposed Sensor Operated, Self-Cleaning Piston, 1.6 GPF, For 1-1/2\" Top Spud Bowl | 6063051.002",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 123.6,
+      "new_price": null,
+      "discount_percent": 54,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B001EQ85TC?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-05",
+      "updated": "2026-12-05",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B001EQ85TC",
+      "last_seen": "2026-12-05"
+    },
+    {
+      "id": "df-honeywell-home-rth9600wf-smart-color-thermostat-energy-star-wi-fi-programmable-t",
+      "title": "Honeywell Home RTH9600WF Smart Color Thermostat ENERGY STAR Wi-Fi Programmable Touchscreen Alexa Ready - C-Wire Required",
+      "title_en": "Honeywell Home RTH9600WF Smart Color Thermostat ENERGY STAR Wi-Fi Programmable Touchscreen Alexa Ready - C-Wire Required",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 97.49,
+      "new_price": null,
+      "discount_percent": 61,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B09TBGGLQB?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-05",
+      "updated": "2026-12-05",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B09TBGGLQB",
+      "last_seen": "2026-12-05"
+    },
+    {
       "id": "df-zeayoun-30-x-16-gunmetal-black-undermount-kitchen-sink-30-inch-kitchen-sink-304-",
       "title": "Zeayoun 30 x 16 Gunmetal Black Undermount Kitchen Sink | 30 Inch Kitchen Sink 304 Stainless Steel Single Bowl Under Counter Sink with Nano Coating, 30x16x9",
       "title_en": "Zeayoun 30 x 16 Gunmetal Black Undermount Kitchen Sink | 30 Inch Kitchen Sink 304 Stainless Steel Single Bowl Under Counter Sink with Nano Coating, 30x16x9",
@@ -1664,7 +1704,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0BYTCRYMM",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-kraus-kore-15-inch-drop-in-top-mount-workstation-16-gauge-single-bowl-stainless-",
@@ -4373,18 +4413,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 144.29,
+      "price": 144.51,
       "new_price": null,
       "discount_percent": 58,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0DSDW225F?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31-ypMM75GL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-29",
-      "updated": "2026-11-30",
+      "updated": "2026-12-05",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DSDW225F",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-stepperonline-1-axis-stepper-motor-cnc-kit-8-2nm-1161-45oz-in-nema-34-stepper-mo",
@@ -6824,7 +6864,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09YVCN82L",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-hammerhead-metal-shower-slide-bar-universal-adjustable-height-27-5-inch-rail-sys",
@@ -7304,7 +7344,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CZ15ZB4F",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-moen-s62101nl-weymouth-single-handle-traditional-bar-faucet-polished-nickel",
