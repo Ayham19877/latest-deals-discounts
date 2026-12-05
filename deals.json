@@ -133,18 +133,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 69.32,
+      "price": 71.58,
       "new_price": null,
-      "discount_percent": 63,
+      "discount_percent": 62,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0G8SLM16Y?tag=latestdealsdi-20",
       "image": "",
       "posted_at": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G8SLM16Y",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-hansgrohe-raindance-select-s-water-saving-handheld-shower-head-1-75-gpm-handshower-head-3-sprays-with-powderrain-rain-whirl-massage-polished-chrome-finish-26036001",
@@ -10693,7 +10693,7 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 108.1,
+      "price": 108.28,
       "new_price": null,
       "discount_percent": 61,
       "deal_rating": null,
@@ -10844,7 +10844,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     }
   ]
 }
