@@ -2,10 +2,30 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
+    {
+      "id": "df-212a-212x-toner-cartridges-4-pack-m554-m555-m578-compatible-for-hp-212a-212-212x",
+      "title": "212A 212X Toner Cartridges 4-Pack M554 M555 M578 Compatible for HP 212A 212 212X W2120A W2120X Color LaserJet Enterprise M554 M555 M555dn M554dn M555x MFP M578 M578f M578dn M578c M578z Series Printer",
+      "title_en": "212A 212X Toner Cartridges 4-Pack M554 M555 M578 Compatible for HP 212A 212 212X W2120A W2120X Color LaserJet Enterprise M554 M555 M555dn M554dn M555x MFP M578 M578f M578dn M578c M578z Series Printer",
+      "category": "Electronics",
+      "condition": "",
+      "currency": "USD",
+      "price": 40.03,
+      "new_price": null,
+      "discount_percent": 83,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0CYG9GDCQ?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-05",
+      "updated": "2026-12-05",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0CYG9GDCQ",
+      "last_seen": "2026-12-05"
+    },
     {
       "id": "df-ingersoll-rand-2135qxpa-1-2-drive-air-impact-wrench-features-up-to-1-100-ft-lbs-",
       "title": "Ingersoll Rand 2135QXPA 1/2\" Drive Air Impact Wrench | Features up to 1,100 ft-lbs torque output, ideal for assembly, disassembly, and suspension work",
@@ -24,7 +44,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B00PSGQISE",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-kekebee-led-driver-24v-1200w-waterproof-power-supply-ip67-dc-power-supply-24v-50",
@@ -44,7 +64,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F79F24BG",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-15-inch-undermount-kitchen-sink-304-stainless-steel-deep-single-bowl-prep-workst",
@@ -284,7 +304,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CPTKCSJQ",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-kichler-30-led-under-cabinet-light-white-selectable-color-temperatures-adapt-lig",
@@ -384,7 +404,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H8CJPK37",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-delta-faucet-5-spray-in2ition-dual-shower-head-with-handheld-spray-h2okinetic-go",
@@ -424,7 +444,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D6QPG7BH",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-xclifes-labor-saving-arm-jack-2-pack-furniture-lifter-tool-black",
@@ -444,7 +464,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B097K7JG56",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-cisco-catalyst-ws-c2960s-48lps-l-2960-48-port-switch-with-lan-base-software",
@@ -944,7 +964,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0BHVW371Q",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-staircase-balusters-12-pack-hollow-stair-spindles-40-rectangular-frame-with-stra",
@@ -1044,7 +1064,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FMQSC3T5",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-ekena-millwork-cm30dypws-30-od-x-2-1-4-p-dylar-ceiling-medallion-fits-canopies-u",
@@ -1144,7 +1164,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F5H7WMC7",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-washable-outdoor-rug-10x14-modern-area-rugs-outdoor-carpets-bordered-pattern-non",
@@ -1324,7 +1344,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FFCPWYX4",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-enginstar-100w-foldable-solar-panel-w-18v-dc-outlet-for-portable-power-stations-",
@@ -2384,7 +2404,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D73M5SB7",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-ufaucet-30x16-5-inch-undermount-kitchen-sink-16-gauge-304-stainless-steel",
@@ -2864,7 +2884,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FM1YFDGC",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-portable-cordless-car-washer-power-washer-handheld-washer-battery-powered-6-in-1",
@@ -3124,7 +3144,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0BFRZXJFF",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-gregyoung-fardriver-controller-72v-nd72450-controller-72-volt-5000w-bldc-program",
@@ -3184,7 +3204,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B007ZJPJ9Q",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-bbllwj-vintage-green-flower-glass-pendant-lights-3-pack-brass-e26-green-floral-g",
@@ -3204,7 +3224,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FWRVLVB8",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-moen-87042brb-mediterranean-bronze-high-arc-kitchen-faucet-with-soap-dispenser",
@@ -6444,7 +6464,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F1FH14VF",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-kohler-k-35048-4n-bl-elate-single-handle-bathroom-sink-faucet-single-handle-bath",
@@ -8364,7 +8384,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GMT9Y3FD",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-solar-yard-lights-wind-spinners-metal-lotus-flower-garden-decor-led-crackle-glas",
@@ -8384,7 +8404,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GH7CZ7K3",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-kingston-cck225ab-clawfoot-tub-faucet-package-antique-brass-vintage-collection-w",
@@ -8733,18 +8753,18 @@
       "category": "Electronics",
       "condition": "",
       "currency": "USD",
-      "price": 50.0,
+      "price": 54.0,
       "new_price": null,
-      "discount_percent": 83,
+      "discount_percent": 81,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B01H53WZ20?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31ZwZ9puBBL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-25",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B01H53WZ20",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-lordear-black-bar-sink-undermount-15x17-inch-16-gauge-t304",
@@ -9684,7 +9704,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0B9XKGBWF",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-true-thermostat-162f-fixed",
@@ -9844,7 +9864,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G7B887SS",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-400ft-permanent-outdoor-lights-rgb-ic-eaves-lights-for-house",
@@ -10104,7 +10124,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CKNDYBF3",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-2pcs-4-4-actual-3-2-3-2-arc-45-degree-angle-support-brackets-heavy-duty-steel-po",
@@ -10144,7 +10164,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CFYTYTH7",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-delta-trinsic-touchless-kitchen-faucet-with-touch-technology-polished-nickel-kit",
@@ -10224,7 +10244,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DC6CDDLG",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-insinkerator-f-1000-under-sink-water-filter-replacement-cartridge-chlorine-filte",
@@ -10444,7 +10464,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F1F97B4D",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-jaynlt-solar-garden-light",
@@ -10653,18 +10673,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 108.2,
+      "price": 108.16,
       "new_price": null,
       "discount_percent": 61,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B01M751WC3?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41IoAicuP7L._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-14",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B01M751WC3",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-decoktool-3100psi-wall-mounted-powerwasher-with-4-quick-connect-nozzles-foam-can",
@@ -10744,7 +10764,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GRTF9S4Z",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-andy-star-bathroom-lighting-fixtures-over-mirror-2-light-matte-black-vanity-ligh",
