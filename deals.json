@@ -7,6 +7,46 @@
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
     {
+      "id": "df-k55hxjkl-2918-oem-upgraded-1-5-hp-230v-condenser-fan-motor-fits-rheem-ruud-weath",
+      "title": "K55HXJKL-2918 - OEM Upgraded 1/5 HP 230v Condenser Fan Motor Fits Rheem Ruud Weather King Corsaire",
+      "title_en": "K55HXJKL-2918 - OEM Upgraded 1/5 HP 230v Condenser Fan Motor Fits Rheem Ruud Weather King Corsaire",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 54.39,
+      "new_price": null,
+      "discount_percent": 72,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B00C3LQZRG?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/41DV8GH9G2L._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-05",
+      "updated": "2026-12-05",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B00C3LQZRG",
+      "last_seen": "2026-12-05"
+    },
+    {
+      "id": "df-permanent-outdoor-lights-for-house-diy-scene-for-halloween-christmas-decor-100ft",
+      "title": "Permanent Outdoor Lights for House, DIY Scene for Halloween, Christmas Decor, 100ft Permanent Christmas Lights with 60 RGB+IC Eaves Light Outdoor, IP67 Waterproof, Work with Google Assistant, Alexa",
+      "title_en": "Permanent Outdoor Lights for House, DIY Scene for Halloween, Christmas Decor, 100ft Permanent Christmas Lights with 60 RGB+IC Eaves Light Outdoor, IP67 Waterproof, Work with Google Assistant, Alexa",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 46.43,
+      "new_price": null,
+      "discount_percent": 69,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0FNKD362S?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/41z4Mys0NvL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-05",
+      "updated": "2026-12-05",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0FNKD362S",
+      "last_seen": "2026-12-05"
+    },
+    {
       "id": "df-delta-pivotal-brushed-gold-rain-shower-system-rainfall-shower-faucet-set-complet",
       "title": "Delta Pivotal Brushed Gold Rain Shower System, Rainfall Shower Faucet Set Complete, Champagne Bronze",
       "title_en": "Delta Pivotal Brushed Gold Rain Shower System, Rainfall Shower Faucet Set Complete, Champagne Bronze",
@@ -3733,18 +3773,18 @@
       "category": "Garden & Outdoor",
       "condition": "",
       "currency": "USD",
-      "price": 58.76,
+      "price": 58.75,
       "new_price": null,
       "discount_percent": 91,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0H4F6H18Z?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31vf2l7iHJL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-29",
-      "updated": "2026-12-03",
+      "updated": "2026-12-05",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H4F6H18Z",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-gerber-plumbing-parma-widespread-roman-tub-faucet",
@@ -8564,7 +8604,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DQ4X9836",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "df-lithonia-lighting-2x4-led-troffer-light-includes-emergency-battery-backup-stack-",
