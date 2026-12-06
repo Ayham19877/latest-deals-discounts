@@ -7,6 +7,46 @@
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
     {
+      "id": "df-zyan-8-pack-36w-smart-landscape-lights-app-contral-rgbw-color-changing-outdoor-l",
+      "title": "ZYAN 8 Pack 36W Smart Landscape Lights, APP Contral RGBW Color Changing Outdoor Landscape Lights with Remote, Compatible with Alexa and Google Home, IP65 Waterproof, for Garden, Yard, Lawn, Patio",
+      "title_en": "ZYAN 8 Pack 36W Smart Landscape Lights, APP Contral RGBW Color Changing Outdoor Landscape Lights with Remote, Compatible with Alexa and Google Home, IP65 Waterproof, for Garden, Yard, Lawn, Patio",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 42.81,
+      "new_price": null,
+      "discount_percent": 78,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0CWVC2DT1?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/41wf8OQ-T1L._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-06",
+      "updated": "2026-12-06",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0CWVC2DT1",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "id": "df-vt85lp-lamp-vt480g-580-695-595",
+      "title": "VT85LP LAMP VT480G/580/695/595",
+      "title_en": "VT85LP LAMP VT480G/580/695/595",
+      "category": "Electronics",
+      "condition": "",
+      "currency": "USD",
+      "price": 131.32,
+      "new_price": null,
+      "discount_percent": 89,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B000H9HN4A?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/41yrgUnkZDL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-06",
+      "updated": "2026-12-06",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B000H9HN4A",
+      "last_seen": "2026-12-06"
+    },
+    {
       "id": "df-allied-brass-sl-20-2-sgl-shadwell-collection-2-position-multi-hook-spanish-gold",
       "title": "Allied Brass SL-20-2-SGL Shadwell Collection 2 Position Multi Hook, Spanish Gold",
       "title_en": "Allied Brass SL-20-2-SGL Shadwell Collection 2 Position Multi Hook, Spanish Gold",
@@ -4193,18 +4233,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 53.94,
+      "price": 54.94,
       "new_price": null,
-      "discount_percent": 66,
+      "discount_percent": 65,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0DPMHYR8Q?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31HsMvQIUbL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-29",
-      "updated": "2026-11-29",
+      "updated": "2026-12-06",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DPMHYR8Q",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-bakspa-white-glass-wall-light-dia-12-wall-lamp-with-murano-glass-shade-vintage-v",
@@ -8784,7 +8824,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DQ4X9836",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-lithonia-lighting-2x4-led-troffer-light-includes-emergency-battery-backup-stack-",
