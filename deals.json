@@ -2,10 +2,30 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
+    {
+      "id": "df-allied-brass-sl-20-2-sgl-shadwell-collection-2-position-multi-hook-spanish-gold",
+      "title": "Allied Brass SL-20-2-SGL Shadwell Collection 2 Position Multi Hook, Spanish Gold",
+      "title_en": "Allied Brass SL-20-2-SGL Shadwell Collection 2 Position Multi Hook, Spanish Gold",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 12.18,
+      "new_price": null,
+      "discount_percent": 91,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0CHC4HKTX?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-06",
+      "updated": "2026-12-06",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0CHC4HKTX",
+      "last_seen": "2026-12-06"
+    },
     {
       "id": "df-leviton-tdr15-w-15-amp-125-volt-decora-plus-duplex-receptacle-straight-blade-tam",
       "title": "Leviton TDR15-W 15 Amp, 125 Volt, Decora Plus Duplex Receptacle, Straight Blade, Tamper Resistant, Commercial Grade, Self Grounding, White - 10 Pack",
@@ -24,7 +44,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D63KDRPL",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-axor-showersolutions-5-inch-handheld-shower-head-modern-3-spray-powderrain-rain-",
@@ -104,7 +124,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CTKN7KYX",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-kingston-brass-ks3967px-8-in-widespread-bathroom-faucet-brushed-brass-18-38-x-9-",
@@ -124,7 +144,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B07FKBGCMX",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-arris-sbg8300-cable-modem-router-combo-fast-docsis-3-1-gigabit-ac2350-wifi-comca",
@@ -184,7 +204,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B00C3LQZRG",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-permanent-outdoor-lights-for-house-diy-scene-for-halloween-christmas-decor-100ft",
@@ -284,7 +304,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FC2KNCQ5",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-canarm-benni-led-wall-sconce-acrylic-shade-with-silver-base-13w-dimmable-with-3c",
@@ -344,7 +364,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09TBGGLQB",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-zeayoun-30-x-16-gunmetal-black-undermount-kitchen-sink-30-inch-kitchen-sink-304-",
@@ -684,7 +704,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CPTKCSJQ",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-kichler-30-led-under-cabinet-light-white-selectable-color-temperatures-adapt-lig",
@@ -824,7 +844,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D6QPG7BH",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-xclifes-labor-saving-arm-jack-2-pack-furniture-lifter-tool-black",
@@ -2004,7 +2024,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0BYTCRYMM",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-kraus-kore-15-inch-drop-in-top-mount-workstation-16-gauge-single-bowl-stainless-",
@@ -2773,18 +2793,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 19.36,
+      "price": 19.51,
       "new_price": null,
       "discount_percent": 83,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0D73M5SB7?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/21zeZWNwVoL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-01",
-      "updated": "2026-12-05",
+      "updated": "2026-12-06",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D73M5SB7",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-ufaucet-30x16-5-inch-undermount-kitchen-sink-16-gauge-304-stainless-steel",
@@ -3524,7 +3544,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0BFRZXJFF",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-gregyoung-fardriver-controller-72v-nd72450-controller-72-volt-5000w-bldc-program",
@@ -3804,7 +3824,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DG4LN2SV",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-2026-upgrade-igarden-pool-cleaner-k-pro-12h-runtime-cordless-robotic-pool-vacuum",
@@ -4724,7 +4744,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DSDW225F",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-stepperonline-1-axis-stepper-motor-cnc-kit-8-2nm-1161-45oz-in-nema-34-stepper-mo",
@@ -6844,7 +6864,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F1FH14VF",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-kohler-k-35048-4n-bl-elate-single-handle-bathroom-sink-faucet-single-handle-bath",
@@ -7164,7 +7184,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09YVCN82L",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-hammerhead-metal-shower-slide-bar-universal-adjustable-height-27-5-inch-rail-sys",
@@ -7524,7 +7544,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FFT8ZLGN",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-cmrcozira-dusk-to-dawn-vintage-outdoor-post-light-82-7-h-3-headed-lamp-post-with",
@@ -8053,18 +8073,18 @@
       "category": "Electronics",
       "condition": "",
       "currency": "USD",
-      "price": 15.57,
+      "price": 15.46,
       "new_price": null,
       "discount_percent": 96,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0G7CR4QFR?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31251ljOn4L._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-26",
-      "updated": "2026-12-03",
+      "updated": "2026-12-06",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G7CR4QFR",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-stable-pool-ladder-for-above-ground-pool-thicken-304-stainless-steel-above-groun",
@@ -8073,18 +8093,18 @@
       "category": "Garden & Outdoor",
       "condition": "",
       "currency": "USD",
-      "price": 146.4,
+      "price": 137.57,
       "new_price": null,
-      "discount_percent": 70,
+      "discount_percent": 72,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0CT2R1HZR?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41UN5Gyp5YL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-26",
-      "updated": "2026-12-04",
+      "updated": "2026-12-06",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CT2R1HZR",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-doraimi-lighting-3-pack-1-light-hanging-kitchen-island-10-crystal-modern-pendant",
@@ -9004,7 +9024,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B016EX0ZN8",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-lanube-lock-standard-dial-combination-padlock-60-pack-wide-2-in-blue-dial-combo-",
@@ -9433,18 +9453,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 24.21,
+      "price": 19.17,
       "new_price": null,
-      "discount_percent": 81,
+      "discount_percent": 85,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0F6JCRMD8?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41-3kmYHrOL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-23",
-      "updated": "2026-12-03",
+      "updated": "2026-12-06",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F6JCRMD8",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-amerock-18-kane-champagne-bronze-appliance-pull-18-inch-457mm-center-to-center-m",
@@ -9524,7 +9544,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0B9XKGBWF",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-true-thermostat-162f-fixed",
@@ -9904,7 +9924,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D925XZB6",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-malory-brass-top-cover-landscape-well-lights-6-h-12v-low-voltage-outdoor-in-grou",
@@ -9924,7 +9944,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CKNDYBF3",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-2pcs-4-4-actual-3-2-3-2-arc-45-degree-angle-support-brackets-heavy-duty-steel-po",
@@ -9964,7 +9984,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CFYTYTH7",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-delta-trinsic-touchless-kitchen-faucet-with-touch-technology-polished-nickel-kit",
@@ -10464,7 +10484,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B01M751WC3",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-decoktool-3100psi-wall-mounted-powerwasher-with-4-quick-connect-nozzles-foam-can",
@@ -10544,7 +10564,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GRTF9S4Z",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df-andy-star-bathroom-lighting-fixtures-over-mirror-2-light-matte-black-vanity-ligh",
@@ -10604,7 +10624,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     }
   ]
 }
