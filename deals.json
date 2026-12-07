@@ -2,10 +2,90 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
+    {
+      "id": "df-lawyettle-15-in-dusk-to-dawn-outdoor-wall-light-black-waterproof-outside-wall-mo",
+      "title": "Lawyettle 15 in Dusk to Dawn Outdoor Wall Light, Black | Waterproof outside wall mount lantern, exterior wall sconce for front door, garage, porch, patio, and house walls",
+      "title_en": "Lawyettle 15 in Dusk to Dawn Outdoor Wall Light, Black | Waterproof outside wall mount lantern, exterior wall sconce for front door, garage, porch, patio, and house walls",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 15.53,
+      "new_price": null,
+      "discount_percent": 84,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0FGDD429Y?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-07",
+      "updated": "2026-12-07",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0FGDD429Y",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "df-pool-vacuum-for-above-ground-pool-180-mins-runtime-cordless-robotic-pool-cleaner",
+      "title": "Pool Vacuum for Above Ground Pool, 180 Mins Runtime Cordless Robotic Pool Cleaner, Pool Vacuum Flat Pools up to 2000 Sq.Ft, Self-Parking, Dual Brushless Motors for Above-Ground Pools",
+      "title_en": "Pool Vacuum for Above Ground Pool, 180 Mins Runtime Cordless Robotic Pool Cleaner, Pool Vacuum Flat Pools up to 2000 Sq.Ft, Self-Parking, Dual Brushless Motors for Above-Ground Pools",
+      "category": "Garden & Outdoor",
+      "condition": "",
+      "currency": "USD",
+      "price": 48.87,
+      "new_price": null,
+      "discount_percent": 79,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0F6YMX2YL?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-07",
+      "updated": "2026-12-07",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0F6YMX2YL",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "df-kohler-t28130-4-bn-venza-mastershower-transfer-valve-trim-with-lever-handle-sing",
+      "title": "KOHLER T28130-4-BN Venza MasterShower Transfer Valve Trim with Lever Handle, Single Handle Bathroom Faucet, Vibrant Brushed Nickel",
+      "title_en": "KOHLER T28130-4-BN Venza MasterShower Transfer Valve Trim with Lever Handle, Single Handle Bathroom Faucet, Vibrant Brushed Nickel",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 13.26,
+      "new_price": null,
+      "discount_percent": 84,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0B4BQCBLY?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-07",
+      "updated": "2026-12-07",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0B4BQCBLY",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "df-ceversa-36-inch-black-ceiling-fan-no-light-small-wood-ceiling-fans-without-light",
+      "title": "Ceversa 36 Inch Black Ceiling Fan no Light, Small Wood Ceiling Fans without Lights with Remote/Wall Control, 3 Blades Outdoor Propeller for Patio, Indoor, Living Room, Bedroom, Porch, Farmhouse",
+      "title_en": "Ceversa 36 Inch Black Ceiling Fan no Light, Small Wood Ceiling Fans without Lights with Remote/Wall Control, 3 Blades Outdoor Propeller for Patio, Indoor, Living Room, Bedroom, Porch, Farmhouse",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 58.28,
+      "new_price": null,
+      "discount_percent": 63,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0CSKHYV4B?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-07",
+      "updated": "2026-12-07",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0CSKHYV4B",
+      "last_seen": "2026-12-07"
+    },
     {
       "id": "df-netgear-orbi-quad-band-wifi-6e-router-rbre960-security-features-up-to-10-gbps-sp",
       "title": "NETGEAR Orbi Quad-Band WiFi 6E Router (RBRE960), Security Features, Up to 10 Gbps Speed, Covers up to 3,000 sq. ft, 200 Devices, 10 Gig Internet Port, Expandable to Create A Mesh System, AXE11000",
@@ -24,7 +104,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0B9HS91PG",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-ljuren-cordless-vacuum-cleaner-85-000prm-upgraded-dual-suction-cordless-stick-va",
@@ -44,7 +124,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0HFW4Z38S",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-uirway-inground-pool-cover-fits-40x20ft-rectangular-winter-swimming-pools",
@@ -64,7 +144,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H7QYZ4VD",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-stgsivir-all-in-one-computer-pc-22-fhd-display-core-i5-16g-ram-512g-ssd",
@@ -84,7 +164,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CNHBGKPF",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-kingston-ks1496al-vessel-sink-faucet-polished-nickel",
@@ -204,7 +284,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GQQYNWY3",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-wybot-a1-cordless-pool-vacuum-robot-for-above-ground-pool-gray-green-dual-layer-",
@@ -804,7 +884,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0087R56ZM",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-tooliom-6-in-1-ac-dc-tig-welder-with-pulse-110v-220v-dual-voltage-ac-tig-dc-tig-",
@@ -1324,7 +1404,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0968PDK6Z",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-unslot-indent-hex-wash-head-12-14x1-1-4-3-pt-bx-of-3-000",
@@ -1344,7 +1424,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FPZW9JYS",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-new-balance-women-s-fresh-foam-x-1080-v15-running-shoe-black-olivine-9-5-x-wide",
@@ -1524,7 +1604,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H9RGCDVP",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-wireless-earbuds-2026-bluetooth-5-4-headphones-bass-stereo-ear-buds-with-noise-c",
@@ -1784,7 +1864,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CTKN7KYX",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-kingston-brass-ks3967px-8-in-widespread-bathroom-faucet-brushed-brass-18-38-x-9-",
@@ -1804,7 +1884,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B07FKBGCMX",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-arris-sbg8300-cable-modem-router-combo-fast-docsis-3-1-gigabit-ac2350-wifi-comca",
@@ -4453,18 +4533,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 19.51,
+      "price": 19.45,
       "new_price": null,
       "discount_percent": 83,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0D73M5SB7?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/21zeZWNwVoL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-01",
-      "updated": "2026-12-06",
+      "updated": "2026-12-07",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D73M5SB7",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-ufaucet-30x16-5-inch-undermount-kitchen-sink-16-gauge-304-stainless-steel",
@@ -5864,7 +5944,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DPMHYR8Q",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-bakspa-white-glass-wall-light-dia-12-wall-lamp-with-murano-glass-shade-vintage-v",
@@ -6664,7 +6744,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G638KGP1",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-30-inch-black-undermount-kitchen-sink-stainless-steel-workstation-sink-16-gauge-",
@@ -6753,18 +6833,18 @@
       "category": "Sports & Outdoors",
       "condition": "",
       "currency": "USD",
-      "price": 78.9,
+      "price": 81.76,
       "new_price": null,
-      "discount_percent": 78,
+      "discount_percent": 77,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B08X6D59HS?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/51445poYG-L._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-28",
-      "updated": "2026-11-29",
+      "updated": "2026-12-07",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B08X6D59HS",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-leaf-blower-electric-cordless-990000-rpm-high-speed-6000mah-large-capacity-batte",
@@ -9124,7 +9204,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CZ15ZB4F",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-moen-s62101nl-weymouth-single-handle-traditional-bar-faucet-polished-nickel",
@@ -9413,18 +9493,18 @@
       "category": "Electronics",
       "condition": "",
       "currency": "USD",
-      "price": 15.46,
+      "price": 15.4,
       "new_price": null,
       "discount_percent": 96,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0G7CR4QFR?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31251ljOn4L._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-26",
-      "updated": "2026-12-06",
+      "updated": "2026-12-07",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G7CR4QFR",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-stable-pool-ladder-for-above-ground-pool-thicken-304-stainless-steel-above-groun",
@@ -9524,7 +9604,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F9SS7DFM",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-200-psi-air-bag-heavy-duty-single-bellow-air-spring-bag-kit-replacement-for-fire",
@@ -9704,7 +9784,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GH7CZ7K3",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-kingston-cck225ab-clawfoot-tub-faucet-package-antique-brass-vintage-collection-w",
@@ -10344,7 +10424,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B06ZYB8K77",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-gajttr-77-solar-street-light-with-water-filled-base-no-drilling-outdoor-lamp-pos",
@@ -11004,7 +11084,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D925XZB6",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-malory-brass-top-cover-landscape-well-lights-6-h-12v-low-voltage-outdoor-in-grou",
@@ -11064,7 +11144,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CFYTYTH7",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-delta-trinsic-touchless-kitchen-faucet-with-touch-technology-polished-nickel-kit",
@@ -11544,7 +11624,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B01M751WC3",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "df-decoktool-3100psi-wall-mounted-powerwasher-with-4-quick-connect-nozzles-foam-can",
@@ -11684,7 +11764,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     }
   ]
 }
