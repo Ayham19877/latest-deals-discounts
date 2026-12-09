@@ -2,7 +2,7 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
@@ -664,7 +664,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F93KDPQH",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-95kpa-vacuum-sealer-machine-with-aqualock-technology-dual-pump-automatic-food-se",
@@ -764,7 +764,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0B9Q8K194",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-betollo-2025-new-100g-ro-booster-pump-kit-1-4-bring-the-high-voltage-and-low-vol",
@@ -784,7 +784,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FBVZNCXB",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-kacubaku-smart-watch-for-women-health-monitor-fitness-watch",
@@ -904,7 +904,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F4DG74XT",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-benicefun-42-inch-small-wooden-ceiling-fan-without-lights-3-blade-propeller-remo",
@@ -1044,7 +1044,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F4KQDDPF",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-little-giant-velocity-aluminum-ladder-14-ft-reach-15413-001",
@@ -1084,7 +1084,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DFM9XFZ5",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-dayone-touchless-brushed-nickel-kitchen-faucet-pull-down-sprayer-farmhouse-cupc-",
@@ -1164,7 +1164,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B07YNHXX8D",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-outdoor-kitchen-doors-24-w-x-24-h-304-stainless-steel-never-rust-bbq-access-door",
@@ -1204,7 +1204,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GPN49VRR",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-oemtools-24384-wi-fi-borescope-with-9-mm-camera-1-pack",
@@ -1504,7 +1504,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GG5RMXLX",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-delta-modern-14-series-round-rain-shower-system-faucet-set-rainfall-chrome-showe",
@@ -1913,18 +1913,18 @@
       "category": "Electronics",
       "condition": "",
       "currency": "USD",
-      "price": 10.6,
+      "price": 10.61,
       "new_price": null,
       "discount_percent": 94,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0GWTRDH94?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31ZXLy1CiYL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-07",
-      "updated": "2026-12-08",
+      "updated": "2026-12-09",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GWTRDH94",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-android-15-4g-64g-car-stereo-for-toyota-rush-daihatsu-terios-2006-2016-with-wire",
@@ -3684,7 +3684,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0040YRXVG",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-hwh-modern-black-wall-sconces-set-of-2-27-inch-vanity-light-5hzg105b-2-bk-vertic",
@@ -4044,7 +4044,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CTKN7KYX",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-kingston-brass-ks3967px-8-in-widespread-bathroom-faucet-brushed-brass-18-38-x-9-",
@@ -4764,7 +4764,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D6QPG7BH",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-xclifes-labor-saving-arm-jack-2-pack-furniture-lifter-tool-black",
@@ -5844,7 +5844,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B08CV3DS6T",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-delta-saylor-brushed-gold-bathroom-faucet-3-hole-8-inch-widespread-bathroom-sink",
@@ -6264,7 +6264,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FMYQN6KN",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-fhumsh-wireless-earbuds-bluetooth-5-3-headphones",
@@ -6284,7 +6284,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FNCSTNSV",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-bed-vacuum-cleaner-mattress-vacuum-cleaner-16kpa-powerful-handheld-vacuums-with-",
@@ -7704,7 +7704,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DWTBMJH5",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-annquan-4-7-pop-up-outlet-waterproof-smart-countertop-power-strip-with-2-usb-c-u",
@@ -8984,7 +8984,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B083S8V1FH",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-sundale-outdoor-olefin-15-ft-patio-umbrella-with-base-and-cover-beige-olefin-5-y",
@@ -9304,7 +9304,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GX5HSBD8",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-aphyni-14-2-inch-flush-mount-led-ceiling-light-with-night-light-unique-planetary",
@@ -9693,18 +9693,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 50.2,
+      "price": 58.81,
       "new_price": null,
-      "discount_percent": 68,
+      "discount_percent": 63,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0GCHYQVJC?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41Vqpf9CLXL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-28",
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GCHYQVJC",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-extra-large-inflatable-pool-with-canopy-pump-145-x-74-x-22-large-blow-up-pool-fo",
@@ -10153,18 +10153,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 9.69,
+      "price": 8.8,
       "new_price": null,
-      "discount_percent": 83,
+      "discount_percent": 85,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0CRVLT75S?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/314YBcjz2RL._AC_UL200_SR220,200_.jpg",
       "posted_at": "2026-11-27",
-      "updated": "2026-12-03",
+      "updated": "2026-12-09",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CRVLT75S",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-2-pack-farmhouse-retro-style-ceiling-light-fixtures-super-bright-e26-base-anti-c",
@@ -10284,7 +10284,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FFT8ZLGN",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-cmrcozira-dusk-to-dawn-vintage-outdoor-post-light-82-7-h-3-headed-lamp-post-with",
@@ -10964,7 +10964,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09KW4WDKS",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-amerock-25-pack-3-3-4-versa-champagne-bronze-drawer-pull",
@@ -12044,7 +12044,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FBWLZ2NP",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-boahaus-amelia-vanity-desk-with-led-mirror-complete-makeup-station-with-11-drawe",
@@ -12504,7 +12504,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D9NWXGGT",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-kingston-ks3033kps-three-way-diverter-valve-antique-brass",
@@ -12684,7 +12684,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GRTF9S4Z",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-andy-star-bathroom-lighting-fixtures-over-mirror-2-light-matte-black-vanity-ligh",
@@ -12744,7 +12744,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     }
   ]
 }
