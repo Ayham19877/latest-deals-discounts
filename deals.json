@@ -2,10 +2,90 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
+    {
+      "id": "df-sealmaster-tft-22tc-1-standard-duty-flange-unit-2-bolt-regreasable-contact-seals",
+      "title": "Sealmaster TFT-22TC-1 Standard Duty Flange Unit, 2 Bolt, Regreasable, Contact Seals, Skwezloc Collar, Cast Iron Housing, 1-3/8\" Bore, 4-7/8\" Overall Length, 3-15/16\" Bolt Hole Spacing Width, 7/8\" Flange Height",
+      "title_en": "Sealmaster TFT-22TC-1 Standard Duty Flange Unit, 2 Bolt, Regreasable, Contact Seals, Skwezloc Collar, Cast Iron Housing, 1-3/8\" Bore, 4-7/8\" Overall Length, 3-15/16\" Bolt Hole Spacing Width, 7/8\" Flange Height",
+      "category": "Industrial & Scientific",
+      "condition": "",
+      "currency": "USD",
+      "price": 53.77,
+      "new_price": null,
+      "discount_percent": 80,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B008FEUCD8?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/416DeGiNImL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-10",
+      "updated": "2026-12-10",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B008FEUCD8",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "df-18-x-12-x-7-corrugated-boxes",
+      "title": "18 x 12 x 7\" Corrugated Boxes",
+      "title_en": "18 x 12 x 7\" Corrugated Boxes",
+      "category": "Industrial & Scientific",
+      "condition": "",
+      "currency": "USD",
+      "price": 55.69,
+      "new_price": null,
+      "discount_percent": 95,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B000ZJSP1M?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/31hY5bV7hiL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-10",
+      "updated": "2026-12-10",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B000ZJSP1M",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "df-goldenwarm-40-pack-5-inch-gold-cabinet-handles-brushed-brass-kitchen-pulls-screw",
+      "title": "Goldenwarm 40 Pack 5 Inch Gold Cabinet Handles Brushed Brass Kitchen Pulls | Screws Included, Easy Installation, Modern Style, Stainless Steel, Smooth Edges, Ideal for Cupboards, Drawers, and Furniture",
+      "title_en": "Goldenwarm 40 Pack 5 Inch Gold Cabinet Handles Brushed Brass Kitchen Pulls | Screws Included, Easy Installation, Modern Style, Stainless Steel, Smooth Edges, Ideal for Cupboards, Drawers, and Furniture",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 23.4,
+      "new_price": null,
+      "discount_percent": 71,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0CRGLDBDN?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/414mzAabisL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-10",
+      "updated": "2026-12-10",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0CRGLDBDN",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "df-besy-tub-filler-freestanding-bathtub-faucet-waterfall-stand-tub-faucet-floor-mou",
+      "title": "BESy Tub Filler Freestanding Bathtub Faucet Waterfall Stand Tub Faucet | Floor Mount Brass Single Handle Bathroom Bath Shower Faucets, High Flow with 2 Function Handheld Sprayer Gold",
+      "title_en": "BESy Tub Filler Freestanding Bathtub Faucet Waterfall Stand Tub Faucet | Floor Mount Brass Single Handle Bathroom Bath Shower Faucets, High Flow with 2 Function Handheld Sprayer Gold",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 67.78,
+      "new_price": null,
+      "discount_percent": 66,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0B5DC4KM3?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/31Q96LpkokL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-10",
+      "updated": "2026-12-10",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0B5DC4KM3",
+      "last_seen": "2026-12-10"
+    },
     {
       "id": "df-onsite-laptop-win-dev-15",
       "title": "Onsite Laptop - Win Dev 15",
@@ -84,7 +164,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F4KPM32P",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-kohler-kts35920-4-cp-castia-by-studio-mcgee-pressure-balanced-valve-trim-only-wi",
@@ -184,7 +264,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G1ZBRDG8",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-luminara-heritage-lantern-with-outdoor-flameless-candle-and-remote-9-5-inch-blac",
@@ -204,7 +284,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0BKCRN8DM",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-probrico-6-pack-flat-black-entry-door-knob-lock-set-and-double-cylinder-deadbolt",
@@ -224,7 +304,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B081DWRZK1",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-kingston-brass-fsc1975acl-american-classic-widespread-bathroom-faucet-oil-rubbed",
@@ -244,7 +324,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B01N9659P4",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-filn-50pcs-12mm-1-2-led-indicator-light-110v-120v-125v-ac-ip67-red-black-metal-z",
@@ -324,7 +404,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0BNL5LV46",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-ekena-millwork-corw06x07x13deal-devon-traditional-wood-corbels-6-w-x-7-d-x-13-1-",
@@ -904,7 +984,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FLKQ8B91",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-irobot-set-of-3-dirt-removal-bags-for-roomba-105-105-405-505-robots-3-pack-autoe",
@@ -1744,7 +1824,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DY1Y6WLD",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-delta-faucet-7-setting-in2ition-2-in-1-dual-shower-head-with-proclean-spray-hose",
@@ -2024,7 +2104,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B00YE5HVB8",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-allsaints-women-s-pants-vin-velvet-sweatpant-black-l",
@@ -3244,7 +3324,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F4KQDDPF",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-little-giant-velocity-aluminum-ladder-14-ft-reach-15413-001",
@@ -3284,7 +3364,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DFM9XFZ5",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-dayone-touchless-brushed-nickel-kitchen-faucet-pull-down-sprayer-farmhouse-cupc-",
@@ -4004,7 +4084,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G6JTNT22",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-nuptio-gold-stands-for-centerpieces-geometric-column-23-6-tall-10-pcs",
@@ -6224,7 +6304,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CGXSB4BD",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-cobalt-drill-bit-m35-hss-with-5-cobalt-din-338-twist-drill-for-hardened-steel-st",
@@ -6244,7 +6324,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CTKN7KYX",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-kingston-brass-ks3967px-8-in-widespread-bathroom-faucet-brushed-brass-18-38-x-9-",
@@ -6964,7 +7044,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D6QPG7BH",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-xclifes-labor-saving-arm-jack-2-pack-furniture-lifter-tool-black",
@@ -6984,7 +7064,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B097K7JG56",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-cisco-catalyst-ws-c2960s-48lps-l-2960-48-port-switch-with-lan-base-software",
@@ -7404,7 +7484,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FK4F3W2V",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-kohler-k-14406-3-sn-purist-widespread-bathroom-sink-faucet-bathroom-faucets-3-ho",
@@ -8924,7 +9004,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D73M5SB7",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-ufaucet-30x16-5-inch-undermount-kitchen-sink-16-gauge-304-stainless-steel",
@@ -8953,18 +9033,18 @@
       "category": "Sports & Outdoors",
       "condition": "",
       "currency": "USD",
-      "price": 43.9,
+      "price": 43.97,
       "new_price": null,
       "discount_percent": 86,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B00NBQ9AWE?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41HGrEVeCyL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-01",
-      "updated": "2026-12-02",
+      "updated": "2026-12-10",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B00NBQ9AWE",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-ice-maker",
@@ -9904,7 +9984,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DWTBMJH5",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-annquan-4-7-pop-up-outlet-waterproof-smart-countertop-power-strip-with-2-usb-c-u",
@@ -12584,7 +12664,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09KW4WDKS",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-amerock-25-pack-3-3-4-versa-champagne-bronze-drawer-pull",
@@ -14104,7 +14184,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H24Z2WH1",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-frstem-automatic-wire-stripper-machine-with-9-channels-7-blades-0-06-0-79-electr",
@@ -14304,7 +14384,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GRTF9S4Z",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-andy-star-bathroom-lighting-fixtures-over-mirror-2-light-matte-black-vanity-ligh",
@@ -14344,7 +14424,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     }
   ]
 }
