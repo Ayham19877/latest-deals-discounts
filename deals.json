@@ -7,6 +7,26 @@
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
     {
+      "id": "df-kohler-k-97172-na-dtv-data-cable-for-k-682-k-six-port-valve-use-with-dtv-showeri",
+      "title": "KOHLER K-97172-NA DTV+ Data Cable for K-682-K Six Port Valve, Use with DTV Showering System, RJ11 Cable Length 30' (9.1m)",
+      "title_en": "KOHLER K-97172-NA DTV+ Data Cable for K-682-K Six Port Valve, Use with DTV Showering System, RJ11 Cable Length 30' (9.1m)",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 46.96,
+      "new_price": null,
+      "discount_percent": 76,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B00SK0I298?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/21xG7jBg6aL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-10",
+      "updated": "2026-12-10",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B00SK0I298",
+      "last_seen": "2026-12-10"
+    },
+    {
       "id": "df-sealmaster-tft-22tc-1-standard-duty-flange-unit-2-bolt-regreasable-contact-seals",
       "title": "Sealmaster TFT-22TC-1 Standard Duty Flange Unit, 2 Bolt, Regreasable, Contact Seals, Skwezloc Collar, Cast Iron Housing, 1-3/8\" Bore, 4-7/8\" Overall Length, 3-15/16\" Bolt Hole Spacing Width, 7/8\" Flange Height",
       "title_en": "Sealmaster TFT-22TC-1 Standard Duty Flange Unit, 2 Bolt, Regreasable, Contact Seals, Skwezloc Collar, Cast Iron Housing, 1-3/8\" Bore, 4-7/8\" Overall Length, 3-15/16\" Bolt Hole Spacing Width, 7/8\" Flange Height",
@@ -104,7 +124,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B089YJZC8P",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-kraus-oletto-tall-modern-single-handle-touch-kitchen-sink-faucet-with-pull-down-",
@@ -6533,18 +6553,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 123.6,
+      "price": 119.14,
       "new_price": null,
-      "discount_percent": 54,
+      "discount_percent": 56,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B001EQ85TC?tag=latestdealsdi-20",
       "image": "",
       "posted_at": "2026-12-05",
-      "updated": "2026-12-05",
+      "updated": "2026-12-10",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B001EQ85TC",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-honeywell-home-rth9600wf-smart-color-thermostat-energy-star-wi-fi-programmable-t",
@@ -11333,18 +11353,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 34.94,
+      "price": 35.32,
       "new_price": null,
-      "discount_percent": 73,
+      "discount_percent": 72,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0GK1FYDZ4?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/21Sp8Vexb3L._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-28",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GK1FYDZ4",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-lordear-undermount-bar-sink-15-x-19-x-10-inch-kitchen-sink-16-gauge-stainless-st",
@@ -12564,7 +12584,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GH7CZ7K3",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-kingston-cck225ab-clawfoot-tub-faucet-package-antique-brass-vintage-collection-w",
