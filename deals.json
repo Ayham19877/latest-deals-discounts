@@ -7,6 +7,66 @@
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
     {
+      "id": "df-onsite-laptop-win-dev-15",
+      "title": "Onsite Laptop - Win Dev 15",
+      "title_en": "Onsite Laptop - Win Dev 15",
+      "category": "Electronics",
+      "condition": "",
+      "currency": "USD",
+      "price": 920.0,
+      "new_price": null,
+      "discount_percent": 99,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B089YJZC8P?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/210zMVuHg0L._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-09",
+      "updated": "2026-12-09",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B089YJZC8P",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "id": "df-kraus-oletto-tall-modern-single-handle-touch-kitchen-sink-faucet-with-pull-down-",
+      "title": "KRAUS Oletto Tall Modern Single-Handle Touch Kitchen Sink Faucet with Pull Down Sprayer in Matte Black, KTF-3101MB",
+      "title_en": "KRAUS Oletto Tall Modern Single-Handle Touch Kitchen Sink Faucet with Pull Down Sprayer in Matte Black, KTF-3101MB",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 131.8,
+      "new_price": null,
+      "discount_percent": 54,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B082LSMLHQ?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/51frUyFK3CL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-09",
+      "updated": "2026-12-09",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B082LSMLHQ",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "id": "df-kohler-universal-rite-temp-pb-vlv-kit-pex-stop",
+      "title": "KOHLER UNIVERSAL RITE-TEMP™ PB VLV KIT,PEX-STOP",
+      "title_en": "KOHLER UNIVERSAL RITE-TEMP™ PB VLV KIT,PEX-STOP",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 35.9,
+      "new_price": null,
+      "discount_percent": 71,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B07KGHFT9C?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/41tz0c0RW5L._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-09",
+      "updated": "2026-12-09",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B07KGHFT9C",
+      "last_seen": "2026-12-09"
+    },
+    {
       "id": "df-knobwell-5-pack-exterior-door-handle-with-deadbolt-brushed-nickel-entry-door-loc",
       "title": "KNOBWELL 5 Pack Exterior Door Handle with Deadbolt, Brushed Nickel Entry Door Locksets with Deadbolt, Single Cylinder Handle with Lock and Key(Keyed Alike)",
       "title_en": "KNOBWELL 5 Pack Exterior Door Handle with Deadbolt, Brushed Nickel Entry Door Locksets with Deadbolt, Single Cylinder Handle with Lock and Key(Keyed Alike)",
@@ -24,7 +84,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F4KPM32P",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-kohler-kts35920-4-cp-castia-by-studio-mcgee-pressure-balanced-valve-trim-only-wi",
@@ -44,7 +104,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CV5S793T",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-samsung-galaxy-ring-ai-smart-ring-size-first-w-sizing-kit-no-app-subscription-fi",
@@ -184,7 +244,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B01N9659P4",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-filn-50pcs-12mm-1-2-led-indicator-light-110v-120v-125v-ac-ip67-red-black-metal-z",
@@ -264,7 +324,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0BNL5LV46",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-ekena-millwork-corw06x07x13deal-devon-traditional-wood-corbels-6-w-x-7-d-x-13-1-",
@@ -844,7 +904,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FLKQ8B91",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-irobot-set-of-3-dirt-removal-bags-for-roomba-105-105-405-505-robots-3-pack-autoe",
@@ -1684,7 +1744,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DY1Y6WLD",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-delta-faucet-7-setting-in2ition-2-in-1-dual-shower-head-with-proclean-spray-hose",
@@ -1964,7 +2024,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B00YE5HVB8",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-allsaints-women-s-pants-vin-velvet-sweatpant-black-l",
@@ -3184,7 +3244,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F4KQDDPF",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-little-giant-velocity-aluminum-ladder-14-ft-reach-15413-001",
@@ -3224,7 +3284,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DFM9XFZ5",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-dayone-touchless-brushed-nickel-kitchen-faucet-pull-down-sprayer-farmhouse-cupc-",
@@ -3944,7 +4004,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G6JTNT22",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-nuptio-gold-stands-for-centerpieces-geometric-column-23-6-tall-10-pcs",
@@ -6164,7 +6224,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CGXSB4BD",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-cobalt-drill-bit-m35-hss-with-5-cobalt-din-338-twist-drill-for-hardened-steel-st",
@@ -6184,7 +6244,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CTKN7KYX",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-kingston-brass-ks3967px-8-in-widespread-bathroom-faucet-brushed-brass-18-38-x-9-",
@@ -6904,7 +6964,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D6QPG7BH",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-xclifes-labor-saving-arm-jack-2-pack-furniture-lifter-tool-black",
@@ -6924,7 +6984,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B097K7JG56",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-cisco-catalyst-ws-c2960s-48lps-l-2960-48-port-switch-with-lan-base-software",
@@ -7344,7 +7404,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FK4F3W2V",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-kohler-k-14406-3-sn-purist-widespread-bathroom-sink-faucet-bathroom-faucets-3-ho",
@@ -8864,7 +8924,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D73M5SB7",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-ufaucet-30x16-5-inch-undermount-kitchen-sink-16-gauge-304-stainless-steel",
@@ -9844,7 +9904,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DWTBMJH5",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-annquan-4-7-pop-up-outlet-waterproof-smart-countertop-power-strip-with-2-usb-c-u",
@@ -12524,7 +12584,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09KW4WDKS",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df-amerock-25-pack-3-3-4-versa-champagne-bronze-drawer-pull",
@@ -14233,7 +14293,7 @@
       "category": "Garden & Outdoor",
       "condition": "",
       "currency": "USD",
-      "price": 84.34,
+      "price": 84.32,
       "new_price": null,
       "discount_percent": 76,
       "deal_rating": null,
@@ -14284,7 +14344,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-09"
     }
   ]
 }
