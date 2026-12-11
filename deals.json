@@ -7,6 +7,26 @@
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
     {
+      "id": "df-margar-14-scarifier-blade-mowers-spindle",
+      "title": "MARGAR 14'' Scarifier Blade, Mowers Spindle",
+      "title_en": "MARGAR 14'' Scarifier Blade, Mowers Spindle",
+      "category": "Garden & Outdoor",
+      "condition": "",
+      "currency": "USD",
+      "price": 40.75,
+      "new_price": null,
+      "discount_percent": 85,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0FG37NWSS?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/41fJgL9k9yL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-10",
+      "updated": "2026-12-10",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0FG37NWSS",
+      "last_seen": "2026-12-10"
+    },
+    {
       "id": "df-g-promise-all-metal-10-rain-shower-head-with-handheld-for-bathroom-upgrade-all-m",
       "title": "G-Promise All Metal 10\" Rain Shower Head with Handheld for Bathroom Upgrade | All Metal, Built to Last, Full Body Coverage, Adjustable Height & Angle for All Heights, Extra Long Hose, Easy Install",
       "title_en": "G-Promise All Metal 10\" Rain Shower Head with Handheld for Bathroom Upgrade | All Metal, Built to Last, Full Body Coverage, Adjustable Height & Angle for All Heights, Extra Long Hose, Easy Install",
@@ -14633,18 +14653,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 130.27,
+      "price": 130.23,
       "new_price": null,
       "discount_percent": 76,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0FGFVRGTC?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41fcTHFqiFL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-15",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FGFVRGTC",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "df-1100w-air-blower-for-inflatables-commercial-bounce-house-electric-blower-work-fo",
