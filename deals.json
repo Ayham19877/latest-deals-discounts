@@ -7,6 +7,46 @@
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
     {
+      "id": "df-delta-trinsic-chrome-kitchen-faucet-with-pull-down-sprayer-modern-single-hole-ki",
+      "title": "Delta Trinsic Chrome Kitchen Faucet with Pull Down Sprayer, Modern Single Hole Kitchen Sink Faucet, Single Handle, Chrome 9159-DST",
+      "title_en": "Delta Trinsic Chrome Kitchen Faucet with Pull Down Sprayer, Modern Single Hole Kitchen Sink Faucet, Single Handle, Chrome 9159-DST",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 164.11,
+      "new_price": null,
+      "discount_percent": 67,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0050EN88M?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-11",
+      "updated": "2026-12-11",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0050EN88M",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "id": "df-bosch-hdg214-2-1-4-in-diamond-hole-saw-black",
+      "title": "BOSCH HDG214 2-1/4 In. Diamond Hole Saw , Black",
+      "title_en": "BOSCH HDG214 2-1/4 In. Diamond Hole Saw , Black",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 18.83,
+      "new_price": null,
+      "discount_percent": 75,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B003K33U10?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-11",
+      "updated": "2026-12-11",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B003K33U10",
+      "last_seen": "2026-12-11"
+    },
+    {
       "id": "df-delta-modern-14-series-square-rain-shower-system-faucet-set-rainfall-chrome-show",
       "title": "Delta Modern 14 Series Square Rain Shower System Faucet Set, Rainfall Chrome Shower Head and Handle Set, Valve Trim Kit, 10 Inch, Chrome 342701",
       "title_en": "Delta Modern 14 Series Square Rain Shower System Faucet Set, Rainfall Chrome Shower Head and Handle Set, Valve Trim Kit, 10 Inch, Chrome 342701",
@@ -13864,7 +13904,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D925XZB6",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-malory-brass-top-cover-landscape-well-lights-6-h-12v-low-voltage-outdoor-in-grou",
