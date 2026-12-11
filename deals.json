@@ -2,10 +2,30 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
+    {
+      "id": "df-barsuns-boat-rudder-pirate-nautical-wall-sconce-plug-in-or-hardwire-indoor-antiq",
+      "title": "BARSUNS Boat Rudder Pirate Nautical Wall Sconce Plug in or Hardwire, Indoor Antique Vintage Coastal Beach Ocean Themed Wall Light",
+      "title_en": "BARSUNS Boat Rudder Pirate Nautical Wall Sconce Plug in or Hardwire, Indoor Antique Vintage Coastal Beach Ocean Themed Wall Light",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 39.69,
+      "new_price": null,
+      "discount_percent": 69,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0F2YYZGCB?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-11",
+      "updated": "2026-12-11",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0F2YYZGCB",
+      "last_seen": "2026-12-11"
+    },
     {
       "id": "df-margar-14-scarifier-blade-mowers-spindle",
       "title": "MARGAR 14'' Scarifier Blade, Mowers Spindle",
@@ -24,7 +44,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FG37NWSS",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-g-promise-all-metal-10-rain-shower-head-with-handheld-for-bathroom-upgrade-all-m",
@@ -84,7 +104,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H4FC8MQS",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-lamqee-flush-mount-ceiling-light-with-clear-hammered-glass-industrial-2-lights-f",
@@ -104,7 +124,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CWXP6XB7",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-cash-acme-eb45-pressure-regulating-valve-double-union-1-1-4-inch-expansion-metal",
@@ -504,7 +524,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GTL76TDL",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-17ft-outdoor-christmas-tree-with-lights-smart-rgbw-led-lighted-xmas-tree-diy-pat",
@@ -644,7 +664,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B008939QG4",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-american-standard-7061131-295-aspirations-single-handle-petite-bathroom-faucet-1",
@@ -744,7 +764,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DMVGM2J6",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-ruvati-31-in-16-gauge-stainless-undermount-kitchen-sink-rvm5931-stainless-steel-",
@@ -864,7 +884,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FNQFH8MG",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-philips-150-watt-equivalent-b39-led-blunt-shape-dimmable-light-bulb",
@@ -1024,7 +1044,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FDH1CC77",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-kohler-k-97172-na-dtv-data-cable-for-k-682-k-six-port-valve-use-with-dtv-showeri",
@@ -1064,7 +1084,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B008FEUCD8",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-18-x-12-x-7-corrugated-boxes",
@@ -1224,7 +1244,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CV5S793T",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-samsung-galaxy-ring-ai-smart-ring-size-first-w-sizing-kit-no-app-subscription-fi",
@@ -2024,7 +2044,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FLKQ8B91",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-irobot-set-of-3-dirt-removal-bags-for-roomba-105-105-405-505-robots-3-pack-autoe",
@@ -3144,7 +3164,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B00YE5HVB8",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-allsaints-women-s-pants-vin-velvet-sweatpant-black-l",
@@ -3384,7 +3404,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FFGL9WJH",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-steel-dragon-tools-8-stainless-steel-surface-cleaner-pressure-washer-attachment-",
@@ -5124,7 +5144,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G6JTNT22",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-nuptio-gold-stands-for-centerpieces-geometric-column-23-6-tall-10-pcs",
@@ -6104,7 +6124,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GDZWHRDB",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-outdoor-adirondack-chair-cushion-50x20-8x4-inch-2-pack-waterproof-rocking-chairs",
@@ -6113,18 +6133,18 @@
       "category": "Garden & Outdoor",
       "condition": "",
       "currency": "USD",
-      "price": 48.51,
+      "price": 46.74,
       "new_price": null,
-      "discount_percent": 75,
+      "discount_percent": 76,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0FRMTNHLD?tag=latestdealsdi-20",
       "image": "",
       "posted_at": "2026-12-06",
-      "updated": "2026-12-06",
+      "updated": "2026-12-11",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FRMTNHLD",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-mzk-30v-lawn-mower-with-15-cutting-deck-and-foldable-handle-quiet-electric-mower",
@@ -7344,7 +7364,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CGXSB4BD",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-cobalt-drill-bit-m35-hss-with-5-cobalt-din-338-twist-drill-for-hardened-steel-st",
@@ -8524,7 +8544,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FK4F3W2V",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-kohler-k-14406-3-sn-purist-widespread-bathroom-sink-faucet-bathroom-faucets-3-ho",
@@ -10044,7 +10064,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D73M5SB7",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-ufaucet-30x16-5-inch-undermount-kitchen-sink-16-gauge-304-stainless-steel",
@@ -10284,7 +10304,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B00XKBB7LM",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-pureby-pool-pump-2-0hp-115v-two-speed-above-ground-pool-centrifugal-pumps-self-p",
@@ -11253,18 +11273,18 @@
       "category": "Garden & Outdoor",
       "condition": "",
       "currency": "USD",
-      "price": 152.92,
+      "price": 154.5,
       "new_price": null,
       "discount_percent": 71,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0H15243CR?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41BIBI9zxyL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-29",
-      "updated": "2026-12-09",
+      "updated": "2026-12-11",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H15243CR",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-jaymp-35cm-wabi-sabi-pendant-light-for-dining-room-kitchen-island-hallway-farmho",
@@ -13404,7 +13424,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B082YWC3MV",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-patio-kingdom-15ft-patio-umbrella-with-solar-lights-double-sided-extra-large-out",
@@ -13673,18 +13693,18 @@
       "category": "Home & Kitchen",
       "condition": "",
       "currency": "USD",
-      "price": 33.67,
+      "price": 35.24,
       "new_price": null,
-      "discount_percent": 95,
+      "discount_percent": 94,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0GSGCCT5W?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41iRfLl4nfL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-23",
-      "updated": "2026-12-09",
+      "updated": "2026-12-11",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GSGCCT5W",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-scythe-mugen-5-rev-b-scmg-5100-cpu-cooler",
@@ -14584,7 +14604,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F1F97B4D",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-jaynlt-solar-garden-light",
@@ -14624,7 +14644,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H24Z2WH1",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-frstem-automatic-wire-stripper-machine-with-9-channels-7-blades-0-06-0-79-electr",
@@ -14644,7 +14664,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D9NWXGGT",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-kingston-ks3033kps-three-way-diverter-valve-antique-brass",
@@ -14864,7 +14884,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     }
   ]
 }
