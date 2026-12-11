@@ -7,6 +7,26 @@
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
     {
+      "id": "df-kingston-brass-k125a2-victorian-raindrop-shower-head-10-inch-polished-brass",
+      "title": "Kingston Brass K125A2 Victorian Raindrop Shower Head, 10-Inch, Polished Brass",
+      "title_en": "Kingston Brass K125A2 Victorian Raindrop Shower Head, 10-Inch, Polished Brass",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 30.35,
+      "new_price": null,
+      "discount_percent": 81,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0004JNLWG?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/41A9i6IrJXL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-11",
+      "updated": "2026-12-11",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0004JNLWG",
+      "last_seen": "2026-12-11"
+    },
+    {
       "id": "df-barsuns-boat-rudder-pirate-nautical-wall-sconce-plug-in-or-hardwire-indoor-antiq",
       "title": "BARSUNS Boat Rudder Pirate Nautical Wall Sconce Plug in or Hardwire, Indoor Antique Vintage Coastal Beach Ocean Themed Wall Light",
       "title_en": "BARSUNS Boat Rudder Pirate Nautical Wall Sconce Plug in or Hardwire, Indoor Antique Vintage Coastal Beach Ocean Themed Wall Light",
@@ -964,7 +984,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B008J0TDLU",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-twinkly-strings-250-rgb-led-string-lights-indoor-outdoor-66-5ft-app-controlled-m",
@@ -3293,18 +3313,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 103.93,
+      "price": 112.09,
       "new_price": null,
-      "discount_percent": 61,
+      "discount_percent": 58,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0G3TPC975?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31jol8qAWnL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-09",
-      "updated": "2026-12-09",
+      "updated": "2026-12-11",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G3TPC975",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-forney-70453-wire-rope-vinyl-coated-aircraft-cable-250-feet-by-3-16-inch-thru-1-",
@@ -7193,18 +7213,18 @@
       "category": "Sports & Outdoors",
       "condition": "",
       "currency": "USD",
-      "price": 50.24,
+      "price": 50.54,
       "new_price": null,
       "discount_percent": 80,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0DRPSG5FT?tag=latestdealsdi-20",
       "image": "",
       "posted_at": "2026-12-06",
-      "updated": "2026-12-07",
+      "updated": "2026-12-11",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DRPSG5FT",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-honeywell-home-rth9585wf1004-wi-fi-smart-color-thermostat-7-day-programmable-tou",
@@ -8224,7 +8244,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B00AMHBB3G",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-spclsim-farmhouse-jar-table-lamps-for-living-room-set-of-2-22-5-vintage-bedside-",
@@ -13453,18 +13473,18 @@
       "category": "Garden & Outdoor",
       "condition": "",
       "currency": "USD",
-      "price": 84.63,
+      "price": 87.35,
       "new_price": null,
-      "discount_percent": 70,
+      "discount_percent": 71,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0829RH321?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/611R55ZXlIL._AC_UL200_SR220,200_.jpg",
       "posted_at": "2026-11-24",
-      "updated": "2026-11-29",
+      "updated": "2026-12-11",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0829RH321",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-rbrohant-matte-black-shower-faucet-set-wall-mount-bathroom-shower-system-10-inch",
