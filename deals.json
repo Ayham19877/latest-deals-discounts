@@ -7,6 +7,26 @@
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
     {
+      "id": "df-kinesis-advantage360-split-ergonomic-keyboard-usb-c-mechanical-switches-fully-pr",
+      "title": "Kinesis Advantage360 Split Ergonomic Keyboard - USB-C | Mechanical Switches | Fully Programmable | Contoured Shape | Adjustable Tenting | PBT Keycaps",
+      "title_en": "Kinesis Advantage360 Split Ergonomic Keyboard - USB-C | Mechanical Switches | Fully Programmable | Contoured Shape | Adjustable Tenting | PBT Keycaps",
+      "category": "Electronics",
+      "condition": "",
+      "currency": "USD",
+      "price": 19.16,
+      "new_price": null,
+      "discount_percent": 96,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0BCHFHX6V?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-11",
+      "updated": "2026-12-11",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0BCHFHX6V",
+      "last_seen": "2026-12-11"
+    },
+    {
       "id": "df-delta-faucet-trinsic-single-hole-bathroom-faucet-gold-bathroom-sink-faucet-singl",
       "title": "Delta Faucet Trinsic Single Hole Bathroom Faucet, Gold Bathroom Sink Faucet, Single Handle Bathroom Faucet, Diamond Seal Technology, Drain Assembly, Champagne Bronze 559HAR-CZ-DST",
       "title_en": "Delta Faucet Trinsic Single Hole Bathroom Faucet, Gold Bathroom Sink Faucet, Single Handle Bathroom Faucet, Diamond Seal Technology, Drain Assembly, Champagne Bronze 559HAR-CZ-DST",
@@ -11693,18 +11713,18 @@
       "category": "Sports & Outdoors",
       "condition": "",
       "currency": "USD",
-      "price": 31.28,
+      "price": 30.93,
       "new_price": null,
       "discount_percent": 84,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0DVHZJLFJ?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31xiebwrPKL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-28",
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DVHZJLFJ",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "df-4-cantilever-gate-roller-with-round-post-2-chain-link-fence-gate-frame-cantileve",
