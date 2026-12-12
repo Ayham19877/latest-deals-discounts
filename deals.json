@@ -2,10 +2,90 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
+    {
+      "id": "df-symmons-elm-single-handle-bathroom-faucet-with-push-pop-drain-satin-nickel-finis",
+      "title": "Symmons Elm Single-Handle Bathroom Faucet with Push Pop Drain | Satin Nickel Finish, 1.0 GPM Flow Rate",
+      "title_en": "Symmons Elm Single-Handle Bathroom Faucet with Push Pop Drain | Satin Nickel Finish, 1.0 GPM Flow Rate",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 86.54,
+      "new_price": null,
+      "discount_percent": 79,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0CJCQQ1CH?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/31ub4gxd0OL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-12",
+      "updated": "2026-12-12",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0CJCQQ1CH",
+      "last_seen": "2026-12-12"
+    },
+    {
+      "id": "df-grohe-30271000-essence-dual-spray-pull-out-kitchen-faucet-chrome",
+      "title": "GROHE 30271000 Essence Dual Spray Pull-Out Kitchen Faucet Chrome",
+      "title_en": "GROHE 30271000 Essence Dual Spray Pull-Out Kitchen Faucet Chrome",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 133.67,
+      "new_price": null,
+      "discount_percent": 71,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B013SJRBH4?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/31KVPS8c7tL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-12",
+      "updated": "2026-12-12",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B013SJRBH4",
+      "last_seen": "2026-12-12"
+    },
+    {
+      "id": "df-lithonia-lighting-dmw2-l24-2000lm-afl-md-mvolt-gz1-40k-80cri-wet-location-2-foot",
+      "title": "Lithonia Lighting DMW2 L24 2000LM AFL MD MVOLT GZ1 40K 80CRI Wet Location 2-Foot Vapor Tight Luminaire",
+      "title_en": "Lithonia Lighting DMW2 L24 2000LM AFL MD MVOLT GZ1 40K 80CRI Wet Location 2-Foot Vapor Tight Luminaire",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 65.58,
+      "new_price": null,
+      "discount_percent": 71,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B01ALFMX6W?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/314iMuHCVQL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-12",
+      "updated": "2026-12-12",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B01ALFMX6W",
+      "last_seen": "2026-12-12"
+    },
+    {
+      "id": "df-hdcaxkj-waterproof-outdoor-curtains-for-patio-with-zipper-top-bottom-grommet-the",
+      "title": "HDCAXKJ Waterproof Outdoor Curtains for Patio with Zipper Top & Bottom Grommet Thermal Privacy Drapes 2 Panels Gazebo Outside Blackout Curtains for Porch Pergola Backyard, 54\" W x 95\" L, Khaki",
+      "title_en": "HDCAXKJ Waterproof Outdoor Curtains for Patio with Zipper Top & Bottom Grommet Thermal Privacy Drapes 2 Panels Gazebo Outside Blackout Curtains for Porch Pergola Backyard, 54\" W x 95\" L, Khaki",
+      "category": "Garden & Outdoor",
+      "condition": "",
+      "currency": "USD",
+      "price": 22.65,
+      "new_price": null,
+      "discount_percent": 87,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0F5WR566M?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/514+49bniVL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-12",
+      "updated": "2026-12-12",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0F5WR566M",
+      "last_seen": "2026-12-12"
+    },
     {
       "id": "df-10-pairs-16-inch-soft-close-drawer-slides-full-extension-drawer-slides-ball-bear",
       "title": "10 Pairs 16 inch Soft Close Drawer Slides Full Extension Drawer Slides Ball Bearing Slides Rails for Dresser File Cabinet 100 LB Load Capacity Black",
@@ -104,7 +184,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FXGKW7ZK",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-grohe-eurosmart-kitchen-faucet-with-dual-sprayer-pull-out-supersteel",
@@ -304,7 +384,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G37K5W77",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-ingersoll-rand-15qmax-3-8-drive-air-impact-wrench-features-up-to-475-ft-lbs-torq",
@@ -1324,7 +1404,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B010CFBIVM",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-delta-trinsic-chrome-kitchen-faucet-with-pull-down-sprayer-modern-single-hole-ki",
@@ -1544,7 +1624,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FG37NWSS",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-g-promise-all-metal-10-rain-shower-head-with-handheld-for-bathroom-upgrade-all-m",
@@ -1624,7 +1704,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CWXP6XB7",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-cash-acme-eb45-pressure-regulating-valve-double-union-1-1-4-inch-expansion-metal",
@@ -1924,7 +2004,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B08R58D9FH",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-dubby-jr-left-and-right-side-cutoff-sled-combo-pack",
@@ -2024,7 +2104,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GTL76TDL",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-17ft-outdoor-christmas-tree-with-lights-smart-rgbw-led-lighted-xmas-tree-diy-pat",
@@ -2464,7 +2544,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B008J0TDLU",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-twinkly-strings-250-rgb-led-string-lights-indoor-outdoor-66-5ft-app-controlled-m",
@@ -2544,7 +2624,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FDH1CC77",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-kohler-k-97172-na-dtv-data-cable-for-k-682-k-six-port-valve-use-with-dtv-showeri",
@@ -4824,7 +4904,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B003YDT4FC",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-kbzz-60-inch-ceiling-fans-without-lights-and-remote-control-3-abs-blade-white-ce",
@@ -4904,7 +4984,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FFGL9WJH",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-steel-dragon-tools-8-stainless-steel-surface-cleaner-pressure-washer-attachment-",
@@ -7013,18 +7093,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 35.86,
+      "price": 36.14,
       "new_price": null,
       "discount_percent": 74,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0DK26K8Y7?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41Q2l0EoucL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-07",
-      "updated": "2026-12-09",
+      "updated": "2026-12-12",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DK26K8Y7",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-lawyettle-15-in-dusk-to-dawn-outdoor-wall-light-black-waterproof-outside-wall-mo",
@@ -7313,18 +7393,18 @@
       "category": "Garden & Outdoor",
       "condition": "",
       "currency": "USD",
-      "price": 88.05,
+      "price": 82.49,
       "new_price": null,
-      "discount_percent": 68,
+      "discount_percent": 70,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0HCNZVPMB?tag=latestdealsdi-20",
       "image": "",
       "posted_at": "2026-12-06",
-      "updated": "2026-12-06",
+      "updated": "2026-12-12",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0HCNZVPMB",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-woodafu-ufo-high-bay-led-shop-lights-200w-10-pack-5000k-with-5ft-plug-super-brig",
@@ -7644,7 +7724,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FRMTNHLD",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-mzk-30v-lawn-mower-with-15-cutting-deck-and-foldable-handle-quiet-electric-mower",
@@ -7653,18 +7733,18 @@
       "category": "Garden & Outdoor",
       "condition": "",
       "currency": "USD",
-      "price": 88.65,
+      "price": 86.83,
       "new_price": null,
-      "discount_percent": 69,
+      "discount_percent": 70,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0GS1ZPGR4?tag=latestdealsdi-20",
       "image": "",
       "posted_at": "2026-12-06",
-      "updated": "2026-12-07",
+      "updated": "2026-12-12",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GS1ZPGR4",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-adidas-racer-tr-2-0-unisex-black-4",
@@ -8444,7 +8524,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FPZW9JYS",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-new-balance-women-s-fresh-foam-x-1080-v15-running-shoe-black-olivine-9-5-x-wide",
@@ -8864,7 +8944,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CGXSB4BD",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-cobalt-drill-bit-m35-hss-with-5-cobalt-din-338-twist-drill-for-hardened-steel-st",
@@ -9053,18 +9133,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 24.22,
+      "price": 24.18,
       "new_price": null,
       "discount_percent": 75,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0FC2KNCQ5?tag=latestdealsdi-20",
       "image": "",
       "posted_at": "2026-12-05",
-      "updated": "2026-12-09",
+      "updated": "2026-12-12",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FC2KNCQ5",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-canarm-benni-led-wall-sconce-acrylic-shade-with-silver-base-13w-dimmable-with-3c",
@@ -10193,18 +10273,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 16.21,
+      "price": 15.11,
       "new_price": null,
-      "discount_percent": 83,
+      "discount_percent": 84,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0BS2N2Q82?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/418yMb7+WcL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-12",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0BS2N2Q82",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-12-pack-carpet-tiles-squares-32-sq-ft-20-x20-commercial-grade-with-0-24-pile-non",
@@ -10684,7 +10764,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B08CV3DS6T",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-delta-saylor-brushed-gold-bathroom-faucet-3-hole-8-inch-widespread-bathroom-sink",
@@ -11064,7 +11144,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B079Z95XMK",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-vistop-inflatable-pool-for-adults-or-kids-with-seats-cup-holders-large-thickened",
@@ -12444,7 +12524,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H15243CR",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-battery-operated-leaf-vacuum-mulcher-for-driveway-with-charger",
@@ -13173,18 +13253,18 @@
       "category": "Industrial & Scientific",
       "condition": "",
       "currency": "USD",
-      "price": 20.12,
+      "price": 19.14,
       "new_price": null,
-      "discount_percent": 79,
+      "discount_percent": 80,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0H4LC6DSN?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41mHDsOSZlL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-28",
-      "updated": "2026-12-08",
+      "updated": "2026-12-12",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H4LC6DSN",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-foldable-scaffolding-platform-height-adjustment-70-9x15-7x35-4-57-in-portable-we",
@@ -15544,7 +15624,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H24Z2WH1",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-frstem-automatic-wire-stripper-machine-with-9-channels-7-blades-0-06-0-79-electr",
