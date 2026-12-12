@@ -10473,18 +10473,18 @@
       "category": "Garden & Outdoor",
       "condition": "",
       "currency": "USD",
-      "price": 81.47,
+      "price": 73.32,
       "new_price": null,
-      "discount_percent": 68,
+      "discount_percent": 71,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0G7GRXJKF?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/61C4R221DyL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-12",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G7GRXJKF",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-fein-turbo-i-wet-dry-dust-extractor-set-5-8-gallon-capacity-151-cfm-suction-quie",
@@ -11033,18 +11033,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 50.05,
+      "price": 49.8,
       "new_price": null,
       "discount_percent": 66,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0DR7V1THG?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31qv2anfnrL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-02",
-      "updated": "2026-12-08",
+      "updated": "2026-12-12",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DR7V1THG",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-zonli-z-hug-heated-blanket-grey",
@@ -13613,14 +13613,14 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 83.02,
+      "price": 83.17,
       "new_price": null,
       "discount_percent": 61,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0CSVLX784?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/51lksDhEwEL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-26",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CSVLX784",
@@ -15093,18 +15093,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 69.7,
+      "price": 70.4,
       "new_price": null,
-      "discount_percent": 65,
+      "discount_percent": 64,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0D9NWXGGT?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41Hs4Fa8AzL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-15",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D9NWXGGT",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     {
       "id": "df-kingston-ks3033kps-three-way-diverter-valve-antique-brass",
@@ -15324,7 +15324,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     }
   ]
 }
