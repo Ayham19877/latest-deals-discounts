@@ -2,10 +2,130 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
+    {
+      "id": "df-aipsun-outdoor-lights-2-pack-modern-outdoor-wall-light-fixture-long-strip-led-wa",
+      "title": "Aipsun Outdoor Lights 2 Pack,Modern Outdoor Wall Light Fixture Long Strip LED Wall Sconce IP65 Anti Rust Warm Light 3000K Exterior Wall Mount Lights for Entrance, Hallway, Garage, Porch",
+      "title_en": "Aipsun Outdoor Lights 2 Pack,Modern Outdoor Wall Light Fixture Long Strip LED Wall Sconce IP65 Anti Rust Warm Light 3000K Exterior Wall Mount Lights for Entrance, Hallway, Garage, Porch",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 91.98,
+      "new_price": null,
+      "discount_percent": 63,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0BQYKKLLS?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-14",
+      "updated": "2026-12-14",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0BQYKKLLS",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "df-tcbwfy-24-inch-auger-drill-bit-for-planting-1-2-x24-long-handle-easy-planter-gar",
+      "title": "TCBWFY 24 Inch Auger Drill Bit for Planting - 1.2\"x24\" Long Handle Easy Planter Garden Auger - Bulb & Bedding Plant Augers - Post Hole Digger for 3/8”Hex Drive Drill",
+      "title_en": "TCBWFY 24 Inch Auger Drill Bit for Planting - 1.2\"x24\" Long Handle Easy Planter Garden Auger - Bulb & Bedding Plant Augers - Post Hole Digger for 3/8”Hex Drive Drill",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 15.78,
+      "new_price": null,
+      "discount_percent": 84,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0BZY7L9K8?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-14",
+      "updated": "2026-12-14",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0BZY7L9K8",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "df-619917z-500w-led-light-engine-circuit-board-pcba-complete-kit-for-intellibrite-5",
+      "title": "619917Z 500W Led Light Engine Circuit Board PCBA Complete Kit For IntelliBrite 5G White LED 55W Pool Light 2nd Generation 2011-Current 601300 601301 601302 601303 601304 601305 601306 601307 601308",
+      "title_en": "619917Z 500W Led Light Engine Circuit Board PCBA Complete Kit For IntelliBrite 5G White LED 55W Pool Light 2nd Generation 2011-Current 601300 601301 601302 601303 601304 601305 601306 601307 601308",
+      "category": "Garden & Outdoor",
+      "condition": "",
+      "currency": "USD",
+      "price": 83.52,
+      "new_price": null,
+      "discount_percent": 72,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0GT1MK3PX?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-14",
+      "updated": "2026-12-14",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0GT1MK3PX",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "df-football-neon-sign-for-wall-decor-football-team-led-light-up-sign-for-man-cave-g",
+      "title": "Football Neon Sign for Wall Decor Football Team Led Light Up Sign for Man Cave Game Room Bar Gifts for Rugby Fans Football Neon Light for Bedroom Party Club Bar Dorm Decoration",
+      "title_en": "Football Neon Sign for Wall Decor Football Team Led Light Up Sign for Man Cave Game Room Bar Gifts for Rugby Fans Football Neon Light for Bedroom Party Club Bar Dorm Decoration",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 18.6,
+      "new_price": null,
+      "discount_percent": 81,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0FWK5D959?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-14",
+      "updated": "2026-12-14",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0FWK5D959",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "df-20000rpm-cordless-weed-wacker-with-wheels-battery-powered-4-in-1-brush-cutter-la",
+      "title": "20000RPM Cordless Weed Wacker with Wheels, Battery Powered,4-in-1 Brush Cutter,Lawn Mower,String Trimmer, 2 Batteries, 3 Blade Types, 7 LBS Lightweight Weed Eater for Seniors Woman Large Yards",
+      "title_en": "20000RPM Cordless Weed Wacker with Wheels, Battery Powered,4-in-1 Brush Cutter,Lawn Mower,String Trimmer, 2 Batteries, 3 Blade Types, 7 LBS Lightweight Weed Eater for Seniors Woman Large Yards",
+      "category": "Garden & Outdoor",
+      "condition": "",
+      "currency": "USD",
+      "price": 34.76,
+      "new_price": null,
+      "discount_percent": 78,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0HJ7FTTL6?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-14",
+      "updated": "2026-12-14",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0HJ7FTTL6",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "df-3m-surface-preparation-pad-spp14x20-bamboo-black-compatible",
+      "title": "3M Surface Preparation Pad SPP14x20, Bamboo, Black, Compatible",
+      "title_en": "3M Surface Preparation Pad SPP14x20, Bamboo, Black, Compatible",
+      "category": "Industrial & Scientific",
+      "condition": "",
+      "currency": "USD",
+      "price": 33.93,
+      "new_price": null,
+      "discount_percent": 78,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B00KCGHSFW?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-14",
+      "updated": "2026-12-14",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B00KCGHSFW",
+      "last_seen": "2026-12-14"
+    },
     {
       "id": "df-pentair-pentek-gac-bb-big-blue-carbon-water-filter-10-inch-whole-house-heavy-dut",
       "title": "Pentair Pentek GAC-BB Big Blue Carbon Water Filter, 10-Inch, Whole House Heavy Duty Granular Activated Carbon (GAC) Replacement Cartridge, 10\" x 4.5\", Pack of 8",
@@ -384,7 +504,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FPF16YJZ",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "df-airuida-shower-faucet-set-bathtub-faucet-set-with-12-inch-rain-shower-head-and-v",
@@ -1604,7 +1724,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CHW29YVX",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "df-elkay-crosstown-16-gauge-stainless-steel-32-1-2-x-18-x-10-single-bowl-undermount",
@@ -2593,18 +2713,18 @@
       "category": "Electronics",
       "condition": "",
       "currency": "USD",
-      "price": 183.99,
+      "price": 168.0,
       "new_price": null,
-      "discount_percent": 73,
+      "discount_percent": 75,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B00HQ4W1QE?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/51XpwAU+JxL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-12",
-      "updated": "2026-12-12",
+      "updated": "2026-12-14",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B00HQ4W1QE",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "df-agri-fab-push-spreader-pro-for-seed-fertilizer-and-lawn-care-85-lb-capacity-with",
@@ -4913,18 +5033,18 @@
       "category": "Electronics",
       "condition": "",
       "currency": "USD",
-      "price": 151.76,
+      "price": 167.97,
       "new_price": null,
-      "discount_percent": 71,
+      "discount_percent": 67,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B08R58D9FH?tag=latestdealsdi-20",
       "image": "",
       "posted_at": "2026-12-10",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B08R58D9FH",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "df-dubby-jr-left-and-right-side-cutoff-sled-combo-pack",
@@ -9124,7 +9244,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FH64MNMB",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "df-silonn-clear-ice-cube-maker-countertop-makes-3-large-1-6-cubes-in-20-mins-crysta",
@@ -10853,18 +10973,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 70.23,
+      "price": 69.09,
       "new_price": null,
-      "discount_percent": 64,
+      "discount_percent": 65,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0CPSHC3M5?tag=latestdealsdi-20",
       "image": "",
       "posted_at": "2026-12-06",
-      "updated": "2026-12-06",
+      "updated": "2026-12-14",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CPSHC3M5",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "df-lvyeayou-52-tropical-leaf-ceiling-fans-with-lights-white",
@@ -11184,7 +11304,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DNMRFKC1",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "df-philips-hue-lily-outdoor-smart-led-spotlight-white-color-ambiance-low-voltage-la",
@@ -12384,7 +12504,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FH2BV4LF",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "df-bal650c-2-emergency-lighting-ballast-by-best-lighting-products",
@@ -13484,7 +13604,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F5WPJK7W",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "df-ledmo-36000lm-led-parking-lot-lights-1000w-hid-hps-replacement-adjustable-with-d",
@@ -13664,7 +13784,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B079Z95XMK",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "df-haizogoko-natural-marble-wall-sconce-with-alabaster-glass-globe-modern-hardwired",
@@ -15324,7 +15444,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GQGL9YQ2",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "df-toorgo-50t-4-porta-power-single-acting-hydraulic-lifting-cylinder-automatically-",
@@ -16553,18 +16673,18 @@
       "category": "Industrial & Scientific",
       "condition": "",
       "currency": "USD",
-      "price": 79.86,
+      "price": 78.66,
       "new_price": null,
       "discount_percent": 69,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0H4KFPMSZ?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/3147cRjPzAL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-24",
-      "updated": "2026-12-12",
+      "updated": "2026-12-14",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H4KFPMSZ",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "df-casserole-set-inner-stainless-steel-casserole-keeps-hot-fresh-chapati-roti-birya",
@@ -16893,18 +17013,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 91.63,
+      "price": 91.6,
       "new_price": null,
       "discount_percent": 66,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0H879WSTC?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/51y4mYkwC9L._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-21",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H879WSTC",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "df-bonpoly-6-pack-gold-door-knob-passage-interior-door-handles-heavy-duty-round-ros",
@@ -17364,7 +17484,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D9NWXGGT",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "df-kingston-ks3033kps-three-way-diverter-valve-antique-brass",
@@ -17584,7 +17704,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     }
   ]
 }
