@@ -7,6 +7,46 @@
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
     {
+      "id": "df-eumtenr-heavy-duty-apu16-1-32-5-8-inch-mt4-shank-precision-integrated-keyless-dr",
+      "title": "Eumtenr Heavy Duty APU16 1/32-5/8 Inch MT4 Shank Precision Integrated Keyless Drill Chuck, Titanium Jaws",
+      "title_en": "Eumtenr Heavy Duty APU16 1/32-5/8 Inch MT4 Shank Precision Integrated Keyless Drill Chuck, Titanium Jaws",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 76.67,
+      "new_price": null,
+      "discount_percent": 59,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0B36FV7Q3?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-14",
+      "updated": "2026-12-14",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0B36FV7Q3",
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "df-rueqior-cordless-impact-wrench-1-2-compatible-with-milwaukee-18v-battery",
+      "title": "Rueqior Cordless Impact Wrench 1/2\" Compatible with Milwaukee 18V Battery",
+      "title_en": "Rueqior Cordless Impact Wrench 1/2\" Compatible with Milwaukee 18V Battery",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 65.53,
+      "new_price": null,
+      "discount_percent": 67,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0F3CSGR6X?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-14",
+      "updated": "2026-12-14",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0F3CSGR6X",
+      "last_seen": "2026-12-14"
+    },
+    {
       "id": "df-yale-assure-lock-2-touch-wifi-deadbolt-smart-lock-keyless-fingerprint-biometric-",
       "title": "Yale Assure Lock 2 Touch WiFi Deadbolt Smart Lock, Keyless Fingerprint | Biometric Keypad Door Lock, App Control (US & Canada Only), Scheduled Code Sharing, Airbnb Compatible, Oil Rubbed Bronze",
       "title_en": "Yale Assure Lock 2 Touch WiFi Deadbolt Smart Lock, Keyless Fingerprint | Biometric Keypad Door Lock, App Control (US & Canada Only), Scheduled Code Sharing, Airbnb Compatible, Oil Rubbed Bronze",
@@ -1264,7 +1304,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GJT7DM1M",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "df-grohe-concetto-kitchen-pull-down-bar-faucet-with-sprayer-supersteel-bar-prep-kit",
