@@ -584,7 +584,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0B76MP4V7",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-15"
     },
     {
       "id": "df-led-parking-lot-light-150w-21000lm-5000k-commercial-outdoor-area-lighting-dusk-t",
@@ -2264,7 +2264,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H9QLZ5RF",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-15"
     },
     {
       "id": "df-timex-men-s-twzfformm-nfl-acclaim-san-francisco-49ers-watch",
@@ -4564,7 +4564,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0HC6T67HW",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-15"
     },
     {
       "id": "df-4-in-1-cordless-weed-wacker-with-wheel-4000mah-battery-powered-weed-eater-lawn-e",
@@ -4644,7 +4644,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GTDV75HM",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-15"
     },
     {
       "id": "df-kingston-kb849ndlac-4-centerset-bar-faucet-antique-copper",
@@ -5953,9 +5953,9 @@
       "category": "Electronics",
       "condition": "",
       "currency": "USD",
-      "price": 178.97,
+      "price": 151.76,
       "new_price": null,
-      "discount_percent": 65,
+      "discount_percent": 71,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B08R58D9FH?tag=latestdealsdi-20",
       "image": "",
@@ -6704,7 +6704,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B089YJZC8P",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-15"
     },
     {
       "id": "df-kraus-oletto-tall-modern-single-handle-touch-kitchen-sink-faucet-with-pull-down-",
@@ -7724,7 +7724,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0HDZ4XD3S",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-15"
     },
     {
       "id": "df-khtumeware-1-pack-appliance-handle-pull-12-inch-305mm-brushed-satin-nickel-heavy",
@@ -9824,7 +9824,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0HMR53VB9",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-15"
     },
     {
       "id": "df-59-acrylic-freestanding-bathtub-deep-soaking-tub-double-ended-elegant-double-end",
@@ -13364,7 +13364,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0HGD28H3V",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-15"
     },
     {
       "id": "df-k9602843015-condenser-fan-motor-compatible-with-fujitsu-mini-splits-dc-outdoor-f",
@@ -14087,60 +14087,20 @@
       "last_seen": "2026-12-11"
     },
     {
-      "id": "df-kohler-k-14406-3-sn-purist-widespread-bathroom-sink-faucet-bathroom-faucets-3-ho",
-      "title": "KOHLER K-14406-3-SN Purist® Widespread Bathroom Sink Faucet, Bathroom Faucets, 3-Hole with Low Cross Handles, 1.2 GPM, Vibrant Polished Nickel",
-      "title_en": "KOHLER K-14406-3-SN Purist® Widespread Bathroom Sink Faucet, Bathroom Faucets, 3-Hole with Low Cross Handles, 1.2 GPM, Vibrant Polished Nickel",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 311.53,
-      "new_price": null,
-      "discount_percent": 62,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B000MYEUCI?tag=latestdealsdi-20",
-      "image": "",
-      "posted_at": "2026-12-03",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B000MYEUCI",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "id": "df-wgluupk-rg100025274",
-      "title": "Wgluupk RG100025274",
-      "title_en": "Wgluupk RG100025274",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 18.96,
-      "new_price": null,
-      "discount_percent": 87,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0CDQPCT1C?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41YU4Fd-+VL._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-12-03",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0CDQPCT1C",
-      "last_seen": "2026-12-03"
-    },
-    {
       "id": "df-hubbell-raco-5389-0-waterproof-box-2-gang-5-1-outlets-gray-pack-of-9",
       "title": "Hubbell-Raco 5389-0 Waterproof Box, 2 Gang, 5-1\" Outlets, Gray (Pack of 9)",
       "title_en": "Hubbell-Raco 5389-0 Waterproof Box, 2 Gang, 5-1\" Outlets, Gray (Pack of 9)",
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 93.01,
+      "price": 92.53,
       "new_price": null,
       "discount_percent": 77,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0157WIZ1G?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/415dbOnKXNL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-03",
-      "updated": "2026-12-13",
+      "updated": "2026-12-15",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0157WIZ1G",
@@ -14165,66 +14125,6 @@
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0BHVW371Q",
       "last_seen": "2026-12-09"
-    },
-    {
-      "id": "df-staircase-balusters-12-pack-hollow-stair-spindles-40-rectangular-frame-with-stra",
-      "title": "Staircase Balusters, 12-Pack Hollow Stair Spindles 40\" Rectangular Frame with Straight 1/2\" Iron Balusters for Staircase Interior with 24 Baluster Shoes(12 Swivel Shoes+12 Flat Shoes)",
-      "title_en": "Staircase Balusters, 12-Pack Hollow Stair Spindles 40\" Rectangular Frame with Straight 1/2\" Iron Balusters for Staircase Interior with 24 Baluster Shoes(12 Swivel Shoes+12 Flat Shoes)",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 50.01,
-      "new_price": null,
-      "discount_percent": 74,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0FPFXXJJG?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41Fn7ANQk3L._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-12-03",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0FPFXXJJG",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "id": "df-plug-in-h-type-led-track-lighting-kits-dimmable-adjustable-angle-heads-8-lights-",
-      "title": "Plug in H Type LED Track Lighting Kits Dimmable Adjustable Angle Heads | 8 Lights 20W 4000K 2400lm System with 3*3.28ft Rail for Accent Lighting",
-      "title_en": "Plug in H Type LED Track Lighting Kits Dimmable Adjustable Angle Heads | 8 Lights 20W 4000K 2400lm System with 3*3.28ft Rail for Accent Lighting",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 53.06,
-      "new_price": null,
-      "discount_percent": 73,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0GG9MS6RF?tag=latestdealsdi-20",
-      "image": "",
-      "posted_at": "2026-12-03",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0GG9MS6RF",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "id": "df-jyjnhome-48x60-inch-awning-for-door-entrance-polycarbonate-window-canopy-exterio",
-      "title": "JYJNHOME 48x60 Inch Awning for Door Entrance,Polycarbonate Window Canopy Exterior Overdoor Shelter with Drainage,UV,Rain,Snow,Sun Shade Protection Outdoor Awnings for Outside,Patio,Porch,Deck,or House",
-      "title_en": "JYJNHOME 48x60 Inch Awning for Door Entrance,Polycarbonate Window Canopy Exterior Overdoor Shelter with Drainage,UV,Rain,Snow,Sun Shade Protection Outdoor Awnings for Outside,Patio,Porch,Deck,or House",
-      "category": "Garden & Outdoor",
-      "condition": "",
-      "currency": "USD",
-      "price": 83.6,
-      "new_price": null,
-      "discount_percent": 74,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0G1TVR55M?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/51DQugwWNxL._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-12-03",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0G1TVR55M",
-      "last_seen": "2026-12-03"
     },
     {
       "id": "df-tr3nnd-unicorn-night-light-for-kids-13-colors-changing-cute-gifts-with-remote-po",
@@ -14287,26 +14187,6 @@
       "last_seen": "2026-12-04"
     },
     {
-      "id": "df-4-w-x-16-d-x-16-h-thin-hughes-rough-cedar-woodgrain-timberthane-corbel-primed-ta",
-      "title": "4\"W x 16\"D x 16\"H Thin Hughes Rough Cedar Woodgrain TimberThane Corbel, Primed Tan",
-      "title_en": "4\"W x 16\"D x 16\"H Thin Hughes Rough Cedar Woodgrain TimberThane Corbel, Primed Tan",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 28.36,
-      "new_price": null,
-      "discount_percent": 80,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0C37N6158?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/31rJerD3rcL._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-12-03",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0C37N6158",
-      "last_seen": "2026-12-03"
-    },
-    {
       "id": "df-moen-7594evc-arbor-smart-faucet-touchless-pull-down-sprayer-kitchen-faucet-with-",
       "title": "Moen 7594EVC Arbor Smart Faucet Touchless Pull Down Sprayer Kitchen Faucet with Voice Control and Power Boost, Chrome",
       "title_en": "Moen 7594EVC Arbor Smart Faucet Touchless Pull Down Sprayer Kitchen Faucet with Voice Control and Power Boost, Chrome",
@@ -14365,26 +14245,6 @@
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G7GRXJKF",
       "last_seen": "2026-12-12"
-    },
-    {
-      "id": "df-american-standard-aspirations-pull-down-bar-sink-faucet-brushed-gold",
-      "title": "American Standard Aspirations Pull-Down Bar Sink Faucet, Brushed Gold",
-      "title_en": "American Standard Aspirations Pull-Down Bar Sink Faucet, Brushed Gold",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 74.11,
-      "new_price": null,
-      "discount_percent": 65,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0FGFLQZPM?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/31kVPcYEL-L._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-12-03",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0FGFLQZPM",
-      "last_seen": "2026-12-03"
     },
     {
       "id": "df-zipwall-zds-pk6-zipdoor-dust-containment-standard-door-kit-6-pack-black-6-count",
@@ -14545,26 +14405,6 @@
       "discovery_source": "dealforager-discovery-only",
       "asin": "B08CV3DS6T",
       "last_seen": "2026-12-13"
-    },
-    {
-      "id": "df-delta-saylor-brushed-gold-bathroom-faucet-3-hole-8-inch-widespread-bathroom-sink",
-      "title": "Delta Saylor Brushed Gold Bathroom Faucet 3 Hole, 8 Inch Widespread Bathroom Sink Faucet for Vanity, Metal Push-Pop Drain Assembly, Champagne Bronze 3535-CZMPU-DST",
-      "title_en": "Delta Saylor Brushed Gold Bathroom Faucet 3 Hole, 8 Inch Widespread Bathroom Sink Faucet for Vanity, Metal Push-Pop Drain Assembly, Champagne Bronze 3535-CZMPU-DST",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 167.5,
-      "new_price": null,
-      "discount_percent": 58,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0BCH155Q9?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/31KqzaOM8NL._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-12-02",
-      "updated": "2026-12-02",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0BCH155Q9",
-      "last_seen": "2026-12-03"
     },
     {
       "id": "df-2-tier-15-led-18w-farmhouse-drum-fabric-gold-semi-flush-mount-light",
@@ -14847,26 +14687,6 @@
       "last_seen": "2026-12-06"
     },
     {
-      "id": "df-designers-fountain-ryder-wall-sconce-light-13-75-inch-lighting-fixture-for-bedro",
-      "title": "DESIGNERS FOUNTAIN Ryder Wall Sconce Light, 13.75 Inch Lighting Fixture for Bedroom, Bathroom and Entryway, Forged Black, 93501-FB",
-      "title_en": "DESIGNERS FOUNTAIN Ryder Wall Sconce Light, 13.75 Inch Lighting Fixture for Bedroom, Bathroom and Entryway, Forged Black, 93501-FB",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 90.4,
-      "new_price": null,
-      "discount_percent": 66,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B07QH32P4V?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/31ZFIRSZl1L._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-12-02",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B07QH32P4V",
-      "last_seen": "2026-12-03"
-    },
-    {
       "id": "df-wingbo-54-inch-dc-ceiling-fan-without-lights-5-reversible-carved-solid-wood-blad",
       "title": "WINGBO 54 Inch DC Ceiling Fan without Lights, 5 Reversible Carved Solid Wood Blades, 6-Speed Noiseless DC Motor, Ceiling Fan No Light with Remote, Brushed Nickel Finish with Gray Blades, ETL Listed",
       "title_en": "WINGBO 54 Inch DC Ceiling Fan without Lights, 5 Reversible Carved Solid Wood Blades, 6-Speed Noiseless DC Motor, Ceiling Fan No Light with Remote, Brushed Nickel Finish with Gray Blades, ETL Listed",
@@ -14987,26 +14807,6 @@
       "last_seen": "2026-12-07"
     },
     {
-      "id": "df-a-to-z-supply-289-hs-hs1010-rb-cracker-and-condiment-basket-8-1-2-x-3-x-2-polyet",
-      "title": "A-to-Z Supply 289-HS-HS1010-RB Cracker and Condiment Basket, 8-1/2\" x 3\" x 2\", Polyethylene, Raspberry Color, Microwave and Dishwasher Safe, Commercial Food Basket for Bars and Restaurants, Pack of 24",
-      "title_en": "A-to-Z Supply 289-HS-HS1010-RB Cracker and Condiment Basket, 8-1/2\" x 3\" x 2\", Polyethylene, Raspberry Color, Microwave and Dishwasher Safe, Commercial Food Basket for Bars and Restaurants, Pack of 24",
-      "category": "Industrial & Scientific",
-      "condition": "",
-      "currency": "USD",
-      "price": 17.34,
-      "new_price": null,
-      "discount_percent": 87,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0F4YS4TC3?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41+chM1F0bL._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-12-01",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0F4YS4TC3",
-      "last_seen": "2026-12-03"
-    },
-    {
       "id": "df-hansgrohe-raindance-select-s-water-saving-handheld-shower-head-1-75-gpm-handshow",
       "title": "hansgrohe Raindance Select S Water Saving Handheld Shower Head | 1.75 GPM Handshower Head, 3 Sprays with PowderRain, Rain, Whirl Massage, Warm brushed bronze PVD finish 26036141",
       "title_en": "hansgrohe Raindance Select S Water Saving Handheld Shower Head | 1.75 GPM Handshower Head, 3 Sprays with PowderRain, Rain, Whirl Massage, Warm brushed bronze PVD finish 26036141",
@@ -15087,26 +14887,6 @@
       "last_seen": "2026-12-10"
     },
     {
-      "id": "df-amerock-12-cowrie-polished-nickel-appliance-pull-12-inch-305mm-center-to-center-",
-      "title": "Amerock 12\" Cowrie Polished Nickel Appliance Pull | 12 inch (305mm) Center-to-Center Mounting Distance and 13 inches Overall Length, Durable Zinc Cabinet Hardware",
-      "title_en": "Amerock 12\" Cowrie Polished Nickel Appliance Pull | 12 inch (305mm) Center-to-Center Mounting Distance and 13 inches Overall Length, Durable Zinc Cabinet Hardware",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 14.98,
-      "new_price": null,
-      "discount_percent": 88,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0F5QB6HFM?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/31FgXV4HFsL._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-12-01",
-      "updated": "2026-12-01",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0F5QB6HFM",
-      "last_seen": "2026-12-03"
-    },
-    {
       "id": "df-acohook-2pack-600w-led-stadium-lights-outdoor-led-high-mast-light-90000lm-ac100-",
       "title": "ACOHOOK 2Pack 600W LED Stadium Lights Outdoor LED High Mast Light 90000LM | AC100-277V, 9500FT² Coverage Sport Count Lights, 5000K IP65 Commercial Area Stadium Lighting for Sports Fields and Court",
       "title_en": "ACOHOOK 2Pack 600W LED Stadium Lights Outdoor LED High Mast Light 90000LM | AC100-277V, 9500FT² Coverage Sport Count Lights, 5000K IP65 Commercial Area Stadium Lighting for Sports Fields and Court",
@@ -15147,46 +14927,6 @@
       "last_seen": "2026-12-11"
     },
     {
-      "id": "df-benicefun-36-inch-solid-wood-ceiling-fans-without-light-small-modern-3-blade-qui",
-      "title": "Benicefun 36 Inch Solid Wood Ceiling Fans without Light,Small Modern 3 Blade Quiet Dc Ceiling Fan For Slanted Ceilings, Rustic Wood Ceiling Fan For Gazebo With Wall Switch and Remote Control",
-      "title_en": "Benicefun 36 Inch Solid Wood Ceiling Fans without Light,Small Modern 3 Blade Quiet Dc Ceiling Fan For Slanted Ceilings, Rustic Wood Ceiling Fan For Gazebo With Wall Switch and Remote Control",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 34.39,
-      "new_price": null,
-      "discount_percent": 75,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0H69N6ZRY?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/410ZwtcHvgL._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-11-30",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0H69N6ZRY",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "id": "df-sarudiir-53-inch-large-farmhouse-wagon-wheel-chandelier-black-18-light-rustic-ro",
-      "title": "SARUDIIR 53 Inch Large Farmhouse Wagon Wheel Chandelier,Black 18-Light Rustic Round Hanging Light Fixture,Outdoor Wheel Chandelier for Porch High Ceilings Dining Room, Living Room, Entryway",
-      "title_en": "SARUDIIR 53 Inch Large Farmhouse Wagon Wheel Chandelier,Black 18-Light Rustic Round Hanging Light Fixture,Outdoor Wheel Chandelier for Porch High Ceilings Dining Room, Living Room, Entryway",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 103.22,
-      "new_price": null,
-      "discount_percent": 63,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0D1TVH1PS?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/51o4IGyqNJL._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-11-30",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0D1TVH1PS",
-      "last_seen": "2026-12-03"
-    },
-    {
       "id": "df-heavy-duty-flag-pole-for-outside-house-in-ground-with-128-led-solar-light-powere",
       "title": "Heavy Duty Flag Pole for Outside House in Ground,with 128 Led Solar Light Powered,an Embroidered Flag for Outdoor Ground Use,Suitable for Residential, Yard Applications (14-GAUGE(1.8mm W.T.))",
       "title_en": "Heavy Duty Flag Pole for Outside House in Ground,with 128 Led Solar Light Powered,an Embroidered Flag for Outdoor Ground Use,Suitable for Residential, Yard Applications (14-GAUGE(1.8mm W.T.))",
@@ -15205,26 +14945,6 @@
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FM1YFDGC",
       "last_seen": "2026-12-05"
-    },
-    {
-      "id": "df-portable-cordless-car-washer-power-washer-handheld-washer-battery-powered-6-in-1",
-      "title": "Portable Cordless Car Washer,Power Washer,Handheld Washer,Battery Powered,6-in-1 Nozzle,33FT Hose for Car, Patio, Fence, Garden",
-      "title_en": "Portable Cordless Car Washer,Power Washer,Handheld Washer,Battery Powered,6-in-1 Nozzle,33FT Hose for Car, Patio, Fence, Garden",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 35.86,
-      "new_price": null,
-      "discount_percent": 81,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0GFCTHV28?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/518fMuGdq9L._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-11-30",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0GFCTHV28",
-      "last_seen": "2026-12-03"
     },
     {
       "id": "df-signature-hardware-476960-greyfield-pressure-balanced-valve-trim-less-valve-matt",
@@ -15287,26 +15007,6 @@
       "last_seen": "2026-12-06"
     },
     {
-      "id": "df-4075ss-01-3-4-hp-pressure-booster-pump-40-psi-stainless-steel-water-pressure-boo",
-      "title": "4075SS-01 3/4 HP Pressure Booster Pump, 40 PSI Stainless Steel Water Pressure Booster, 4075SS01 Whole House Water Booster Pump Boosts Household Water Pressure, Replace for Simer 4075SS-01 Pump",
-      "title_en": "4075SS-01 3/4 HP Pressure Booster Pump, 40 PSI Stainless Steel Water Pressure Booster, 4075SS01 Whole House Water Booster Pump Boosts Household Water Pressure, Replace for Simer 4075SS-01 Pump",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 167.04,
-      "new_price": null,
-      "discount_percent": 66,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0GQFRCQCW?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41mPUWhcvAL._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-11-30",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0GQFRCQCW",
-      "last_seen": "2026-12-03"
-    },
-    {
       "id": "df-cosmoliving-metal-table-lamp-lamp-15-x-15-x-28-black-room-orb-accent-lamp-with-g",
       "title": "CosmoLiving Metal Table Lamp, Lamp 15\" x 15\" x 28\", Black | Room Orb Accent Lamp With Gold Stand Lamp",
       "title_en": "CosmoLiving Metal Table Lamp, Lamp 15\" x 15\" x 28\", Black | Room Orb Accent Lamp With Gold Stand Lamp",
@@ -15367,26 +15067,6 @@
       "last_seen": "2026-12-08"
     },
     {
-      "id": "df-55-gallon-drum-dolly-heavy-duty-1200-lbs-capacity-barrel-cart-with-adjustable-ha",
-      "title": "55 Gallon Drum Dolly Heavy Duty, 1200 lbs Capacity Barrel Cart with Adjustable Handle & Locking Caster, Low Profile Steel Drum Truck for Industrial, Warehouse, Workshop Use-Yellow",
-      "title_en": "55 Gallon Drum Dolly Heavy Duty, 1200 lbs Capacity Barrel Cart with Adjustable Handle & Locking Caster, Low Profile Steel Drum Truck for Industrial, Warehouse, Workshop Use-Yellow",
-      "category": "Industrial & Scientific",
-      "condition": "",
-      "currency": "USD",
-      "price": 53.69,
-      "new_price": null,
-      "discount_percent": 73,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0FK51NLHV?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/31gI8jjkjvL._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-11-30",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0FK51NLHV",
-      "last_seen": "2026-12-03"
-    },
-    {
       "id": "df-meelighting-l39-4-w10-2-rectangle-modern-crystal-chandeliers-lighting-pendant-ce",
       "title": "MEELIGHTING L39.4 W10.2 Rectangle Modern Crystal Chandeliers Lighting Pendant Ceiling Lights Fixture Lamp for Dining Living Room",
       "title_en": "MEELIGHTING L39.4 W10.2 Rectangle Modern Crystal Chandeliers Lighting Pendant Ceiling Lights Fixture Lamp for Dining Living Room",
@@ -15445,26 +15125,6 @@
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DG4LN2SV",
       "last_seen": "2026-12-06"
-    },
-    {
-      "id": "df-wavio-800-gph-cartridge-filter-pump-for-above-ground-pool-energy-efficient-pool-",
-      "title": "WAVIO 800 GPH Cartridge Filter Pump for Above Ground Pool, Energy Efficient Pool Filter Water Circulation for Improved Water Clarity, Easy Installation and Clean Gray",
-      "title_en": "WAVIO 800 GPH Cartridge Filter Pump for Above Ground Pool, Energy Efficient Pool Filter Water Circulation for Improved Water Clarity, Easy Installation and Clean Gray",
-      "category": "Garden & Outdoor",
-      "condition": "",
-      "currency": "USD",
-      "price": 26.32,
-      "new_price": null,
-      "discount_percent": 85,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0GX5FMQX5?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/31do5PhZWsL._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-11-29",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0GX5FMQX5",
-      "last_seen": "2026-12-03"
     },
     {
       "id": "df-tablet-box-green-for-above-ground-pool-robotic-vacuum",
@@ -15907,26 +15567,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "id": "df-modern-green-glass-pendant-light-fixtures-mid-century-pendant-lights-for-kitchen",
-      "title": "Modern Green Glass Pendant Light Fixtures, Mid Century Pendant Lights for Kitchen Island, 9.8\" Gold Adjustable Height Ceiling Hanging Light Fixtures for Dining Room Entryway Bedroom Foyer Hallway",
-      "title_en": "Modern Green Glass Pendant Light Fixtures, Mid Century Pendant Lights for Kitchen Island, 9.8\" Gold Adjustable Height Ceiling Hanging Light Fixtures for Dining Room Entryway Bedroom Foyer Hallway",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 15.28,
-      "new_price": null,
-      "discount_percent": 83,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0F8MQ62TY?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41YDo4C9uVL._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-11-29",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0F8MQ62TY",
-      "last_seen": "2026-12-03"
-    },
-    {
       "id": "df-compatible-with-no-205-320-31-30-2053203130-rear-suspension-1pack",
       "title": "Compatible with NO# 205 320 31 30 2053203130 Rear Suspension 1pack",
       "title_en": "Compatible with NO# 205 320 31 30 2053203130 Rear Suspension 1pack",
@@ -16065,26 +15705,6 @@
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09MRN27NW",
       "last_seen": "2026-12-06"
-    },
-    {
-      "id": "df-vasoyo-30-inch-farmhouse-sink-stainless-steel-farm-sink-kitchen-workstation-stai",
-      "title": "VASOYO 30 Inch Farmhouse Sink Stainless Steel Farm Sink Kitchen Workstation | Stainless Steel Farmhouse Sink 30 Inch Kitchen Sink Workstation Farm Sink Deep Single Bowl Apron Farm Sink with Cutting Board",
-      "title_en": "VASOYO 30 Inch Farmhouse Sink Stainless Steel Farm Sink Kitchen Workstation | Stainless Steel Farmhouse Sink 30 Inch Kitchen Sink Workstation Farm Sink Deep Single Bowl Apron Farm Sink with Cutting Board",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 103.43,
-      "new_price": null,
-      "discount_percent": 65,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0D1K9LVJD?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/51N-6lFFgyL._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-11-28",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0D1K9LVJD",
-      "last_seen": "2026-12-03"
     },
     {
       "id": "df-4-pack-sliding-screen-door-roller-wheels-steel-ball-bearing-replacement",
@@ -16367,26 +15987,6 @@
       "last_seen": "2026-12-14"
     },
     {
-      "id": "df-toorgo-50t-4-porta-power-single-acting-hydraulic-lifting-cylinder-automatically-",
-      "title": "TOORGO 50T 4\" Porta Power Single Acting Hydraulic Lifting Cylinder | Automatically Retract Split Hydraulic Jack for Shipbuilding, Machinery and Industry",
-      "title_en": "TOORGO 50T 4\" Porta Power Single Acting Hydraulic Lifting Cylinder | Automatically Retract Split Hydraulic Jack for Shipbuilding, Machinery and Industry",
-      "category": "Industrial & Scientific",
-      "condition": "",
-      "currency": "USD",
-      "price": 57.55,
-      "new_price": null,
-      "discount_percent": 77,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0DLB4MC2X?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41fjSCp-wwL._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-11-28",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0DLB4MC2X",
-      "last_seen": "2026-12-03"
-    },
-    {
       "id": "df-dijiahua-black-pendant-lights-kitchen-island-modern-luxury-crystal-pendant-light",
       "title": "Dijiahua Black Pendant Lights Kitchen Island,Modern Luxury Crystal Pendant Light Fixtures Over Table, Mini Dining Room 1-Light Chandelier,Adjustable Cord Hanging Lamp for Bedroom 1 Pack",
       "title_en": "Dijiahua Black Pendant Lights Kitchen Island,Modern Luxury Crystal Pendant Light Fixtures Over Table, Mini Dining Room 1-Light Chandelier,Adjustable Cord Hanging Lamp for Bedroom 1 Pack",
@@ -16405,26 +16005,6 @@
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GXC78D6G",
       "last_seen": "2026-12-07"
-    },
-    {
-      "id": "df-probrico-10-pack-heavy-duty-gold-passage-door-handle-square-satin-brass-door-lev",
-      "title": "Probrico 10 Pack Heavy Duty Gold Passage Door Handle,Square Satin Brass Door Lever for Hallway and Closet, Keyless Reversible No-Locking Interior Door Knobs Both Fit Right & Left Handed Side",
-      "title_en": "Probrico 10 Pack Heavy Duty Gold Passage Door Handle,Square Satin Brass Door Lever for Hallway and Closet, Keyless Reversible No-Locking Interior Door Knobs Both Fit Right & Left Handed Side",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 60.87,
-      "new_price": null,
-      "discount_percent": 74,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0CCDMWGJL?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/5146K7MBYpL._AC_UL200_SR220,200_.jpg",
-      "posted_at": "2026-11-28",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0CCDMWGJL",
-      "last_seen": "2026-12-03"
     },
     {
       "id": "df-axor-montreux-classic-timeless-auto-temperature-control-1-handle-7-inch-wide-the",
@@ -16807,26 +16387,6 @@
       "last_seen": "2026-12-08"
     },
     {
-      "id": "df-moen-s62101nl-weymouth-single-handle-traditional-bar-faucet-polished-nickel",
-      "title": "Moen S62101NL Weymouth Single Handle Traditional Bar Faucet, Polished Nickel",
-      "title_en": "Moen S62101NL Weymouth Single Handle Traditional Bar Faucet, Polished Nickel",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 321.77,
-      "new_price": null,
-      "discount_percent": 64,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B00CMLX0NO?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41AvkpyJo-L._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-11-26",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B00CMLX0NO",
-      "last_seen": "2026-12-03"
-    },
-    {
       "id": "df-grill-replacement-parts-for-broil-king-baron-420-440-490-320-340-9221-64-9221-67",
       "title": "Grill Replacement Parts for Broil King Baron 420 440 490 320 340 9221-64 9221-67 9235-24 9235-84 9221-14 9211-54 9215-54 4 Burner Gas Grills, 15 3/4 Inch Heat Plates and 15 13/16 Inch Burner Tubes",
       "title_en": "Grill Replacement Parts for Broil King Baron 420 440 490 320 340 9221-64 9221-67 9235-24 9235-84 9221-14 9211-54 9215-54 4 Burner Gas Grills, 15 3/4 Inch Heat Plates and 15 13/16 Inch Burner Tubes",
@@ -16884,7 +16444,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B08VJ6RGWQ",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-15"
     },
     {
       "id": "df-muzata-250ft-1-8-black-t316-stainless-steel-cable-railing-wire-rope-wr19",
@@ -17164,7 +16724,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GJD3MWZ1",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-15"
     },
     {
       "id": "df-casserole-serving-casserole-inner-stainless-steel-glasslid-hot-box-roti-box-easy",
@@ -17224,27 +16784,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GH7CZ7K3",
-      "last_seen": "2026-12-13"
-    },
-    {
-      "id": "df-kingston-cck225ab-clawfoot-tub-faucet-package-antique-brass-vintage-collection-w",
-      "title": "Kingston CCK225AB Clawfoot Tub Faucet Package, Antique Brass | Vintage collection; With supply line; Hand shower & tub drain; Tub wall mount; Premium solid brass construction",
-      "title_en": "Kingston CCK225AB Clawfoot Tub Faucet Package, Antique Brass | Vintage collection; With supply line; Hand shower & tub drain; Tub wall mount; Premium solid brass construction",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 214.51,
-      "new_price": null,
-      "discount_percent": 86,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B08N9YWX9Q?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41NP4+DJT7L._AC_UL200_SR220,200_.jpg",
-      "posted_at": "2026-11-25",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B08N9YWX9Q",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-15"
     },
     {
       "id": "df-hoffman-e2pbss-enclosure-for-2-30-5-mm-pushbuttons-stainless-steel-type-304",
@@ -17347,26 +16887,6 @@
       "last_seen": "2026-12-04"
     },
     {
-      "id": "df-khtumeware-3-pack-appliance-handle-pull-12-inch-305mm-polished-chrome-cabinet-pu",
-      "title": "khtumeware 3 Pack Appliance Handle Pull 12 Inch(305mm) Polished Chrome Cabinet Pulls Heavy Duty Solid Cabinet Handles Heavy Duty Solid Cabinet Hardware for Cupboard Drawer Pulls Dresser Handle",
-      "title_en": "khtumeware 3 Pack Appliance Handle Pull 12 Inch(305mm) Polished Chrome Cabinet Pulls Heavy Duty Solid Cabinet Handles Heavy Duty Solid Cabinet Hardware for Cupboard Drawer Pulls Dresser Handle",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 9.39,
-      "new_price": null,
-      "discount_percent": 93,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0FQ2PRVJK?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41hOF3kSfYL._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-11-25",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0FQ2PRVJK",
-      "last_seen": "2026-12-03"
-    },
-    {
       "id": "df-netgear-nighthawk-x6s-smart-wi-fi-router-r8000p-ac4000-tri-band-wireless-speed-u",
       "title": "NETGEAR Nighthawk X6S Smart Wi-Fi Router (R8000P) - AC4000 Tri-Band Wireless Speed (Up to 4000 Mbps) | Up to 3500 Sq Ft Coverage & 55 Devices | 4 x 1G Ethernet and 2 USB Ports",
       "title_en": "NETGEAR Nighthawk X6S Smart Wi-Fi Router (R8000P) - AC4000 Tri-Band Wireless Speed (Up to 4000 Mbps) | Up to 3500 Sq Ft Coverage & 55 Devices | 4 x 1G Ethernet and 2 USB Ports",
@@ -17445,26 +16965,6 @@
       "discovery_source": "dealforager-discovery-only",
       "asin": "B082YWC3MV",
       "last_seen": "2026-12-11"
-    },
-    {
-      "id": "df-patio-kingdom-15ft-patio-umbrella-with-solar-lights-double-sided-extra-large-out",
-      "title": "Patio Kingdom 15FT Patio Umbrella with Solar Lights, Double-Sided Extra Large Outdoor Table Umbrella with Base Included, Heavy-Duty 12 Iron Ribs Market Umbrella for Garden, Pool, Backyard, Terracotta",
-      "title_en": "Patio Kingdom 15FT Patio Umbrella with Solar Lights, Double-Sided Extra Large Outdoor Table Umbrella with Base Included, Heavy-Duty 12 Iron Ribs Market Umbrella for Garden, Pool, Backyard, Terracotta",
-      "category": "Garden & Outdoor",
-      "condition": "",
-      "currency": "USD",
-      "price": 72.18,
-      "new_price": null,
-      "discount_percent": 75,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0G2HHC4CQ?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/51pg6PsSPvL._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-11-25",
-      "updated": "2026-12-01",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0G2HHC4CQ",
-      "last_seen": "2026-12-03"
     },
     {
       "id": "df-nicole-miller-new-york-patio-country-danica-transitional-geometric-indoor-outdoo",
@@ -18007,26 +17507,6 @@
       "last_seen": "2026-12-06"
     },
     {
-      "id": "df-lislibe-large-rattan-pendant-light-18-5-3-light-handmade-woven-boho-farmhouse-ch",
-      "title": "LISLIBE Large Rattan Pendant Light, 18.5\" 3-Light Handmade Woven Boho Farmhouse Chandelier, Ideal for Kitchen Island, Dining Room, Living Room, Bedroom & Breakfast Nook",
-      "title_en": "LISLIBE Large Rattan Pendant Light, 18.5\" 3-Light Handmade Woven Boho Farmhouse Chandelier, Ideal for Kitchen Island, Dining Room, Living Room, Bedroom & Breakfast Nook",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 83.35,
-      "new_price": null,
-      "discount_percent": 76,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0FHHS7TTM?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/5166Y2zVU6L._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-11-20",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0FHHS7TTM",
-      "last_seen": "2026-12-03"
-    },
-    {
       "id": "df-50-inch-ceiling-fans-with-lights-and-remote-app-control-farmhouse-ceiling-fan-wi",
       "title": "50 Inch Ceiling Fans with Lights and Remote & APP Control, Farmhouse Ceiling Fan with LED Lighting for Bedroom Living Room and Patio, Black Caged Ceiling Fan for Indoor and Outdoor (NO BULBS)",
       "title_en": "50 Inch Ceiling Fans with Lights and Remote & APP Control, Farmhouse Ceiling Fan with LED Lighting for Bedroom Living Room and Patio, Black Caged Ceiling Fan for Indoor and Outdoor (NO BULBS)",
@@ -18167,26 +17647,6 @@
       "last_seen": "2026-12-04"
     },
     {
-      "id": "df-s8m150-pool-filter-cartridge-sta-rite-system-3-inner-and-outer-replacement-zotee",
-      "title": "S8M150 Pool Filter Cartridge Sta-Rite System 3 Inner and Outer Replacement | ZOTEE Compatible with 170147 25022-0203s-25021-0202s Darlly SR450 450sq.ft 1 Set",
-      "title_en": "S8M150 Pool Filter Cartridge Sta-Rite System 3 Inner and Outer Replacement | ZOTEE Compatible with 170147 25022-0203s-25021-0202s Darlly SR450 450sq.ft 1 Set",
-      "category": "Garden & Outdoor",
-      "condition": "",
-      "currency": "USD",
-      "price": 192.16,
-      "new_price": null,
-      "discount_percent": 75,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0D2X1KLDZ?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41xm8XPX63L._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-11-17",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0D2X1KLDZ",
-      "last_seen": "2026-12-03"
-    },
-    {
       "id": "df-goosebrite-led-wall-sconces-with-remote-control-5-colors-3000k-6500k-dimmable-ha",
       "title": "Goosebrite LED Wall Sconces with Remote Control, 5 Colors 3000K-6500K & Dimmable, Hardwire Wall Light with Timer & Night Light, LED Gold Wall Lamps for Living Room, Bedroom, 27.55 Inch",
       "title_en": "Goosebrite LED Wall Sconces with Remote Control, 5 Colors 3000K-6500K & Dimmable, Hardwire Wall Light with Timer & Night Light, LED Gold Wall Lamps for Living Room, Bedroom, 27.55 Inch",
@@ -18205,26 +17665,6 @@
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DC6CDDLG",
       "last_seen": "2026-12-05"
-    },
-    {
-      "id": "df-orison-low-profile-ceiling-fan-with-light-modern-flush-mount-enclosed-ceiling-fa",
-      "title": "Orison Low Profile Ceiling Fan with Light - Modern Flush Mount Enclosed Ceiling Fan 19.7\" LED Dimmable Bladeless Ceiling Fans with Remote Control,Smart 3 Light Color and 6 speeds",
-      "title_en": "Orison Low Profile Ceiling Fan with Light - Modern Flush Mount Enclosed Ceiling Fan 19.7\" LED Dimmable Bladeless Ceiling Fans with Remote Control,Smart 3 Light Color and 6 speeds",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 72.02,
-      "new_price": null,
-      "discount_percent": 67,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0BF8NLHBV?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/51rdAo8fykL._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-11-16",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0BF8NLHBV",
-      "last_seen": "2026-12-03"
     },
     {
       "id": "df-two-piece-toilet-with-21-extra-tall-height-elongated-ceramic-bowl-without-lid-si",
@@ -18285,26 +17725,6 @@
       "discovery_source": "dealforager-discovery-only",
       "asin": "B00KJIM1D2",
       "last_seen": "2026-12-08"
-    },
-    {
-      "id": "df-sogoting-24-low-profile-ceiling-fan-with-rgb-lights-bladeless-ceiling-fan-with-r",
-      "title": "SOGOTING 24\" Low Profile Ceiling Fan with RGB Lights, Bladeless Ceiling Fan with Remote/APP/Voice Control, 6 Speeds Flush Mount",
-      "title_en": "SOGOTING 24\" Low Profile Ceiling Fan with RGB Lights, Bladeless Ceiling Fan with Remote/APP/Voice Control, 6 Speeds Flush Mount",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 70.99,
-      "new_price": null,
-      "discount_percent": 67,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0DDC21NJV?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/419JUeBhxdL._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-11-15",
-      "updated": "2026-12-03",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0DDC21NJV",
-      "last_seen": "2026-12-03"
     },
     {
       "id": "df-hlmrchen-14-lights-rectangle-chandelier-with-glass-tube-55-gold-rectangular-dini",
@@ -18465,26 +17885,6 @@
       "discovery_source": "dealforager-discovery-only",
       "asin": "B01GKB8Z2C",
       "last_seen": "2026-12-04"
-    },
-    {
-      "id": "df-ansehan-wallcovering-w1021-burlap-collection-36-w-x-8-yard-l-natural-paper-weave",
-      "title": "Ansehan Wallcovering W1021 Burlap Collection 36\" W x 8 Yard L, Natural Paper Weave Grasscloth Modern Texture Wallcovering for Living Room Bedroom Feature Wall Honey",
-      "title_en": "Ansehan Wallcovering W1021 Burlap Collection 36\" W x 8 Yard L, Natural Paper Weave Grasscloth Modern Texture Wallcovering for Living Room Bedroom Feature Wall Honey",
-      "category": "Tools & Home Improvement",
-      "condition": "",
-      "currency": "USD",
-      "price": 92.3,
-      "new_price": null,
-      "discount_percent": 63,
-      "deal_rating": null,
-      "amazon_url": "https://www.amazon.com/dp/B0FQ4XNX61?tag=latestdealsdi-20",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/51tOHblAOBL._AC_UL200_SR220,200_._SL500_.jpg",
-      "posted_at": "2026-11-14",
-      "updated": "2026-11-30",
-      "verified_on_amazon": false,
-      "discovery_source": "dealforager-discovery-only",
-      "asin": "B0FQ4XNX61",
-      "last_seen": "2026-12-03"
     },
     {
       "id": "df-dewalt-20v-max-premium-lithium-ion-6-0ah-battery-pack-2-pack",
