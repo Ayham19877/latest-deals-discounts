@@ -7,6 +7,26 @@
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
     {
+      "id": "df-hvac-premium-28-x-12-duct-opening-steel-return-air-filter-grille-for-1-inch-filt",
+      "title": "HVAC Premium 28 x 12 Duct Opening Steel Return Air Filter Grille, for 1-inch Filter, Removable Door, Flat Stamped HVAC Vent Cover Grille, Outer Dimensions 30.5 x 14.5",
+      "title_en": "HVAC Premium 28 x 12 Duct Opening Steel Return Air Filter Grille, for 1-inch Filter, Removable Door, Flat Stamped HVAC Vent Cover Grille, Outer Dimensions 30.5 x 14.5",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 27.73,
+      "new_price": null,
+      "discount_percent": 65,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B07584JXKT?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-15",
+      "updated": "2026-12-15",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B07584JXKT",
+      "last_seen": "2026-12-15"
+    },
+    {
       "id": "df-outdoor-power-xtreme-equipment-x0170a-pto-clutch-compatible-with-replacement-for",
       "title": "Outdoor Power Xtreme Equipment X0170A PTO Clutch Compatible with/Replacement for Cub Cadet GT1222, LT1022, LT1024, LT1042, LT1045 & LT1050, 2007 and Older 717-04080, 917-04080, 5215-142 6\" Pulley Dia",
       "title_en": "Outdoor Power Xtreme Equipment X0170A PTO Clutch Compatible with/Replacement for Cub Cadet GT1222, LT1022, LT1024, LT1042, LT1045 & LT1050, 2007 and Older 717-04080, 917-04080, 5215-142 6\" Pulley Dia",
@@ -10784,7 +10804,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F4H5T9R8",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-15"
     },
     {
       "id": "df-atemou-36-in-x-4-ft-modular-black-stainless-steel-deck-railing-kit",
@@ -12153,18 +12173,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 45.92,
+      "price": 45.03,
       "new_price": null,
       "discount_percent": 60,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0DL6HCWV6?tag=latestdealsdi-20",
       "image": "",
       "posted_at": "2026-12-06",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DL6HCWV6",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-15"
     },
     {
       "id": "df-pocare-60ft-pool-lights-for-inground-pool-with-3-control-way-54w-10-inch-color-c",
@@ -16033,18 +16053,18 @@
       "category": "Garden & Outdoor",
       "condition": "",
       "currency": "USD",
-      "price": 156.44,
+      "price": 153.96,
       "new_price": null,
       "discount_percent": 71,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0H15243CR?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41BIBI9zxyL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-29",
-      "updated": "2026-12-12",
+      "updated": "2026-12-15",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H15243CR",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-15"
     },
     {
       "id": "df-battery-operated-leaf-vacuum-mulcher-for-driveway-with-charger",
@@ -18233,7 +18253,7 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 64.8,
+      "price": 64.55,
       "new_price": null,
       "discount_percent": 71,
       "deal_rating": null,
@@ -18673,18 +18693,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 148.08,
+      "price": 143.71,
       "new_price": null,
       "discount_percent": 69,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0DTRKMWY1?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31dWfyvhMQL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-12",
-      "updated": "2026-12-04",
+      "updated": "2026-12-15",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DTRKMWY1",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-15"
     },
     {
       "id": "df-pool-alarm-with-home-receiver-110db-loud-floating-safety-pool-alarms-with-app-re",
