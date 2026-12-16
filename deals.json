@@ -15304,7 +15304,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0157WIZ1G",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-sofucor-52-inch-wood-ceiling-fan-no-light-flush-mount-low-profile-remote-ceiling",
@@ -17853,18 +17853,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 28.42,
+      "price": 28.0,
       "new_price": null,
       "discount_percent": 74,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0FF1TJ2RT?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31Buiw9fT6L._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-25",
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FF1TJ2RT",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-ubiquiti-networks-networks-unifi-security-gateway-pro-usg-pro-4",
@@ -18373,18 +18373,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 91.6,
+      "price": 91.22,
       "new_price": null,
       "discount_percent": 66,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0H879WSTC?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/51y4mYkwC9L._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-21",
-      "updated": "2026-12-14",
+      "updated": "2026-12-16",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H879WSTC",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-bonpoly-6-pack-gold-door-knob-passage-interior-door-handles-heavy-duty-round-ros",
@@ -18924,7 +18924,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     }
   ]
 }
