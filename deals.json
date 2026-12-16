@@ -2,10 +2,70 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
+    {
+      "id": "df-holispa-ceiling-mount-shower-system-with-12-rain-head-handheld-valve-all-metal-s",
+      "title": "HoliSpa Ceiling Mount Shower System with 12\" Rain Head, Handheld & Valve | All-Metal Shower Faucet Set for Bathroom, High-Pressure Showerhead Set with Valve and Trim Kit, Brushed Nickel",
+      "title_en": "HoliSpa Ceiling Mount Shower System with 12\" Rain Head, Handheld & Valve | All-Metal Shower Faucet Set for Bathroom, High-Pressure Showerhead Set with Valve and Trim Kit, Brushed Nickel",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 74.8,
+      "new_price": null,
+      "discount_percent": 53,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0CGZLJ9PG?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-16",
+      "updated": "2026-12-16",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0CGZLJ9PG",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "id": "df-motorola-mg7540-cable-modem-wifi-router-combo-approved-by-comcast-xfinity-cox-sp",
+      "title": "Motorola MG7540 Cable Modem WiFi Router Combo | Approved by Comcast Xfinity, Cox, Spectrum | Plans Up to 300 Mbps | AC1600 WiFi Speed | DOCSIS 3.0",
+      "title_en": "Motorola MG7540 Cable Modem WiFi Router Combo | Approved by Comcast Xfinity, Cox, Spectrum | Plans Up to 300 Mbps | AC1600 WiFi Speed | DOCSIS 3.0",
+      "category": "Electronics",
+      "condition": "",
+      "currency": "USD",
+      "price": 69.99,
+      "new_price": null,
+      "discount_percent": 68,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B01MSTB5KW?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-16",
+      "updated": "2026-12-16",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B01MSTB5KW",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "id": "df-delta-saylor-17-series-matte-black-dual-function-shower-faucet-set-with-in2ition",
+      "title": "Delta Saylor 17 Series Matte Black Dual-Function Shower Faucet Set with In2ition 2-in-1 Dual Shower Head with HandHeld Spray Combo, Valve Trim Kit, Matte Black T17235-BL-I (Valve Not Included)",
+      "title_en": "Delta Saylor 17 Series Matte Black Dual-Function Shower Faucet Set with In2ition 2-in-1 Dual Shower Head with HandHeld Spray Combo, Valve Trim Kit, Matte Black T17235-BL-I (Valve Not Included)",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 144.94,
+      "new_price": null,
+      "discount_percent": 55,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0BH5BH7P2?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-16",
+      "updated": "2026-12-16",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0BH5BH7P2",
+      "last_seen": "2026-12-16"
+    },
     {
       "id": "df-enermall-replacement-for-ryobi-p117-18v-charger-compatible-with-ryobi-9-6v-18v-n",
       "title": "Enermall Replacement for Ryobi P117 18V Charger | Compatible with Ryobi 9.6V-18V NiCad NiMh Battery P102 P108 P189 P197 P103 P105 P107 P190 P191 PBP002 PBP005",
@@ -64,7 +124,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CB1DS5BN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-vistop-inflatable-pool-for-adults-or-kids-with-seats-cup-holders-large-thickened",
@@ -124,7 +184,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CCDJ7F4Z",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-greenlee-af2-pulser-fault-locator-frame",
@@ -144,7 +204,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B005804V0M",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-sony-e-55-210mm-f4-5-6-3-telephoto-lens-for-e-mount-cameras-e-mount-aps-c-55-210",
@@ -164,7 +224,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B00HNJWSDS",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-smart-watches-for-men-1-95-fitness-watch-military-smart-watch-with-100-days-batt",
@@ -184,7 +244,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G2LMXV1F",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-gjeg-tropical-ceiling-fans-with-lights-52-outdoor-palm-leaf-ceiling-fans-52-outd",
@@ -204,7 +264,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H25KH4QV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-modern-contemporary-swirl-chandelier-lighting-for-foyer-dining-room-kitchen-chan",
@@ -564,7 +624,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B07GQFM2HV",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-floral-cup-cake-baking-cups-grease-resistant-cupcake-muffin-liners-case-pack-of-",
@@ -664,7 +724,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FWJVFQ1R",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-stainless-steel-pillar-fountain-with-led-strips",
@@ -684,7 +744,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0C3WHVHBK",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-moen-5923ewbg-align-spring-touchless-kitchen-faucet-brushed-gold-motionsense-wav",
@@ -704,7 +764,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B08KSJ8Q4R",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-active-noise-cancelling-bluetooth-headphones-wireless-over-ear-headphones-with-c",
@@ -764,7 +824,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GMKG452T",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-philips-led-40w-a19-8-pack-ultra-definition-soft-white-2700k-450-lumen-5w-40w-di",
@@ -824,7 +884,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FPQZMYCN",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-sparksor-lighting-chandelers-modern-pendant-light-chandelier-18-lights-contempor",
@@ -864,7 +924,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CLV22YFS",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-lanchez-1-2hp-automatic-swimming-pool-cover-pump-2250gph-submersible-water-sump-",
@@ -1004,7 +1064,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09B579GW7",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-adirpro-16-foot-fiberglass-grade-rod-8ths-4-section-telescoping-rectangular-leve",
@@ -1264,7 +1324,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09D8Q4M6T",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-reko-lighting-r2000-air-purifier-whole-house-uv-uvc-light-in-duct-for-hvac-ac-ai",
@@ -1884,7 +1944,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F3X9DVRQ",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-ipx8-waterproof-milk-frother-4-in-1-stainless-steel-hot-cold-foam-maker-ipx8-wat",
@@ -2724,7 +2784,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GQTGHKCY",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-dikaida-8-light-bathroom-vanity-lights-over-mirror-52inch-black-vanity-lights-fi",
@@ -3964,7 +4024,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H8Y8417K",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-emliviar-3-light-bathroom-vanity-light-fixture-21-9-black-modern-wall-sconce-wit",
@@ -4104,7 +4164,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GXZ1HSXF",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-portable-air-conditioners-evaporative-swamp-air-cooler-3-in-1-free-standing-cool",
@@ -4844,7 +4904,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B00HQ4W1QE",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-agri-fab-push-spreader-pro-for-seed-fertilizer-and-lawn-care-85-lb-capacity-with",
@@ -5033,18 +5093,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 166.18,
+      "price": 164.51,
       "new_price": null,
-      "discount_percent": 56,
+      "discount_percent": 57,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B085FY411Y?tag=latestdealsdi-20",
       "image": "",
       "posted_at": "2026-12-12",
-      "updated": "2026-12-12",
+      "updated": "2026-12-16",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B085FY411Y",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-7l-1-85gal-quiet-humidifiers",
@@ -13384,7 +13444,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09JQQM86S",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-msi-pro-z790-a-wifi-proseries-motherboard-supports-12th-13th-gen-intel-processor",
@@ -14584,7 +14644,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GSF6MBKR",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-canarm-cf52ott5gph-otto-52-ceiling-fan-with-5-rev-blades-silver-oak-walnut-3-lig",
@@ -16393,18 +16453,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 52.89,
+      "price": 50.49,
       "new_price": null,
-      "discount_percent": 66,
+      "discount_percent": 68,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0DPMHYR8Q?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31HsMvQIUbL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-29",
-      "updated": "2026-12-10",
+      "updated": "2026-12-16",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DPMHYR8Q",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-bakspa-white-glass-wall-light-dia-12-wall-lamp-with-murano-glass-shade-vintage-v",
@@ -18104,7 +18164,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B01H53WZ20",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-poukaran-76-led-floor-lamp-12000lm-white-modern-dimmable-free-standing-lamp-100w",
