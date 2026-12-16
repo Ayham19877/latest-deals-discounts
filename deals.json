@@ -7,6 +7,26 @@
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
     {
+      "id": "df-sunthysis-2000-watt-pure-sine-wave-power-inverter-12v-dc-to-120v-ac-off-grid-sol",
+      "title": "Sunthysis 2000 Watt Pure Sine Wave Power Inverter 12V DC to 120V AC, Off-Grid Solar Starlinks System Converter for Home, RV, Power Inverter 12V to 110V with QC3.0 USB, 3 AC Outlets, Remote Controller",
+      "title_en": "Sunthysis 2000 Watt Pure Sine Wave Power Inverter 12V DC to 120V AC, Off-Grid Solar Starlinks System Converter for Home, RV, Power Inverter 12V to 110V with QC3.0 USB, 3 AC Outlets, Remote Controller",
+      "category": "Garden & Outdoor",
+      "condition": "",
+      "currency": "USD",
+      "price": 82.87,
+      "new_price": null,
+      "discount_percent": 72,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0BJ6FPM5L?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-16",
+      "updated": "2026-12-16",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0BJ6FPM5L",
+      "last_seen": "2026-12-16"
+    },
+    {
       "id": "df-netvue-by-birdfy-bamboo-bird-feeder-with-camera-solar-powered-2k-live-view",
       "title": "NETVUE by Birdfy Bamboo Bird Feeder with Camera | Solar Powered, 2K, Live View",
       "title_en": "NETVUE by Birdfy Bamboo Bird Feeder with Camera | Solar Powered, 2K, Live View",
@@ -3344,7 +3364,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FPF16YJZ",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-airuida-shower-faucet-set-bathtub-faucet-set-with-12-inch-rain-shower-head-and-v",
@@ -10353,18 +10373,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 163.87,
+      "price": 162.55,
       "new_price": null,
-      "discount_percent": 56,
+      "discount_percent": 57,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0DT2B72BW?tag=latestdealsdi-20",
       "image": "",
       "posted_at": "2026-12-09",
-      "updated": "2026-12-13",
+      "updated": "2026-12-16",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DT2B72BW",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-berkley-prospec-chrome-hi-vis-yellow-pro-spec-chrome-60lb-27-2kg-monofilament-fi",
@@ -15913,18 +15933,18 @@
       "category": "Industrial & Scientific",
       "condition": "",
       "currency": "USD",
-      "price": 91.21,
+      "price": 81.75,
       "new_price": null,
-      "discount_percent": 60,
+      "discount_percent": 64,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0FJL1MYZB?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41AktuZ7YkL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-03",
-      "updated": "2026-12-11",
+      "updated": "2026-12-16",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FJL1MYZB",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-kingston-ks8023nx-two-handle-wall-mount-tub-faucet-antique-brass",
