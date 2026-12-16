@@ -7,6 +7,26 @@
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
     {
+      "id": "df-netvue-by-birdfy-bamboo-bird-feeder-with-camera-solar-powered-2k-live-view",
+      "title": "NETVUE by Birdfy Bamboo Bird Feeder with Camera | Solar Powered, 2K, Live View",
+      "title_en": "NETVUE by Birdfy Bamboo Bird Feeder with Camera | Solar Powered, 2K, Live View",
+      "category": "Garden & Outdoor",
+      "condition": "",
+      "currency": "USD",
+      "price": 118.38,
+      "new_price": null,
+      "discount_percent": 60,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0CJ4K4RGR?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-16",
+      "updated": "2026-12-16",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0CJ4K4RGR",
+      "last_seen": "2026-12-16"
+    },
+    {
       "id": "df-minka-aire-f848-dk-light-wave-65-ceiling-fan-with-led-light-and-remote-control-i",
       "title": "Minka-Aire F848-DK Light Wave 65\" Ceiling Fan with LED Light and Remote Control in Distressed Koa Finish",
       "title_en": "Minka-Aire F848-DK Light Wave 65\" Ceiling Fan with LED Light and Remote Control in Distressed Koa Finish",
@@ -16613,18 +16633,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 60.74,
+      "price": 60.61,
       "new_price": null,
       "discount_percent": 79,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0FWRVLVB8?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/51seiNc9gqL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-30",
-      "updated": "2026-12-08",
+      "updated": "2026-12-16",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FWRVLVB8",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-meelighting-l39-4-w10-2-rectangle-modern-crystal-chandeliers-lighting-pendant-ce",
@@ -16804,7 +16824,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CDQ9LT43",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-home-thermostat-t4000es-learning-thermostat-e-white",
@@ -18073,18 +18093,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 82.54,
+      "price": 81.98,
       "new_price": null,
-      "discount_percent": 61,
+      "discount_percent": 62,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0CSVLX784?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/51lksDhEwEL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-26",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CSVLX784",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "df-jacoosa-smart-watch-for-men-1-83-large-display-fitness-tracker-watch-with-blueto",
