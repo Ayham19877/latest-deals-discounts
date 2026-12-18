@@ -2,10 +2,50 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
+    {
+      "id": "df-j-omor-by-mia-tote-bag-with-wristlet-wallet-for-women-vegan-leather-shoulder-bag",
+      "title": "J'OMOR BY MIA Tote Bag with Wristlet Wallet for Women, Vegan Leather Shoulder bag Top-Handle Purse Handbag",
+      "title_en": "J'OMOR BY MIA Tote Bag with Wristlet Wallet for Women, Vegan Leather Shoulder bag Top-Handle Purse Handbag",
+      "category": "Sports & Outdoors",
+      "condition": "",
+      "currency": "USD",
+      "price": 27.29,
+      "new_price": null,
+      "discount_percent": 85,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B09XNXXWZ8?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/41BQAcQO-mL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-18",
+      "updated": "2026-12-18",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B09XNXXWZ8",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "id": "df-delta-chrome-metal-glass-rinser-for-kitchen-sink-cup-washer-for-sink-bottle-wash",
+      "title": "Delta Chrome Metal Glass Rinser for Kitchen Sink, Cup Washer for Sink, Bottle Washer, Chrome GR250",
+      "title_en": "Delta Chrome Metal Glass Rinser for Kitchen Sink, Cup Washer for Sink, Bottle Washer, Chrome GR250",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 106.0,
+      "new_price": null,
+      "discount_percent": 57,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B089J498R5?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/41KHsHtIyTL._AC_UL200_SR220,200_._SL500_.jpg",
+      "posted_at": "2026-12-18",
+      "updated": "2026-12-18",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B089J498R5",
+      "last_seen": "2026-12-18"
+    },
     {
       "id": "df-47-hand-woven-gold-rattan-chandelier-boho-dining-room-light-fixtures-farmhouse-b",
       "title": "47\" Hand Woven Gold Rattan Chandelier Boho Dining Room Light Fixtures | Farmhouse Boho Chandeliers with Wicker Shade Rustic Drum Light Fixtures for Dining Table Kitchen Living Room Foyer",
@@ -24,7 +64,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D4YHJ3SV",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-crosson-electric-overhead-strip-heater-commercial-60-inch-food-heat-lamp-with-ge",
@@ -44,7 +84,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FXRMNL4M",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-automatic-robotic-pool-cleaner-for-above-ground-pools-classic-black-white",
@@ -324,7 +364,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F28VVL7J",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-bradley-6-3300-verge-metro-touchless-liquid-soap-dispenser-black-stainless-70-5-",
@@ -404,7 +444,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B001HW895S",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-kohler-ts35937-4h-bl-buckley-rite-temp-bath-and-shower-trim-kit-1-5-gpm-matte-bl",
@@ -424,7 +464,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G36L713V",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-lawnmaster-24vmwbl-24v-max-13-inch-cordless-lawn-mower-and-cordless-leaf-blower-",
@@ -464,7 +504,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0BMFGX9JR",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-16x25x5-reusable-electrostatic-air-filter-merv-8-lifetime-aluminum-ac-hvac-furna",
@@ -544,7 +584,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DZFTY4L3",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-lawn-mower-blade-sharpener-1hp-blade-grinder-with-9-disc-2-pack-9-inch-ceramic-g",
@@ -864,7 +904,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FN7T8DDG",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-asidrama-20-pack-3-75-inch-96mm-brushed-brass-kitchen-cabinet-handles-gold-cabin",
@@ -984,7 +1024,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B06XGP87M1",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-proteam-wet-dry-vacuums-proguard-4-portable-4-gallon-wet-dry-vacuum-cleaner-with",
@@ -1024,7 +1064,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DJZ8V7FN",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-ecovacs-ultramarine-p1-cordless-robotic-pool-cleaner-180-min-runtime-smart-navig",
@@ -1784,7 +1824,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D1KC3NFM",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-jet-1-1-2-ton-compact-lever-hoist-10-lift-jla-150-10",
@@ -2344,7 +2384,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09PD3ZVQ4",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-handheld-cordless-pressure-washer-1500psi-brushless-portable-car-washer-2-4000ma",
@@ -2384,7 +2424,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F836R8RD",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-delta-nicoli-14-series-h2okinetic-bathtub-and-shower-faucet-set-matte-black-brus",
@@ -2584,7 +2624,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D6RGL6R2",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-kraus-stainless-steel-30-in-double-bowl-undermount-kitchen-sink-kwu112-30-16-gau",
@@ -5304,7 +5344,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FPF16YJZ",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-airuida-shower-faucet-set-bathtub-faucet-set-with-12-inch-rain-shower-head-and-v",
@@ -9604,7 +9644,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D8SK9CY2",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-anker-solix-ps200-bifacial-portable-solar-panel-200w-for-camping-rvs",
@@ -10524,7 +10564,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B000ZJSP1M",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-goldenwarm-40-pack-5-inch-gold-cabinet-handles-brushed-brass-kitchen-pulls-screw",
@@ -10533,18 +10573,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 23.4,
+      "price": 22.97,
       "new_price": null,
       "discount_percent": 71,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0CRGLDBDN?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/414mzAabisL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-10",
-      "updated": "2026-12-10",
+      "updated": "2026-12-18",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CRGLDBDN",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-besy-tub-filler-freestanding-bathtub-faucet-waterfall-stand-tub-faucet-floor-mou",
@@ -11224,7 +11264,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0032C0Q9I",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-ulanzi-lt002-7-rgb-led-video-light-b01002",
@@ -14284,7 +14324,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DTWW4Z6D",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-sanjinfon-garage-door-screen-kit-10x8-ft-white-with-magnetic-closure-garage-net-",
@@ -14304,7 +14344,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D5YD5KSL",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-kohler-t14491-4-2mb-purist-mastershower-transfer-valve-trim-with-lever-handle-fa",
@@ -17204,7 +17244,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CPTKCSJQ",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-kingston-ks229pn-wall-mount-clawfoot-tub-faucet-polished-nickel",
@@ -18424,7 +18464,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CDQ9LT43",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-home-thermostat-t4000es-learning-thermostat-e-white",
@@ -20064,7 +20104,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GSGCCT5W",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-scythe-mugen-5-rev-b-scmg-5100-cpu-cooler",
@@ -20564,7 +20604,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D9NWXGGT",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "df-kingston-ks3033kps-three-way-diverter-valve-antique-brass",
@@ -20704,7 +20744,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     }
   ]
 }
