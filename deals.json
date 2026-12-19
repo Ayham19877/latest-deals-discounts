@@ -18,7 +18,7 @@
       "discount_percent": 67,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0DG8MCXZY?tag=latestdealsdi-20",
-      "image": "",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/51EPGa40m5L._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-19",
       "updated": "2026-12-19",
       "verified_on_amazon": false,
@@ -19464,7 +19464,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09YVCN82L",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "id": "df-olympus-vn-8100pc-digital-voice-recorder-142600-silver-and-black",
