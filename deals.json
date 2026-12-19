@@ -2,7 +2,7 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
@@ -364,7 +364,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DTJ657NF",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "id": "df-asidrama-antique-brass-kitchen-cabinet-handles-10-inch-10-pack-solid-zinc-alloy-",
@@ -424,7 +424,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CZ9JB29N",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "id": "df-delta-woodhurst-14-series-shower-faucet-set-oil-rubbed-bronze-shower-head-and-ha",
@@ -904,7 +904,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0BT87LRKM",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "id": "df-5-pack-black-silk-pleated-chandelier-shades-4-top-x-6-bottom-x-6-high-4x6x6-inch",
@@ -1444,7 +1444,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G36L713V",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "id": "df-lawnmaster-24vmwbl-24v-max-13-inch-cordless-lawn-mower-and-cordless-leaf-blower-",
@@ -1564,7 +1564,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DZFTY4L3",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "id": "df-lawn-mower-blade-sharpener-1hp-blade-grinder-with-9-disc-2-pack-9-inch-ceramic-g",
@@ -1884,7 +1884,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FN7T8DDG",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "id": "df-asidrama-20-pack-3-75-inch-96mm-brushed-brass-kitchen-cabinet-handles-gold-cabin",
@@ -2004,7 +2004,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B06XGP87M1",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "id": "df-proteam-wet-dry-vacuums-proguard-4-portable-4-gallon-wet-dry-vacuum-cleaner-with",
@@ -2804,7 +2804,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D1KC3NFM",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "id": "df-jet-1-1-2-ton-compact-lever-hoist-10-lift-jla-150-10",
@@ -3404,7 +3404,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F836R8RD",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "id": "df-delta-nicoli-14-series-h2okinetic-bathtub-and-shower-faucet-set-matte-black-brus",
@@ -10624,7 +10624,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D8SK9CY2",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "id": "df-anker-solix-ps200-bifacial-portable-solar-panel-200w-for-camping-rvs",
@@ -10964,7 +10964,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GTL76TDL",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "id": "df-17ft-outdoor-christmas-tree-with-lights-smart-rgbw-led-lighted-xmas-tree-diy-pat",
@@ -11244,7 +11244,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0C3W5SRLD",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "id": "df-poseagle-918-04865a-deck-spindle-for-cub-cadet-craftsman-lt2000-46-mower-replace",
@@ -11524,7 +11524,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B008FEUCD8",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "id": "df-18-x-12-x-7-corrugated-boxes",
@@ -12244,7 +12244,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0032C0Q9I",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "id": "df-ulanzi-lt002-7-rgb-led-video-light-b01002",
@@ -15064,7 +15064,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FH64MNMB",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "id": "df-silonn-clear-ice-cube-maker-countertop-makes-3-large-1-6-cubes-in-20-mins-crysta",
@@ -18284,7 +18284,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B08FQ118NP",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "id": "df-armacost-lighting-10-white-cct-tunable-under-cabinet-lighting-led-strip-lights",
@@ -19093,18 +19093,18 @@
       "category": "Garden & Outdoor",
       "condition": "",
       "currency": "USD",
-      "price": 153.45,
+      "price": 155.32,
       "new_price": null,
       "discount_percent": 71,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0H15243CR?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41BIBI9zxyL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-29",
-      "updated": "2026-12-17",
+      "updated": "2026-12-19",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H15243CR",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-19"
     },
     {
       "id": "df-battery-operated-leaf-vacuum-mulcher-for-driveway-with-charger",
@@ -20324,7 +20324,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GH7CZ7K3",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "id": "df-hoffman-e2pbss-enclosure-for-2-30-5-mm-pushbuttons-stainless-steel-type-304",
@@ -20824,7 +20824,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D925XZB6",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "id": "df-2pcs-4-4-actual-3-2-3-2-arc-45-degree-angle-support-brackets-heavy-duty-steel-po",
@@ -20984,7 +20984,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D9NWXGGT",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "id": "df-kingston-ks3033kps-three-way-diverter-valve-antique-brass",
@@ -21124,7 +21124,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     }
   ]
 }
