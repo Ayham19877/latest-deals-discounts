@@ -2,10 +2,30 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
+    {
+      "id": "df-bvenubiglite-ceiling-fans-with-lights-and-remote-42-inch-ceiling-fan-3-blades-bu",
+      "title": "BvenuBigLite Ceiling Fans with Lights and Remote: 42-Inch Ceiling Fan 3 Blades Bubble Low Profile Outdoor - Walnut Ceiling Fans with Remote Control Quiet Reversible DC Motor for Living Room",
+      "title_en": "BvenuBigLite Ceiling Fans with Lights and Remote: 42-Inch Ceiling Fan 3 Blades Bubble Low Profile Outdoor - Walnut Ceiling Fans with Remote Control Quiet Reversible DC Motor for Living Room",
+      "category": "Tools & Home Improvement",
+      "condition": "",
+      "currency": "USD",
+      "price": 31.1,
+      "new_price": null,
+      "discount_percent": 82,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0GKNLV13W?tag=latestdealsdi-20",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/511zBtTe4hL._AC_UL200_SR220,200_.jpg",
+      "posted_at": "2026-12-20",
+      "updated": "2026-12-20",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0GKNLV13W",
+      "last_seen": "2026-12-20"
+    },
     {
       "id": "df-mirrea-18-modern-outdoor-porch-light-in-2-lights-matte-black-4-pack-patio-wall-s",
       "title": "mirrea 18\" Modern Outdoor Porch Light in 2 Lights, Matte Black, 4 Pack | Patio Wall Sconce, Aluminum Rectangular Tube, Tempered Glass, Waterproof, Up and Down Lighting",
@@ -104,7 +124,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B085L8C7YZ",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-actualaction-2-piece-outdoor-patio-chair-cushions-fade-resistant-outdoor-cushion",
@@ -664,7 +684,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0052MIN3W",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-56-60-w-x-76-h-frameless-single-sliding-frameless-shower-door-5-16-8mm-sgcc-temp",
@@ -744,7 +764,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FHGN1K4Q",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-zurn-wilkins-114-600xl-1-1-4-600xl-pressure-reducing-valve",
@@ -844,7 +864,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0BPDWJQ72",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-antlux-8ft-led-shop-light-ultra-slim-led-wraparound-110w-6-lamp-t8-fluorescent-e",
@@ -1064,7 +1084,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B08ND5C2HN",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-blackview-smart-watches-for-women-answer-make-calls-1-26-hd-fitness-watch",
@@ -1104,7 +1124,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B00745RNXQ",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-ombrin-52-inch-outdoor-ceiling-fans-without-lights-smart-wood-ceiling-fan-no-lig",
@@ -1164,7 +1184,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CD9CFK81",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-hykolity-32-inch-oval-led-ceiling-light-60w-4000lm-5cct-2700k-3000k-3500k-4000k-",
@@ -1724,7 +1744,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GWF2XKNZ",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-1-pressure-vacuum-breaker-assembly-metal-top-cover-thickened-brass-backflow-prev",
@@ -1844,7 +1864,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CQXFM24B",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-intermatic-px300s-pool-light-safety-transformer-300w-12-13-14v-low-voltage-safet",
@@ -2564,7 +2584,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DZFTY4L3",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-lawn-mower-blade-sharpener-1hp-blade-grinder-with-9-disc-2-pack-9-inch-ceramic-g",
@@ -3044,7 +3064,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DJZ8V7FN",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-ecovacs-ultramarine-p1-cordless-robotic-pool-cleaner-180-min-runtime-smart-navig",
@@ -3584,7 +3604,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B07SPYK1RX",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-adesso-led-floor-lamp-black-antique-brass-4-way-dimmable-72-piper-12w-floor-lamp",
@@ -4404,7 +4424,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F836R8RD",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-delta-nicoli-14-series-h2okinetic-bathtub-and-shower-faucet-set-matte-black-brus",
@@ -5964,7 +5984,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09D8Q4M6T",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-reko-lighting-r2000-air-purifier-whole-house-uv-uvc-light-in-duct-for-hvac-ac-ai",
@@ -8364,7 +8384,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FH3KQ7G5",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-grounding-mat-for-bed-grounding-mat-pu-leather-grounding-pad-with-cord-mattress-",
@@ -8464,7 +8484,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GCHVVP57",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-pex-a-1-2-inch-x-1000-feet-pipe-oxygen-barrier-flexible-water-tubing-for-hydroni",
@@ -11584,7 +11604,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DYJRPMRZ",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-npysvsss-2-way-shower-diverter-thermostatic-valve-3-handle-multi-function-shower",
@@ -11624,7 +11644,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D8SK9CY2",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-anker-solix-ps200-bifacial-portable-solar-panel-200w-for-camping-rvs",
@@ -11933,18 +11953,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 48.92,
+      "price": 47.69,
       "new_price": null,
-      "discount_percent": 62,
+      "discount_percent": 63,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0HCH92S69?tag=latestdealsdi-20",
-      "image": "",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/41nFa7SOppL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-10",
-      "updated": "2026-12-10",
+      "updated": "2026-12-20",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0HCH92S69",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-vexinat-led-corner-floor-lamp-2-pack-smart-rgb-corner-lamp-with-app-remote-contr",
@@ -13244,7 +13264,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0032C0Q9I",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-ulanzi-lt002-7-rgb-led-video-light-b01002",
@@ -14833,18 +14853,18 @@
       "category": "Industrial & Scientific",
       "condition": "",
       "currency": "USD",
-      "price": 65.47,
+      "price": 64.68,
       "new_price": null,
       "discount_percent": 68,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0FFGL9WJH?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/417ZG93CDCL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-08",
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FFGL9WJH",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-steel-dragon-tools-8-stainless-steel-surface-cleaner-pressure-washer-attachment-",
@@ -16624,7 +16644,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H1QJC7NG",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-little-giant-s900pt-20-stainless-steel-bronze-pump-for-fresh-or-salt-water-115v-",
@@ -20324,7 +20344,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09YVCN82L",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-olympus-vn-8100pc-digital-voice-recorder-142600-silver-and-black",
@@ -20744,7 +20764,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B005T59VLU",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-aibisod-island-light-for-kitchen-e26-farmhouse-modern-gold-kitchen-island-linear",
@@ -20764,7 +20784,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FF1TJ2RT",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df-ubiquiti-networks-networks-unifi-security-gateway-pro-usg-pro-4",
@@ -21524,7 +21544,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     }
   ]
 }
