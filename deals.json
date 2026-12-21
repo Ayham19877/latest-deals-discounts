@@ -2,7 +2,7 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
@@ -224,7 +224,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GH12RNKX",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "df-yccuza-widespread-bathroom-faucet-swan-design-gold-two-handles-3-holes-8-16-inch",
@@ -244,7 +244,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B08Y8NSQYC",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "df-amazon-basics-laptop-carrying-case-with-shoulder-strap-17-3-in-black-travel-busi",
@@ -324,7 +324,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FHB14B85",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "df-echo-ridge-18-ft-adjustable-compact-roof-ladder-for-steep-slope-roof-access-ridg",
@@ -424,7 +424,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D6FR7W83",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "df-stens-175-590-zero-flat-4-10x3-50-4-wheel-assembly-4-rim-2-25-offset-hub-5-8-bea",
@@ -1724,7 +1724,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GKNLV13W",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "df-mirrea-18-modern-outdoor-porch-light-in-2-lights-matte-black-4-pack-patio-wall-s",
@@ -1824,7 +1824,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B085L8C7YZ",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "df-actualaction-2-piece-outdoor-patio-chair-cushions-fade-resistant-outdoor-cushion",
@@ -2644,7 +2644,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CJC41Y16",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "df-vintage-antique-brass-dome-pendant-light-23-6-oversized-large-farmhouse-pendant-",
@@ -2984,7 +2984,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DLKRZK84",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "df-home-edit-brushed-brass-solid-cabinet-handles-pulls-6-1-4-inch-10-pack-zinc-allo",
@@ -4284,7 +4284,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DZFTY4L3",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "df-lawn-mower-blade-sharpener-1hp-blade-grinder-with-9-disc-2-pack-9-inch-ceramic-g",
@@ -7184,7 +7184,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GMKG452T",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "df-philips-led-40w-a19-8-pack-ultra-definition-soft-white-2700k-450-lumen-5w-40w-di",
@@ -7684,7 +7684,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09D8Q4M6T",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "df-reko-lighting-r2000-air-purifier-whole-house-uv-uvc-light-in-duct-for-hvac-ac-ai",
@@ -7733,18 +7733,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 68.38,
+      "price": 69.37,
       "new_price": null,
-      "discount_percent": 60,
+      "discount_percent": 59,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0F9VBJXT3?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/51TYqMnm+wL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-15",
-      "updated": "2026-12-16",
+      "updated": "2026-12-21",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F9VBJXT3",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "df-delta-faucet-modern-raincan-square-single-function-tub-and-shower-trim-kit-black",
@@ -8664,7 +8664,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B00KCGHSFW",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "df-pentair-pentek-gac-bb-big-blue-carbon-water-filter-10-inch-whole-house-heavy-dut",
@@ -10064,7 +10064,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GGQX7BC1",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "df-bamworld-plant-shelf-with-grow-light-tiered-tall-plant-stand-indoor-wood-metal-p",
@@ -13304,7 +13304,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DYJRPMRZ",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "df-npysvsss-2-way-shower-diverter-thermostatic-valve-3-handle-multi-function-shower",
@@ -17444,7 +17444,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0HMR53VB9",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "df-59-acrylic-freestanding-bathtub-deep-soaking-tub-double-ended-elegant-double-end",
@@ -18484,7 +18484,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B08J46PYTG",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "df-craftsman-v20-cordless-drill-driver-kit-1-2-inch-battery-and-charger-included-cm",
@@ -19304,7 +19304,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FPZW9JYS",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "df-cordless-robotic-pool-vacuum-for-above-ground-flat-pool-up-to-960-sq-ft-pool-cle",
@@ -20364,7 +20364,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FNCSTNSV",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "df-bed-vacuum-cleaner-mattress-vacuum-cleaner-16kpa-powerful-handheld-vacuums-with-",
@@ -21964,7 +21964,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09KW4WDKS",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "df-netgear-nighthawk-x6s-smart-wi-fi-router-r8000p-ac4000-tri-band-wireless-speed-u",
@@ -21984,7 +21984,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B01H53WZ20",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "df-42-5-boho-chandelier-farmhouse-hand-woven-rattan-pendant-light-rustic-rectangula",
