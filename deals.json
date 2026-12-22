@@ -7,6 +7,26 @@
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
     {
+      "id": "df-andrew-marc-men-s-mid-length-puffer-jacket-black-faux-fur-collar-x-large",
+      "title": "Andrew Marc Men's Mid-Length Puffer Jacket, BLACK (FAUX FUR COLLAR), X-Large",
+      "title_en": "Andrew Marc Men's Mid-Length Puffer Jacket, BLACK (FAUX FUR COLLAR), X-Large",
+      "category": "Clothing, Shoes, & Jewelry",
+      "condition": "",
+      "currency": "USD",
+      "price": 56.16,
+      "new_price": null,
+      "discount_percent": 80,
+      "deal_rating": null,
+      "amazon_url": "https://www.amazon.com/dp/B0C8XW3269?tag=latestdealsdi-20",
+      "image": "",
+      "posted_at": "2026-12-22",
+      "updated": "2026-12-22",
+      "verified_on_amazon": false,
+      "discovery_source": "dealforager-discovery-only",
+      "asin": "B0C8XW3269",
+      "last_seen": "2026-12-22"
+    },
+    {
       "id": "df-probrico-polished-chrome-privacy-door-knobs-interior-door-lock-for-bathroom-bedr",
       "title": "Probrico Polished Chrome Privacy Door Knobs, Interior Door Lock for Bathroom Bedroom, Keyless Round Ball Knob Handle, Thumb-Turn Locking, 8 Pack",
       "title_en": "Probrico Polished Chrome Privacy Door Knobs, Interior Door Lock for Bathroom Bedroom, Keyless Round Ball Knob Handle, Thumb-Turn Locking, 8 Pack",
