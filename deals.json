@@ -2,7 +2,7 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
@@ -424,7 +424,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D6FR7W83",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "df-stens-175-590-zero-flat-4-10x3-50-4-wheel-assembly-4-rim-2-25-offset-hub-5-8-bea",
@@ -1724,7 +1724,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GKNLV13W",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "df-mirrea-18-modern-outdoor-porch-light-in-2-lights-matte-black-4-pack-patio-wall-s",
@@ -2644,7 +2644,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CJC41Y16",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "df-vintage-antique-brass-dome-pendant-light-23-6-oversized-large-farmhouse-pendant-",
@@ -3744,7 +3744,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B089J498R5",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "df-47-hand-woven-gold-rattan-chandelier-boho-dining-room-light-fixtures-farmhouse-b",
@@ -4284,7 +4284,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DZFTY4L3",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "df-lawn-mower-blade-sharpener-1hp-blade-grinder-with-9-disc-2-pack-9-inch-ceramic-g",
@@ -4753,18 +4753,18 @@
       "category": "Electronics",
       "condition": "",
       "currency": "USD",
-      "price": 95.07,
+      "price": 95.43,
       "new_price": null,
       "discount_percent": 89,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0DJZ8V7FN?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31gWKzlYgJL._AC_UL200_SR220,200_.jpg",
       "posted_at": "2026-12-17",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DJZ8V7FN",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "df-ecovacs-ultramarine-p1-cordless-robotic-pool-cleaner-180-min-runtime-smart-navig",
@@ -7684,7 +7684,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09D8Q4M6T",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "df-reko-lighting-r2000-air-purifier-whole-house-uv-uvc-light-in-duct-for-hvac-ac-ai",
@@ -10724,7 +10724,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DJV2CDHJ",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "df-tagry-active-noise-cancelling-headphones-80h-playtime-h41-blackwhite",
@@ -11513,18 +11513,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 320.73,
+      "price": 285.5,
       "new_price": null,
-      "discount_percent": 59,
+      "discount_percent": 64,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0FY48V5V7?tag=latestdealsdi-20",
-      "image": "",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/31QRiiScEdL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-12",
-      "updated": "2026-12-12",
+      "updated": "2026-12-22",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FY48V5V7",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "df-mini-tank-water-heater-electric-ul-listed-thermomate-2-5-gallons-small-under-sin",
@@ -15284,7 +15284,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B001EQF4LE",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "df-foblks-52-wood-ceiling-fan-3-blade-solid-wood-blades-with-remote-control-quiet-i",
@@ -18693,18 +18693,18 @@
       "category": "Garden & Outdoor",
       "condition": "",
       "currency": "USD",
-      "price": 47.2,
+      "price": 46.47,
       "new_price": null,
       "discount_percent": 76,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0FRMTNHLD?tag=latestdealsdi-20",
-      "image": "",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/31BDaRm-tnL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-06",
-      "updated": "2026-12-13",
+      "updated": "2026-12-22",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FRMTNHLD",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "df-mzk-30v-lawn-mower-with-15-cutting-deck-and-foldable-handle-quiet-electric-mower",
@@ -18973,18 +18973,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 194.08,
+      "price": 191.8,
       "new_price": null,
-      "discount_percent": 55,
+      "discount_percent": 56,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0040YRXVG?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31RCA6pKVkL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-06",
-      "updated": "2026-12-19",
+      "updated": "2026-12-22",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0040YRXVG",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "df-hwh-modern-black-wall-sconces-set-of-2-27-inch-vanity-light-5hzg105b-2-bk-vertic",
@@ -19113,14 +19113,14 @@
       "category": "Industrial & Scientific",
       "condition": "",
       "currency": "USD",
-      "price": 20.27,
+      "price": 20.42,
       "new_price": null,
       "discount_percent": 91,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0CGXSB4BD?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/316AWvzV3nL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-05",
-      "updated": "2026-12-16",
+      "updated": "2026-12-22",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CGXSB4BD",
@@ -20473,18 +20473,18 @@
       "category": "Electronics",
       "condition": "",
       "currency": "USD",
-      "price": 47.0,
+      "price": 45.0,
       "new_price": null,
-      "discount_percent": 76,
+      "discount_percent": 77,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0781VN7W5?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41EpONNXg8L._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-29",
-      "updated": "2026-12-19",
+      "updated": "2026-12-22",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0781VN7W5",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "df-broaddict-wall-mount-door-hanger-bracket-fit-for-2021-2026-bronco-4-door-wall-st",
@@ -21404,7 +21404,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09KW4WDKS",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "df-netgear-nighthawk-x6s-smart-wi-fi-router-r8000p-ac4000-tri-band-wireless-speed-u",
@@ -21724,7 +21724,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FBWLZ2NP",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "df-mayna-modern-led-chandelier-black-pendant-light-with-5-rings-adjustable-height-m",
