@@ -2,7 +2,7 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
@@ -9704,7 +9704,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FMY56GTS",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "df-delta-faucet-ashlyn-17-series-single-handle-tub-and-shower-trim-kit-shower-fauce",
@@ -13673,18 +13673,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 11.33,
+      "price": 11.35,
       "new_price": null,
       "discount_percent": 85,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0FR3V6DTW?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/01RmK+J4pJL._AC_UL200_SR220,200_._SL500_.gif",
       "posted_at": "2026-12-11",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FR3V6DTW",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "df-moen-sleek-matte-black-pulldown-kitchen-faucet-featuring-pull-down-sprayer-with-",
@@ -13924,7 +13924,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GCJSBC8X",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "df-kingston-brass-k125a2-victorian-raindrop-shower-head-10-inch-polished-brass",
@@ -18933,18 +18933,18 @@
       "category": "Garden & Outdoor",
       "condition": "",
       "currency": "USD",
-      "price": 99.73,
+      "price": 98.45,
       "new_price": null,
       "discount_percent": 64,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0D6PGXVQ4?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/614YLwmgFLL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-06",
-      "updated": "2026-12-15",
+      "updated": "2026-12-24",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D6PGXVQ4",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "df-glowivia-56-outdoor-ceiling-fan-with-lights-ip65-waterproof-plug-in-nickel-gazeb",
@@ -19124,7 +19124,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FRMTNHLD",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "df-mzk-30v-lawn-mower-with-15-cutting-deck-and-foldable-handle-quiet-electric-mower",
@@ -19413,18 +19413,18 @@
       "category": "Garden & Outdoor",
       "condition": "",
       "currency": "USD",
-      "price": 78.68,
+      "price": 78.21,
       "new_price": null,
       "discount_percent": 71,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0FNC8PRHV?tag=latestdealsdi-20",
-      "image": "",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/318mGu+NC5L._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-06",
-      "updated": "2026-12-13",
+      "updated": "2026-12-24",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FNC8PRHV",
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "df-khtumeware-3-pack-18-inch-457mm-hole-center-appliance-pulls-vintage-antique-bras",
@@ -19444,7 +19444,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FNL88ZS2",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "df-emerhome-upgrade-smart-health-ring-for-women-men-waterproof-fitness-ring-fitness",
@@ -19504,7 +19504,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CGXSB4BD",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "df-cobalt-drill-bit-m35-hss-with-5-cobalt-din-338-twist-drill-for-hardened-steel-st",
@@ -20753,18 +20753,18 @@
       "category": "Electronics",
       "condition": "",
       "currency": "USD",
-      "price": 79.46,
+      "price": 79.72,
       "new_price": null,
-      "discount_percent": 71,
+      "discount_percent": 70,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B08FWNNWTB?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/21WJJMnVTgL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-29",
-      "updated": "2026-12-20",
+      "updated": "2026-12-24",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B08FWNNWTB",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "df-zonemel-personal-infrared-sauna-dome-for-home-spa-360-degree-coverage-lying-down",
@@ -20824,7 +20824,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0781VN7W5",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "df-broaddict-wall-mount-door-hanger-bracket-fit-for-2021-2026-bronco-4-door-wall-st",
@@ -21173,18 +21173,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 49.91,
+      "price": 48.21,
       "new_price": null,
-      "discount_percent": 68,
+      "discount_percent": 69,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B07QD7V352?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/51dbbTGZl1L._AC_UL200_SR220,200_.jpg",
       "posted_at": "2026-11-28",
-      "updated": "2026-12-15",
+      "updated": "2026-12-24",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B07QD7V352",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "df-delta-trinsic-wall-mount-bathroom-faucet-2-hole-brushed-nickel-bathroom-sink-fau",
@@ -21633,18 +21633,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 124.34,
+      "price": 122.22,
       "new_price": null,
-      "discount_percent": 61,
+      "discount_percent": 62,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B082YWC3MV?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41wakKRaI5L._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-25",
-      "updated": "2026-12-20",
+      "updated": "2026-12-24",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B082YWC3MV",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "df-nicole-miller-new-york-patio-country-danica-transitional-geometric-indoor-outdoo",
@@ -21804,7 +21804,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B06ZYB8K77",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "df-electric-kettle-with-temperature-control-1-7l-1500w-stainless-steel-tea-kettle-1",
@@ -21993,18 +21993,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 90.85,
+      "price": 90.39,
       "new_price": null,
       "discount_percent": 76,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0F12CGKXR?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31MYDzLcGgL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-16",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F12CGKXR",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "df-beta-1293inox-d8-set-of-8-stainless-steel-slotted-and-phillips-head-screwdrivers",
@@ -22053,18 +22053,18 @@
       "category": "Garden & Outdoor",
       "condition": "",
       "currency": "USD",
-      "price": 60.37,
+      "price": 59.07,
       "new_price": null,
-      "discount_percent": 76,
+      "discount_percent": 77,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0H24Z2WH1?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31vuTYZwnkL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-15",
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H24Z2WH1",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "df-frstem-automatic-wire-stripper-machine-with-9-channels-7-blades-0-06-0-79-electr",
@@ -22093,18 +22093,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 131.12,
+      "price": 128.83,
       "new_price": null,
       "discount_percent": 76,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0FGFVRGTC?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41fcTHFqiFL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-15",
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FGFVRGTC",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "df-dewalt-20v-max-premium-lithium-ion-6-0ah-battery-pack-2-pack",
