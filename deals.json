@@ -2,7 +2,7 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
@@ -3744,7 +3744,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FM3SGJZ4",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "df-dolibest-heavy-duty-in-ground-umbrella-base-universal-steel-rustproof-steel-grou",
@@ -5084,7 +5084,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G4QTS4JD",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "df-delta-trinsic-matte-black-kitchen-faucet-with-pull-down-sprayer-modern-single-ho",
@@ -7284,7 +7284,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G39BG4TK",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "df-bowink-football-gifts-for-boys-football-lamp-3d-illusion-night-light-as-boy-birt",
@@ -8133,18 +8133,18 @@
       "category": "Sports & Outdoors",
       "condition": "",
       "currency": "USD",
-      "price": 133.43,
+      "price": 132.8,
       "new_price": null,
       "discount_percent": 81,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0H9Y7GPPY?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31twkxmf+fL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-15",
-      "updated": "2026-12-18",
+      "updated": "2026-12-25",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H9Y7GPPY",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "df-american-standard-spectra-versa-shower-system-36-inch-polished-chrome",
@@ -9204,7 +9204,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0B36FV7Q3",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "df-rueqior-cordless-impact-wrench-1-2-compatible-with-milwaukee-18v-battery",
@@ -12153,18 +12153,18 @@
       "category": "Industrial & Scientific",
       "condition": "",
       "currency": "USD",
-      "price": 21.21,
+      "price": 20.56,
       "new_price": null,
-      "discount_percent": 78,
+      "discount_percent": 79,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0D4169X3C?tag=latestdealsdi-20",
-      "image": "",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/51L001BMCgL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-12",
-      "updated": "2026-12-17",
+      "updated": "2026-12-25",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D4169X3C",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "df-sleep-headphones",
@@ -12253,18 +12253,18 @@
       "category": "Home & Kitchen",
       "condition": "",
       "currency": "USD",
-      "price": 48.27,
+      "price": 46.83,
       "new_price": null,
-      "discount_percent": 87,
+      "discount_percent": 88,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0F99GJDLN?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/318S1Sk2wOL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-12",
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F99GJDLN",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "df-vevor-ice-maker-water-filter-dispenser-countertop-style-4-in-1-hot-cold-ice-maki",
@@ -13984,7 +13984,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FG37NWSS",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "df-g-promise-all-metal-10-rain-shower-head-with-handheld-for-bathroom-upgrade-all-m",
@@ -19333,18 +19333,18 @@
       "category": "Industrial & Scientific",
       "condition": "",
       "currency": "USD",
-      "price": 31.07,
+      "price": 30.87,
       "new_price": null,
       "discount_percent": 84,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0FPZW9JYS?tag=latestdealsdi-20",
       "image": "",
       "posted_at": "2026-12-06",
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FPZW9JYS",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "df-cordless-robotic-pool-vacuum-for-above-ground-flat-pool-up-to-960-sq-ft-pool-cle",
@@ -19353,18 +19353,18 @@
       "category": "Garden & Outdoor",
       "condition": "",
       "currency": "USD",
-      "price": 73.31,
+      "price": 71.56,
       "new_price": null,
-      "discount_percent": 70,
+      "discount_percent": 71,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0GRFX37NT?tag=latestdealsdi-20",
-      "image": "",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/31Buiw9fT6L._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-06",
-      "updated": "2026-12-12",
+      "updated": "2026-12-25",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GRFX37NT",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "df-delta-leland-oil-rubbed-bronze-kitchen-faucet-with-pull-down-sprayer-traditional",
@@ -19424,7 +19424,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FNC8PRHV",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "df-khtumeware-3-pack-18-inch-457mm-hole-center-appliance-pulls-vintage-antique-bras",
@@ -19444,7 +19444,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FNL88ZS2",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "df-emerhome-upgrade-smart-health-ring-for-women-men-waterproof-fitness-ring-fitness",
@@ -20624,7 +20624,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FYDFQ2NJ",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "df-fang-yan-mei-modern-gold-led-square-chandelier-adjustable-geometric-pendant-ligh",
@@ -21564,7 +21564,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FF1TJ2RT",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "df-journey-24-swing-arm-wall-sconce",
@@ -21644,7 +21644,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B082YWC3MV",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "df-nicole-miller-new-york-patio-country-danica-transitional-geometric-indoor-outdoo",
