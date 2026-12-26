@@ -2,7 +2,7 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
@@ -3184,7 +3184,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F1K3KTJY",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "df-mijic-15-7-dark-green-round-fluted-ceramic-vessel-sink-modern-minimalist-fluted-",
@@ -5124,7 +5124,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DR8F451X",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "df-eighteen-sound-6nmb900-8-super-6-5-inch-midbass-pro-audio-components-speaker-dri",
@@ -5153,18 +5153,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 102.73,
+      "price": 100.61,
       "new_price": null,
-      "discount_percent": 58,
+      "discount_percent": 59,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B08PMGL5P7?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31oebGNPAeL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-17",
-      "updated": "2026-12-17",
+      "updated": "2026-12-26",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B08PMGL5P7",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "df-homewell-2-pcs-pack-white-oak-floor-register-flush-mount-4-x10-no-damper-hardwoo",
@@ -5544,7 +5544,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DJZ8V7FN",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "df-ecovacs-ultramarine-p1-cordless-robotic-pool-cleaner-180-min-runtime-smart-navig",
@@ -8193,18 +8193,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 112.98,
+      "price": 131.81,
       "new_price": null,
-      "discount_percent": 57,
+      "discount_percent": 51,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B09B579GW7?tag=latestdealsdi-20",
-      "image": "",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/41R3t2PS3sL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-26",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09B579GW7",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "df-adirpro-16-foot-fiberglass-grade-rod-8ths-4-section-telescoping-rectangular-leve",
@@ -14764,7 +14764,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DNHVQJKB",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "df-sr-sun-rise-16-inch-ceiling-mount-rain-shower-system-polished-chrome-highpressur",
@@ -17124,7 +17124,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DNLXKFDZ",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "df-schlage-front-door-handleset-right-hand-accent-lever-antique-brass-exterior-fron",
@@ -18793,18 +18793,18 @@
       "category": "Industrial & Scientific",
       "condition": "",
       "currency": "USD",
-      "price": 30.87,
+      "price": 30.7,
       "new_price": null,
       "discount_percent": 84,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0FPZW9JYS?tag=latestdealsdi-20",
       "image": "",
       "posted_at": "2026-12-06",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FPZW9JYS",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "df-cordless-robotic-pool-vacuum-for-above-ground-flat-pool-up-to-960-sq-ft-pool-cle",
@@ -18884,7 +18884,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FNC8PRHV",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "df-khtumeware-3-pack-18-inch-457mm-hole-center-appliance-pulls-vintage-antique-bras",
@@ -21473,18 +21473,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 67.83,
+      "price": 68.04,
       "new_price": null,
-      "discount_percent": 66,
+      "discount_percent": 65,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0D9NWXGGT?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41Hs4Fa8AzL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-15",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D9NWXGGT",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "df-kingston-ks3033kps-three-way-diverter-valve-antique-brass",
@@ -21493,18 +21493,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 128.83,
+      "price": 129.29,
       "new_price": null,
       "discount_percent": 76,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0FGFVRGTC?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41fcTHFqiFL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-15",
-      "updated": "2026-12-24",
+      "updated": "2026-12-26",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FGFVRGTC",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "df-dewalt-20v-max-premium-lithium-ion-6-0ah-battery-pack-2-pack",
