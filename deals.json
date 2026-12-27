@@ -2,7 +2,7 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
@@ -1104,7 +1104,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FHB14B85",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "id": "df-echo-ridge-18-ft-adjustable-compact-roof-ladder-for-steep-slope-roof-access-ridg",
@@ -3844,7 +3844,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B00452UT0A",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "id": "df-2025-upgrade-higgsinno-cordless-robotic-pool-cleaner-automatic-pool-robot-vacuum",
@@ -3953,18 +3953,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 43.94,
+      "price": 37.22,
       "new_price": null,
-      "discount_percent": 68,
+      "discount_percent": 73,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0DHGQCXRY?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41DTImHrj1L._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-18",
-      "updated": "2026-12-18",
+      "updated": "2026-12-27",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DHGQCXRY",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-27"
     },
     {
       "id": "df-cash-acme-eb45-pressure-regulating-valve-1-1-4-inch-npt-pva35m-dth-60-threaded-m",
@@ -4264,7 +4264,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B09SHFKX1F",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "id": "df-fulorni-25-x22-drop-in-laundry-utility-sink-white-granite-composite-quartz-class",
@@ -4413,18 +4413,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 20.23,
+      "price": 15.59,
       "new_price": null,
-      "discount_percent": 79,
+      "discount_percent": 84,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0G2V3KZN9?tag=latestdealsdi-20",
       "image": "",
       "posted_at": "2026-12-18",
-      "updated": "2026-12-18",
+      "updated": "2026-12-27",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G2V3KZN9",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-27"
     },
     {
       "id": "df-tanqcheny-large-sapling-puller-heavy-duty-tool-for-to-2-woody-stems-fully-uproot",
@@ -12053,18 +12053,18 @@
       "category": "Garden & Outdoor",
       "condition": "",
       "currency": "USD",
-      "price": 83.1,
+      "price": 79.44,
       "new_price": null,
-      "discount_percent": 60,
+      "discount_percent": 62,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0CFLZHDXM?tag=latestdealsdi-20",
       "image": "",
       "posted_at": "2026-12-12",
-      "updated": "2026-12-12",
+      "updated": "2026-12-27",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CFLZHDXM",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-27"
     },
     {
       "id": "df-rovanboao-30-pack-white-cabinet-handles-german-krupp-stainless-steel-pulls-cnc-p",
@@ -14693,18 +14693,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 8.66,
+      "price": 4.46,
       "new_price": null,
-      "discount_percent": 81,
+      "discount_percent": 90,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0DMVGM2J6?tag=latestdealsdi-20",
       "image": "",
       "posted_at": "2026-12-10",
-      "updated": "2026-12-17",
+      "updated": "2026-12-27",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0DMVGM2J6",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-27"
     },
     {
       "id": "df-ruvati-31-in-16-gauge-stainless-undermount-kitchen-sink-rvm5931-stainless-steel-",
@@ -15024,7 +15024,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B008FEUCD8",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "id": "df-18-x-12-x-7-corrugated-boxes",
@@ -15333,18 +15333,18 @@
       "category": "Industrial & Scientific",
       "condition": "",
       "currency": "USD",
-      "price": 74.38,
+      "price": 67.16,
       "new_price": null,
-      "discount_percent": 60,
+      "discount_percent": 64,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0FR1JX26F?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/511BGWSPK6L._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-09",
-      "updated": "2026-12-18",
+      "updated": "2026-12-27",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FR1JX26F",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-27"
     },
     {
       "id": "df-sarlai-30-inch-farmhouse-sink-apron-front-kitchen-sink-single-bowl-16-gauge-stai",
@@ -18244,7 +18244,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FPZW9JYS",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "id": "df-cordless-robotic-pool-vacuum-for-above-ground-flat-pool-up-to-960-sq-ft-pool-cle",
@@ -18404,7 +18404,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CGXSB4BD",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     },
     {
       "id": "df-cobalt-drill-bit-m35-hss-with-5-cobalt-din-338-twist-drill-for-hardened-steel-st",
@@ -19973,18 +19973,18 @@
       "category": "Industrial & Scientific",
       "condition": "",
       "currency": "USD",
-      "price": 19.98,
+      "price": 20.06,
       "new_price": null,
-      "discount_percent": 80,
+      "discount_percent": 79,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0H4LC6DSN?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41mHDsOSZlL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-28",
-      "updated": "2026-12-22",
+      "updated": "2026-12-27",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H4LC6DSN",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-27"
     },
     {
       "id": "df-foldable-scaffolding-platform-height-adjustment-70-9x15-7x35-4-57-in-portable-we",
@@ -21024,7 +21024,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-27"
     }
   ]
 }
