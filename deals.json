@@ -2,7 +2,7 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
@@ -1104,7 +1104,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FHB14B85",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "df-echo-ridge-18-ft-adjustable-compact-roof-ladder-for-steep-slope-roof-access-ridg",
@@ -3284,7 +3284,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FJLL4LY1",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "df-zebra-gx420d-direct-thermal-desktop-printer-for-labels-receipts-barcodes-tags-an",
@@ -5073,18 +5073,18 @@
       "category": "Garden & Outdoor",
       "condition": "",
       "currency": "USD",
-      "price": 77.3,
+      "price": 90.01,
       "new_price": null,
-      "discount_percent": 74,
+      "discount_percent": 69,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0G4QTS4JD?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41CzoEjLsaL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-12-17",
-      "updated": "2026-12-26",
+      "updated": "2026-12-30",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G4QTS4JD",
-      "last_seen": "2026-12-26"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "df-delta-trinsic-matte-black-kitchen-faucet-with-pull-down-sprayer-modern-single-ho",
@@ -5344,7 +5344,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B07MSD7PHY",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "df-fanbulous-62-ceiling-fan-no-light-with-remote-dual-finish-oil-bronze-8-blades-re",
@@ -9384,7 +9384,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GT1MK3PX",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "df-football-neon-sign-for-wall-decor-football-team-led-light-up-sign-for-man-cave-g",
@@ -17324,7 +17324,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B06XYK4M3F",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "df-myq-smart-garage-door-video-keypad-2k-wired-power-adapter-kit-with-wide-angle-ca",
@@ -18384,7 +18384,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B000H9HN4A",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "df-goodyear-600h300-trapezoidal-timing-belt-h-profile-60-0-in-pitch-length-3-in-wid",
@@ -18644,7 +18644,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GSF6MBKR",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "df-canarm-cf52ott5gph-otto-52-ceiling-fan-with-5-rev-blades-silver-oak-walnut-3-lig",
@@ -19444,7 +19444,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FWRVLVB8",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "df-westbrass-d105qr-2-26-4-two-hole-diverter-trim-with-cross-handle-polished-chrome",
@@ -20504,7 +20504,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B082YWC3MV",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "df-nicole-miller-new-york-patio-country-danica-transitional-geometric-indoor-outdoo",
@@ -20664,7 +20664,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H51L629N",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "df-true-thermostat-162f-fixed",
@@ -20724,7 +20724,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FBWLZ2NP",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "df-mayna-modern-led-chandelier-black-pendant-light-with-5-rings-adjustable-height-m",
@@ -20793,18 +20793,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 89.98,
+      "price": 89.7,
       "new_price": null,
       "discount_percent": 76,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0F12CGKXR?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/31MYDzLcGgL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-16",
-      "updated": "2026-12-28",
+      "updated": "2026-12-30",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F12CGKXR",
-      "last_seen": "2026-12-28"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "df-beta-1293inox-d8-set-of-8-stainless-steel-slotted-and-phillips-head-screwdrivers",
@@ -21024,7 +21024,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     }
   ]
 }
