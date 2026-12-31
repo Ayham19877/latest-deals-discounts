@@ -2,7 +2,7 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
@@ -3284,7 +3284,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FJLL4LY1",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "df-zebra-gx420d-direct-thermal-desktop-printer-for-labels-receipts-barcodes-tags-an",
@@ -4444,7 +4444,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GL1XXKB1",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "df-delta-faucet-t14059-trinsic-14-series-multichoice-valve-trim-chrome-5-00-x-6-50-",
@@ -9384,7 +9384,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GT1MK3PX",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "df-football-neon-sign-for-wall-decor-football-team-led-light-up-sign-for-man-cave-g",
@@ -12184,7 +12184,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G43NZT83",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "df-siterwell-smoke-detector-smoke-alarm-detectors-10-year-battery-photoelectric-fir",
@@ -12304,7 +12304,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FY48V5V7",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "df-mini-tank-water-heater-electric-ul-listed-thermomate-2-5-gallons-small-under-sin",
@@ -14124,7 +14124,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D8SK9CY2",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "df-anker-solix-ps200-bifacial-portable-solar-panel-200w-for-camping-rvs",
@@ -18724,7 +18724,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0B3KP3CHV",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "df-bozzys-lockout-tagout-kit-loto-locks-for-breaker-and-plug-lock-out-tag-out-kits-",
@@ -19444,7 +19444,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FWRVLVB8",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "df-westbrass-d105qr-2-26-4-two-hole-diverter-trim-with-cross-handle-polished-chrome",
@@ -19984,7 +19984,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H4LC6DSN",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "df-foldable-scaffolding-platform-height-adjustment-70-9x15-7x35-4-57-in-portable-we",
@@ -20024,7 +20024,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GQGL9YQ2",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "df-axor-montreux-classic-timeless-auto-temperature-control-1-handle-7-inch-wide-the",
@@ -20504,7 +20504,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B082YWC3MV",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "df-nicole-miller-new-york-patio-country-danica-transitional-geometric-indoor-outdoo",
@@ -20664,7 +20664,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H51L629N",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "df-true-thermostat-162f-fixed",
@@ -20724,7 +20724,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FBWLZ2NP",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "df-mayna-modern-led-chandelier-black-pendant-light-with-5-rings-adjustable-height-m",
@@ -21024,7 +21024,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     }
   ]
 }
