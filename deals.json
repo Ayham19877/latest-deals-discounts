@@ -2,7 +2,7 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
@@ -384,7 +384,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FKGQFCHQ",
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "df-brown-total-blackout-pinch-pleat-linen-curtains-84-inches-long-1-panel",
@@ -3284,7 +3284,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FJLL4LY1",
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "df-zebra-gx420d-direct-thermal-desktop-printer-for-labels-receipts-barcodes-tags-an",
@@ -7744,7 +7744,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B07DB6MCZQ",
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "df-schlage-century-lower-half-entry-handleset-latitude-lever-bright-chrome",
@@ -13924,7 +13924,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GCJSBC8X",
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "df-kingston-brass-k125a2-victorian-raindrop-shower-head-10-inch-polished-brass",
@@ -14124,7 +14124,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0D8SK9CY2",
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "df-anker-solix-ps200-bifacial-portable-solar-panel-200w-for-camping-rvs",
@@ -17364,7 +17364,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0F8KBTCKS",
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "df-beverly-rug-outdoor-rug-10x14-modern-bordered-large-area-rugs-for-indoor-and-out",
@@ -17824,7 +17824,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FNC8PRHV",
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "df-khtumeware-3-pack-18-inch-457mm-hole-center-appliance-pulls-vintage-antique-bras",
@@ -17904,7 +17904,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CGXSB4BD",
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "df-cobalt-drill-bit-m35-hss-with-5-cobalt-din-338-twist-drill-for-hardened-steel-st",
@@ -18984,7 +18984,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FYDFQ2NJ",
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "df-fang-yan-mei-modern-gold-led-square-chandelier-adjustable-geometric-pendant-ligh",
@@ -20024,7 +20024,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GSGCCT5W",
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "df-scythe-mugen-5-rev-b-scmg-5100-cpu-cooler",
@@ -20044,7 +20044,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B06ZYB8K77",
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "df-electric-kettle-with-temperature-control-1-7l-1500w-stainless-steel-tea-kettle-1",
@@ -20124,7 +20124,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FBWLZ2NP",
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "df-mayna-modern-led-chandelier-black-pendant-light-with-5-rings-adjustable-height-m",
@@ -20313,18 +20313,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 93.13,
+      "price": 92.88,
       "new_price": null,
       "discount_percent": 66,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B01M751WC3?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41IoAicuP7L._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-14",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B01M751WC3",
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "df-dewalt-20v-max-flexvolt-lithium-ion-fan-cooled-rapid-battery-charger-dcb118",
@@ -20424,7 +20424,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     }
   ]
 }
