@@ -2,7 +2,7 @@
   "service": "Latest Deals & Discounts",
   "feed": "Latest Deals & Discounts — Amazon Warehouse (Amazon Resale) picks",
   "source_store": "Amazon Resale (formerly Amazon Warehouse Deals)",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "sync": "auto-discovery-sync-v1, every 6 hours via GitHub Actions. Prices are as discovered at pull time, not live Amazon-verified prices; check the Used offer on Amazon before buying. Warehouse stock is one-of-one.",
   "note": "Prices/discounts are discovery values at last pull time. Open the Amazon link, then pick a Used offer sold by Amazon Resale / Amazon Warehouse and read the seller condition note before buying.",
   "deals": [
@@ -433,18 +433,18 @@
       "category": "Tools & Home Improvement",
       "condition": "",
       "currency": "USD",
-      "price": 113.49,
+      "price": 132.99,
       "new_price": null,
-      "discount_percent": 65,
+      "discount_percent": 59,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0CGMB2L7Z?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/414wnGrXx1L._AC_UL200_SR220,200_.jpg",
       "posted_at": "2026-12-22",
-      "updated": "2026-12-27",
+      "updated": "2027-01-02",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0CGMB2L7Z",
-      "last_seen": "2026-12-28"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "df-juice-groove-router-jig-adjustable-guide-for-18-x18-cutting-boards-w-corner-guid",
@@ -724,7 +724,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0G7XJSNYC",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "df-lordear-21-inch-black-quartz-undermount-laundry-sink",
@@ -12564,7 +12564,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B08Z8K2X49",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "df-10-inch-casters-wheels-set-of-4-heavy-duty-1300-lbs-load-capacity-industrial-cas",
@@ -12624,7 +12624,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0HBWBM2V3",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "df-delta-faucet-trinsic-floor-mount-tub-filler-freestanding-roman-tub-spout-with-ha",
@@ -18984,7 +18984,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0FYDFQ2NJ",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "df-fang-yan-mei-modern-gold-led-square-chandelier-adjustable-geometric-pendant-ligh",
@@ -19464,7 +19464,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B004N07ULK",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "df-hvac-premium-36-x-24-aluminum-return-grille-easy-air-flow-linear-bar-grilles-out",
@@ -19733,18 +19733,18 @@
       "category": "Home & Kitchen",
       "condition": "",
       "currency": "USD",
-      "price": 44.68,
+      "price": 44.47,
       "new_price": null,
       "discount_percent": 93,
       "deal_rating": null,
       "amazon_url": "https://www.amazon.com/dp/B0H2VDSHGF?tag=latestdealsdi-20",
       "image": "https://images-na.ssl-images-amazon.com/images/I/410Wf-9x-bL._AC_UL200_SR220,200_._SL500_.jpg",
       "posted_at": "2026-11-26",
-      "updated": "2026-12-22",
+      "updated": "2027-01-02",
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H2VDSHGF",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "df-cordless-robotic-pool-cleaner",
@@ -19764,7 +19764,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0GMT9Y3FD",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "df-solar-yard-lights-wind-spinners-metal-lotus-flower-garden-decor-led-crackle-glas",
@@ -20264,7 +20264,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B0H24Z2WH1",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "df-frstem-automatic-wire-stripper-machine-with-9-channels-7-blades-0-06-0-79-electr",
@@ -20324,7 +20324,7 @@
       "verified_on_amazon": false,
       "discovery_source": "dealforager-discovery-only",
       "asin": "B01M751WC3",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "id": "df-dewalt-20v-max-flexvolt-lithium-ion-fan-cooled-rapid-battery-charger-dcb118",
@@ -20424,7 +20424,7 @@
       "verified_on_amazon": false,
       "discovery_source": "asin-resolved",
       "asin": "B004MKLRTC",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     }
   ]
 }
